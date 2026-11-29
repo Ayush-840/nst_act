@@ -1,15 +1,12 @@
 def maxAbsoluteDegreeDiff(n, edgeList):
-    in_degree = [0] * n
-    out_degree = [0] * n
-
+    indegree = [0] * n
+    outdegree = [0] * n
     for u, v in edgeList:
-        out_degree[u] += 1
-        in_degree[v] += 1
-
-    max_diff = 0
+        outdegree[u] += 1
+        indegree[v] += 1
+    maximum = 0
     for i in range(n):
-        diff = abs(in_degree[i] - out_degree[i])
-        if diff > max_diff:
-            max_diff = diff
-
-    return max_diff
+        diff = abs(indegree[i] - outdegree[i])
+        if diff > maximum:
+            maximum = diff
+    return maximum
