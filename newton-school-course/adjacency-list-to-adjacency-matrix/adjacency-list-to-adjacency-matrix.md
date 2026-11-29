@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `u0ta1nwmrz22`  
-**Submission Time:** 2026-11-29T12:32:28.927Z
+**Submission Time:** 2026-11-29T13:45:52.361Z
 
 ## Problem Statement
 
@@ -55,11 +55,8 @@ def convertToAdjMatrix(n, adjList):
             matrix[i][j] = 1
     return matrix
 
-// ─── 6 ───
-0 1 1 1
-1 0 1 1
-1 1 0 1
-1 1 1 0
+// ─── 3 ───
+c
 ```
 
 ---

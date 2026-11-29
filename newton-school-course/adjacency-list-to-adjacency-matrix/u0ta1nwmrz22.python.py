@@ -9,8 +9,5 @@ def convertToAdjMatrix(n, adjList):
             matrix[i][j] = 1
     return matrix
 
-// ─── 6 ───
-0 1 1 1
-1 0 1 1
-1 1 0 1
-1 1 1 0
+// ─── 3 ───
+c
