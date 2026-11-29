@@ -1,4 +1,3 @@
-// ─── 2 ───
 def convertToAdjList(n, adjMat):
     graph = {}
     for i in range(n):
@@ -9,9 +8,3 @@ def convertToAdjList(n, adjMat):
             if adjMat[i][j] == 1:
                 graph[i].append(j)      
     return graph
-
-// ─── 6 ───
-1 2 3
-0 2 3
-0 1 3
-0 1 2
