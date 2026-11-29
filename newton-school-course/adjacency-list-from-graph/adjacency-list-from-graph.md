@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `msz7tw2y2gj5`  
-**Submission Time:** 2026-11-29T12:03:32.846Z
+**Submission Time:** 2026-11-29T12:21:17.639Z
 
 ## Problem Statement
 
@@ -27,7 +27,6 @@ Output:
 ## Solution
 
 ```py
-// ─── 2 ───
 def adjLst():
     graph=[
         [1,2,3,4],
@@ -37,13 +36,6 @@ def adjLst():
         [0,1]
     ]
     return graph
-
-// ─── 9 ───
-1 2 3 4
-0 3 4
-0 3
-0 1 2
-0 1
 ```
 
 ---
