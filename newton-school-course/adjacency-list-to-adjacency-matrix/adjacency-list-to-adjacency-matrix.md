@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `u0ta1nwmrz22`  
-**Submission Time:** 2026-11-29T13:45:52.361Z
+**Submission Time:** 2026-11-29T17:25:41.206Z
 
 ## Problem Statement
 
@@ -44,7 +44,6 @@ Explanation:
 ## Solution
 
 ```py
-// ─── 2 ───
 def convertToAdjMatrix(n, adjList):
     matrix=[]
     for i in range(n):
@@ -54,9 +53,6 @@ def convertToAdjMatrix(n, adjList):
         for j in adjList[i]:
             matrix[i][j] = 1
     return matrix
-
-// ─── 3 ───
-c
 ```
 
 ---

@@ -1,4 +1,3 @@
-// ─── 2 ───
 def convertToAdjMatrix(n, adjList):
     matrix=[]
     for i in range(n):
@@ -8,6 +7,3 @@ def convertToAdjMatrix(n, adjList):
         for j in adjList[i]:
             matrix[i][j] = 1
     return matrix
-
-// ─── 3 ───
-c
