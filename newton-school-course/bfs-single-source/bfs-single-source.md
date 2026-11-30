@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `4wax4woskgqz`  
-**Submission Time:** 2026-11-30T14:16:07.525Z
+**Submission Time:** 2026-11-30T14:17:41.748Z
 
 ## Problem Statement
 
@@ -49,9 +49,7 @@ Thus, the BFS order is: 2 0 4 3 1
 
 from collections import deque
 def bfsOfGraph(n, edges, src):
-    adj={}
-    for i in range(n):
-        adj[i]=[]
+    adj=[[]for i in range(n)]
     for u,v in edges:
         adj[u].append(v)
         adj[v].append(u)
@@ -69,7 +67,7 @@ def bfsOfGraph(n, edges, src):
                 visited[node]=1
     return ans
 
-// ─── 12 ───
+// ─── 15 ───
 2 0 4 3 1
 ```
 
