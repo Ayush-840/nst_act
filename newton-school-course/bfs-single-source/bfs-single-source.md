@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `4wax4woskgqz`  
-**Submission Time:** 2026-11-30T14:17:41.748Z
+**Submission Time:** 2026-11-30T14:26:06.168Z
 
 ## Problem Statement
 
@@ -45,17 +45,24 @@ Thus, the BFS order is: 2 0 4 3 1
 ## Solution
 
 ```py
-// ─── 2 ───
+// ─── 15 ───
+2 0 4 3 1
 
+
+// ─── 17 ───
 from collections import deque
 def bfsOfGraph(n, edges, src):
-    adj=[[]for i in range(n)]
+    adj={}
+    for i in range(n):
+        adj[i]=[]
     for u,v in edges:
         adj[u].append(v)
         adj[v].append(u)
+
+    # return adj    
     ans=[]
+    visited=[0]*n
     queue = deque()
-    visited = [0]*(n+1)
     queue.append(src)
     visited[src]=1
     while queue:
@@ -66,9 +73,6 @@ def bfsOfGraph(n, edges, src):
                 queue.append(node)
                 visited[node]=1
     return ans
-
-// ─── 15 ───
-2 0 4 3 1
 ```
 
 ---
