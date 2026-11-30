@@ -1,4 +1,3 @@
-// ─── 2 ───
 def dfsOfGraph(n, edges):
     adj = [[] for _ in range(n)]
     for u, v in edges:
@@ -18,10 +17,3 @@ def dfsOfGraph(n, edges):
         if visited[i]==False:
             dfs(i)
     return trav
-
-// ─── 3 ───
-5 4
-0 2
-0 3
-0 1
-2 4
