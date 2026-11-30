@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6uvwyy3mzg7g`  
-**Submission Time:** 2026-11-30T17:42:31.663Z
+**Submission Time:** 2026-11-30T20:03:03.151Z
 
 ## Problem Statement
 
@@ -44,8 +44,6 @@ Thus dfs will be 0 2 4 3 1.
 ## Solution
 
 ```py
-// ─── 5 ───
-
 def dfsOfGraph(n, edges):
     adj={}
     for i in range(n):
@@ -62,15 +60,11 @@ def dfsOfGraph(n, edges):
             if visited[ni]==0:
                 dfs(ni)
                 
-    # dfs(0)
+    dfs(0)
     for i in range(n):
         if visited[i] == 0:
             dfs(i)
     return ans
-        
-
-// ─── 10 ───
-0 2 4 3 1
 ```
 
 ---

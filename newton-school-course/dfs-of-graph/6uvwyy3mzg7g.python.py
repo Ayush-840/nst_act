@@ -1,5 +1,3 @@
-// ─── 5 ───
-
 def dfsOfGraph(n, edges):
     adj={}
     for i in range(n):
@@ -16,12 +14,8 @@ def dfsOfGraph(n, edges):
             if visited[ni]==0:
                 dfs(ni)
                 
-    # dfs(0)
+    dfs(0)
     for i in range(n):
         if visited[i] == 0:
             dfs(i)
     return ans
-        
-
-// ─── 10 ───
-0 2 4 3 1
