@@ -16,7 +16,7 @@ def dfsOfGraph(n, edges):
             if visited[ni]==0:
                 dfs(ni)
                 
-    dfs(0)
+    # dfs(0)
     for i in range(n):
         if visited[i] == 0:
             dfs(i)

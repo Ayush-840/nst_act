@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6uvwyy3mzg7g`  
-**Submission Time:** 2026-11-30T17:42:22.198Z
+**Submission Time:** 2026-11-30T17:42:31.663Z
 
 ## Problem Statement
 
@@ -62,7 +62,7 @@ def dfsOfGraph(n, edges):
             if visited[ni]==0:
                 dfs(ni)
                 
-    dfs(0)
+    # dfs(0)
     for i in range(n):
         if visited[i] == 0:
             dfs(i)
