@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `girsht0mj0o7`  
-**Submission Time:** 2026-11-30T03:32:03.297Z
+**Submission Time:** 2026-11-30T08:45:11.401Z
 
 ## Problem Statement
 
@@ -42,7 +42,6 @@ Explanation
 ## Solution
 
 ```py
-// ─── 2 ───
 def convertToAdjList(n, adjMat):
     graph = {}
     for i in range(n):
@@ -53,15 +52,6 @@ def convertToAdjList(n, adjMat):
             if adjMat[i][j] == 1:
                 graph[i].append(j)      
     return graph
-
-// ─── 3 ───
-4 6
-0 1
-1 2
-2 3
-3 0
-0 2
-1 3
 ```
 
 ---
