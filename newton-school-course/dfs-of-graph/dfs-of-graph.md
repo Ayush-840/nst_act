@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6uvwyy3mzg7g`  
-**Submission Time:** 2026-11-30T17:41:48.572Z
+**Submission Time:** 2026-11-30T17:42:22.198Z
 
 ## Problem Statement
 
@@ -45,8 +45,7 @@ Thus dfs will be 0 2 4 3 1.
 
 ```py
 // ─── 5 ───
-import sys
-sys.setrecursionlimit(200000)
+
 def dfsOfGraph(n, edges):
     adj={}
     for i in range(n):

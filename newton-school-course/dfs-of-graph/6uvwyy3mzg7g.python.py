@@ -1,6 +1,5 @@
 // ─── 5 ───
-import sys
-sys.setrecursionlimit(200000)
+
 def dfsOfGraph(n, edges):
     adj={}
     for i in range(n):
