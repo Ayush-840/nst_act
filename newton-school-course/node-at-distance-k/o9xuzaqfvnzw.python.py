@@ -1,4 +1,3 @@
-// ─── 2 ───
 from collections import deque
 def bfs(n, edges, k, s):
     adj = {}
@@ -37,6 +36,3 @@ for i in range(m):
     edges.append([u, v])
 result = bfs(n, edges, k, s)
 print(*result)
-
-// ─── 10 ───
--1

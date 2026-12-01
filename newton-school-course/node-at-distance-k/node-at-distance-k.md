@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `o9xuzaqfvnzw`  
-**Submission Time:** 2026-12-01T12:24:52.276Z
+**Submission Time:** 2026-12-01T12:26:54.390Z
 
 ## Problem Statement
 
@@ -59,7 +59,6 @@ In the third sample, no vertices are at distance $2$ from vertex $1$, so the out
 ## Solution
 
 ```py
-// ─── 2 ───
 from collections import deque
 def bfs(n, edges, k, s):
     adj = {}
@@ -98,9 +97,6 @@ for i in range(m):
     edges.append([u, v])
 result = bfs(n, edges, k, s)
 print(*result)
-
-// ─── 10 ───
--1
 ```
 
 ---
