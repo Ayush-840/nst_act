@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `s4pkbyfr1rt2`  
-**Submission Time:** 2026-12-01T12:42:46.967Z
+**Submission Time:** 2026-12-01T13:12:44.411Z
 
 ## Problem Statement
 
@@ -51,7 +51,6 @@ Output:
 ## Solution
 
 ```py
-// ─── 2 ───
 # Your code here
 import sys
 sys.setrecursionlimit(200005)
@@ -91,13 +90,6 @@ for _ in range(t):
         u,v=map(int,input().split())
         edges.append([u,v])
     print(dfsOfGraph(n, edges))
-
-// ─── 3 ───
-1
-6 3
-1 2
-3 4
-5 6
 ```
 
 ---
