@@ -38,11 +38,5 @@ for i in range(m):
 result = bfs(n, edges, k, s)
 print(*result)
 
-// ─── 5 ───
-Traceback (most recent call last):
-  File "/box/script.py", line 31, in <module>
-    n, m, k, s = map(int, input().split())
-                          ~~~~~^^
-EOFError: EOF when reading a line
-
-Exited with error status 1
+// ─── 10 ───
+-1

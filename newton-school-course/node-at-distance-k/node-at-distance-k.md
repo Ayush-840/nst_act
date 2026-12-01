@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `o9xuzaqfvnzw`  
-**Submission Time:** 2026-12-01T12:23:42.882Z
+**Submission Time:** 2026-12-01T12:24:52.276Z
 
 ## Problem Statement
 
@@ -99,14 +99,8 @@ for i in range(m):
 result = bfs(n, edges, k, s)
 print(*result)
 
-// ─── 5 ───
-Traceback (most recent call last):
-  File "/box/script.py", line 31, in <module>
-    n, m, k, s = map(int, input().split())
-                          ~~~~~^^
-EOFError: EOF when reading a line
-
-Exited with error status 1
+// ─── 10 ───
+-1
 ```
 
 ---
