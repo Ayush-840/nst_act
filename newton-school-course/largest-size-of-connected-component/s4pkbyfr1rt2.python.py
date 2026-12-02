@@ -1,3 +1,4 @@
+// ─── 2 ───
 # Your code here
 import sys
 sys.setrecursionlimit(200005)
@@ -37,3 +38,10 @@ for _ in range(t):
         u,v=map(int,input().split())
         edges.append([u,v])
     print(dfsOfGraph(n, edges))
+
+// ─── 3 ───
+1
+6 3
+1 2
+3 4
+5 6
