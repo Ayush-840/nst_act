@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `u0ta1nwmrz22`  
-**Submission Time:** 2026-12-02T04:43:03.463Z
+**Submission Time:** 2026-12-02T06:30:28.796Z
 
 ## Problem Statement
 
@@ -43,16 +43,8 @@ Explanation:
 
 ## Solution
 
-```py
-def convertToAdjMatrix(n, adjList):
-    matrix=[]
-    for i in range(n):
-        row=[0]*n
-        matrix.append(row)
-    for i in range(n):
-        for j in adjList[i]:
-            matrix[i][j] = 1
-    return matrix
+```js
+c
 ```
 
 ---
