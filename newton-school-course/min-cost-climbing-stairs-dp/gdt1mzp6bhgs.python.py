@@ -3,8 +3,8 @@ sys.setrecursionlimit(20000006)
 
 def min_cost_climbing_stairs(cost):
         n = len(cost)
-        if n==0:
-            return 0
+        # if n==0:
+        #     return 0
         if n==1:
             return cost[0]
         dp = [0] * n
