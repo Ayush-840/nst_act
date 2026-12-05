@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `gdt1mzp6bhgs`  
-**Submission Time:** 2026-12-05T15:30:19.188Z
+**Submission Time:** 2026-12-05T17:38:33.065Z
 
 ## Problem Statement
 
@@ -42,8 +42,6 @@ sys.setrecursionlimit(20000006)
 
 def min_cost_climbing_stairs(cost):
         n = len(cost)
-        # if n==0:
-        #     return 0
         if n==1:
             return cost[0]
         dp = [0] * n
