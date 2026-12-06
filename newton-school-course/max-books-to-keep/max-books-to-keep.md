@@ -2,8 +2,8 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `52e62hn1h9w1`  
-**Submission Time:** 2026-12-02T06:22:31.435Z
+**Problem Slug:** `6kvzahnr7lhc`  
+**Submission Time:** 2026-12-06T19:52:31.958Z
 
 ## Problem Statement
 
@@ -60,15 +60,20 @@ Pick weights: 3, 3 → total = 6 ≤ 10 → maximum 2 items.
 ## Solution
 
 ```py
-def maxBook(W, weights):
+def maxBook(W, weights):    
+
     weights.sort()
-    total = 0
-    cnt = 0
-    for x in weights:
-        if total + x <= W:
-            total += x
-            cnt += 1
-    return cnt
+
+    sm = 0 
+
+    for i in weights:
+        if i <= W:
+            W -= i
+            sm += 1
+        else :
+            break 
+
+    return sm
 ```
 
 ---
