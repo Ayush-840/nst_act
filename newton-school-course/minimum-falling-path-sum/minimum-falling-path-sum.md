@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `1x93alr941n1`  
-**Submission Time:** 2026-12-06T13:40:08.747Z
+**Submission Time:** 2026-12-06T18:29:05.108Z
 
 ## Problem Statement
 
@@ -55,7 +55,6 @@ The path is: 1 → 4 → 7, with a total sum of 12.
 ## Solution
 
 ```py
-// ─── 10 ───
 def minFallingPathSum(grid):    
     n=len(grid)
     for i in range(1,n):
@@ -67,9 +66,6 @@ def minFallingPathSum(grid):
             elif j==n-1:
                 grid[i][j]=min(grid[i][j]+grid[i-1][j],grid[i][j]+grid[i-1][j-1])
     return min(grid[-1])
-
-// ─── 13 ───
-12
 ```
 
 ---
