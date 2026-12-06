@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `5m40azgqntv0`  
-**Submission Time:** 2026-12-06T18:13:55.588Z
+**Submission Time:** 2026-12-06T18:29:05.109Z
 
 ## Problem Statement
 
@@ -36,7 +36,6 @@ There is only one possible partition of this array. Partition : {6, 4}, {5, 2}. 
 ## Solution
 
 ```py
-// ─── 6 ───
 def countPartitions(nums, d):
     n=len(nums)
     total=sum(nums)
@@ -62,9 +61,6 @@ def countPartitions(nums, d):
         dp[i][target]=take+No_take
         return dp[i][target]
     return dfs(n-1,(total-d)//2)
-
-// ─── 10 ───
-1
 ```
 
 ---

@@ -1,4 +1,3 @@
-// ─── 6 ───
 def countPartitions(nums, d):
     n=len(nums)
     total=sum(nums)
@@ -24,6 +23,3 @@ def countPartitions(nums, d):
         dp[i][target]=take+No_take
         return dp[i][target]
     return dfs(n-1,(total-d)//2)
-
-// ─── 10 ───
-1
