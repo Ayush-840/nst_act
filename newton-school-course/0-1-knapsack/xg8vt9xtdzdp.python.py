@@ -1,4 +1,3 @@
-// ─── 2 ───
 def maxVal(weights, values, W):
     n=len(weights)
     dp=[[-1]*(W+1) for _ in range(n)]
@@ -16,9 +15,3 @@ def maxVal(weights, values, W):
         dp[i][target]=max(take,not_take)
         return dp[i][target]
     return dfs(n-1,W)
-
-// ─── 9 ───
-4
-10 40 30 50
-5 2 6 3
-5
