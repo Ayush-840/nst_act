@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `v82qsfoz4q1b`  
-**Submission Time:** 2026-12-06T07:12:26.603Z
+**Submission Time:** 2026-12-06T18:29:04.729Z
 
 ## Problem Statement
 
@@ -34,11 +34,6 @@ Longest increasing subsequence is of length 6. There are many subsequences of le
 ## Solution
 
 ```py
-// ─── 3 ───
-16
-0 8 4 12 2 10 6 14 1 9 5 13 3 11 7 15
-
-// ─── 7 ───
 def lengthOfLIS(nums):
     n=len(nums)
     dp=[1]*n
