@@ -1,10 +1,10 @@
-import heapq
-
+// ─── 5 ───
 class Solution:
     def sum_of_top_k_elements(self, heap, k):
+        heap.sort()
+        return sum(heap[:k])
         # code here
-        heapq.heapify(heap)
-        total = 0 
-        for _ in range(k):
-            total += heapq.heappop(heap)
-        return total
+
+// ─── 9 ───
+8
+4
