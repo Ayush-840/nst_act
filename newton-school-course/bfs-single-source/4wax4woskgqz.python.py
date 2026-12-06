@@ -1,8 +1,3 @@
-// ─── 15 ───
-2 0 4 3 1
-
-
-// ─── 17 ───
 from collections import deque
 def bfsOfGraph(n, edges, src):
     adj={}
