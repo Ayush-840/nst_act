@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `vk0nvtydxhmw`  
-**Submission Time:** 2026-12-05T15:36:14.689Z
+**Submission Time:** 2026-12-06T12:50:13.565Z
 
 ## Problem Statement
 
@@ -42,7 +42,6 @@ Here Tribonacci[0] = 0 and Tribonacci[7] = 24.
 ## Solution
 
 ```py
-// ─── 2 ───
 def tri(n):
     if n<=1:
         return n
@@ -53,9 +52,6 @@ def tri(n):
     for i in range(3,n+1):
         dp[i]=dp[i-3]+dp[i-2]+dp[i-1]
     return dp[n]
-
-// ─── 6 ───
--31
 ```
 
 ---

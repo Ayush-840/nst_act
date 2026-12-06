@@ -1,4 +1,3 @@
-// ─── 2 ───
 def tri(n):
     if n<=1:
         return n
@@ -9,6 +8,3 @@ def tri(n):
     for i in range(3,n+1):
         dp[i]=dp[i-3]+dp[i-2]+dp[i-1]
     return dp[n]
-
-// ─── 6 ───
--31
