@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `r1yrjuzaszhs`  
-**Submission Time:** 2026-12-06T08:57:42.883Z
+**Submission Time:** 2026-12-06T09:27:59.629Z
 
 ## Problem Statement
 
@@ -43,18 +43,19 @@ From the top- left corner, there are a total of 3 ways to reach the bottom- righ
 ## Solution
 
 ```py
-// ─── 2 ───
-def uniquePaths(m, n):
-    dp = [1] * n
-    for _ in range(1, m):
-        for j in range(1, n):
-            dp[j] += dp[j - 1]
-    return dp[-1]
-
-
-
 // ─── 5 ───
 3
+
+
+// ─── 9 ───
+def uniquePaths(m , n):
+    dp = [[1] * n for _ in range(m)]
+    for i in range(1, m):
+        for j in range(1, n):
+            dp[i][j] = dp[i-1][j] + dp[i][j-1]
+    return dp[m-1][n-1]
+    
+#Write your code here
 ```
 
 ---
