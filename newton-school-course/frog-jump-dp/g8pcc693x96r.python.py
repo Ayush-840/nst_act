@@ -1,4 +1,3 @@
-// ─── 2 ───
 def frogJump(heights):
     n=len(heights)
     if n<=1:
@@ -11,8 +10,3 @@ def frogJump(heights):
         tow = dp[i-2] + abs(heights[i]-heights[i-2])
         dp[i]=min(one,tow)
     return dp[n-1]
-
-
-
-// ─── 8 ───
-20

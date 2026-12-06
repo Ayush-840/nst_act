@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `g8pcc693x96r`  
-**Submission Time:** 2026-12-06T17:35:33.919Z
+**Submission Time:** 2026-12-06T18:29:05.079Z
 
 ## Problem Statement
 
@@ -69,7 +69,6 @@ Output:
 ## Solution
 
 ```py
-// ─── 2 ───
 def frogJump(heights):
     n=len(heights)
     if n<=1:
@@ -82,11 +81,6 @@ def frogJump(heights):
         tow = dp[i-2] + abs(heights[i]-heights[i-2])
         dp[i]=min(one,tow)
     return dp[n-1]
-
-
-
-// ─── 8 ───
-20
 ```
 
 ---
