@@ -1,4 +1,3 @@
-// ─── 2 ───
 def printLCS(text1 , text2):
     m=len(text1)
     n=len(text2)
@@ -27,7 +26,3 @@ def printLCS(text1 , text2):
         else:
             j += 1
     return ans
-
-
-// ─── 5 ───
-ace
