@@ -2,8 +2,8 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `h7su8vi0t7v2`  
-**Submission Time:** 2026-12-06T20:03:36.146Z
+**Problem Slug:** `z8q8vsvvtvs4`  
+**Submission Time:** 2026-12-07T00:16:43.140Z
 
 ## Problem Statement
 
@@ -49,16 +49,13 @@ Testcase 2: Popping 1, then 3 → sum = 4.
 ## Solution
 
 ```py
-// ─── 5 ───
+import heapq 
 class Solution:
     def sum_of_top_k_elements(self, heap, k):
+        # code h
         heap.sort()
-        return sum(heap[:k])
-        # code here
 
-// ─── 9 ───
-8
-4
+        return sum(heap[:k])
 ```
 
 ---
