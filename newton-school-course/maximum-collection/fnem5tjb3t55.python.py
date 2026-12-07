@@ -13,7 +13,7 @@ def max_coins(grid):
 
         if dp[i][j] != -1:
             return dp[i][j]
-
+            
         up = dfs(i-1, j)
         left = dfs(i, j-1)
 

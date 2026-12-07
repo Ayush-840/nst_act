@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `fnem5tjb3t55`  
-**Submission Time:** 2026-12-07T04:21:47.671Z
+**Submission Time:** 2026-12-07T04:35:00.977Z
 
 ## Problem Statement
 
@@ -71,7 +71,7 @@ def max_coins(grid):
 
         if dp[i][j] != -1:
             return dp[i][j]
-
+            
         up = dfs(i-1, j)
         left = dfs(i, j-1)
 
