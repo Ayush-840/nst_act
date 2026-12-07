@@ -2,8 +2,8 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `zox6er8vpcz3`  
-**Submission Time:** 2026-12-07T08:25:12.125Z
+**Problem Slug:** `4wax4woskgqz`  
+**Submission Time:** 2026-12-07T08:25:13.820Z
 
 ## Problem Statement
 
@@ -46,7 +46,6 @@ Thus, the BFS order is: 2 0 4 3 1
 
 ```py
 from collections import deque
-
 def bfsOfGraph(n, edges, src):
     adj={}
     for i in range(n):
@@ -54,21 +53,20 @@ def bfsOfGraph(n, edges, src):
     for u,v in edges:
         adj[u].append(v)
         adj[v].append(u)
-    que=deque()
-    visit=[0]*(n+1)
+
+    # return adj    
     ans=[]
-
-    que.append(src)
-    visit[src] = 1
-
-    while que:
-        node = que.popleft()
-        ans.append(node)
-        for nbr in adj[node]:
-            if visit[nbr] == 0:
-                visit[nbr] = 1
-                que.append(nbr)
-
+    visited=[0]*n
+    queue = deque()
+    queue.append(src)
+    visited[src]=1
+    while queue:
+        e=queue.popleft()
+        ans.append(e)
+        for node in adj[e]:
+            if visited[node]==0:
+                queue.append(node)
+                visited[node]=1
     return ans
 ```
 
