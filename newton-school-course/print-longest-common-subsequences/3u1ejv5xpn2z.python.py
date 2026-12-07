@@ -13,7 +13,7 @@ def printLCS(text1 , text2):
         else:
             dp[i][j] = max(dfs(i+1,j),dfs(i,j+1))
         return dp[i][j]
-    length=dfs(0,0)
+    dfs(0,0)
     i=0
     j=0
     ans=""

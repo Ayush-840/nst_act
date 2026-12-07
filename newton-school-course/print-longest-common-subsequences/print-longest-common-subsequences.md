@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `3u1ejv5xpn2z`  
-**Submission Time:** 2026-12-07T04:00:44.303Z
+**Submission Time:** 2026-12-07T04:00:59.523Z
 
 ## Problem Statement
 
@@ -53,7 +53,7 @@ def printLCS(text1 , text2):
         else:
             dp[i][j] = max(dfs(i+1,j),dfs(i,j+1))
         return dp[i][j]
-    length=dfs(0,0)
+    dfs(0,0)
     i=0
     j=0
     ans=""
