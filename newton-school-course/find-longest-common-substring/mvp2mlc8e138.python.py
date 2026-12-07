@@ -1,4 +1,3 @@
-// ─── 2 ───
 # Your code here
 x=input()
 y=input()
@@ -23,6 +22,3 @@ def longes(x,y):
             ans = max(ans,dfs(i,j))
     return ans
 print(longes(x, y))
-
-// ─── 5 ───
-4

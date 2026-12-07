@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `mvp2mlc8e138`  
-**Submission Time:** 2026-12-07T04:18:06.292Z
+**Submission Time:** 2026-12-07T04:34:59.834Z
 
 ## Problem Statement
 
@@ -31,7 +31,6 @@ Testcase 1: cdgh is the longest substring present in both of the strings.
 ## Solution
 
 ```py
-// ─── 2 ───
 # Your code here
 x=input()
 y=input()
@@ -56,9 +55,6 @@ def longes(x,y):
             ans = max(ans,dfs(i,j))
     return ans
 print(longes(x, y))
-
-// ─── 5 ───
-4
 ```
 
 ---
