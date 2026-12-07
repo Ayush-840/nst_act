@@ -1,4 +1,3 @@
-// ─── 2 ───
 def minInsertions(s):
     n=len(s)
     dp=[[-1]*n for _ in range(n)]
@@ -18,6 +17,3 @@ def minInsertions(s):
 
     # return dfs(0,n-1)
     return n - dfs(0,n-1)
-
-// ─── 6 ───
-2

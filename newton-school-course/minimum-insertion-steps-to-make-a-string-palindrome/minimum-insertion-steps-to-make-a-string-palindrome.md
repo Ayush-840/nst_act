@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `eyponfg8ewon`  
-**Submission Time:** 2026-12-07T05:43:33.558Z
+**Submission Time:** 2026-12-07T06:25:46.756Z
 
 ## Problem Statement
 
@@ -34,7 +34,6 @@ The string can be converted to "mbdadbm" or "mdbabdm".
 ## Solution
 
 ```py
-// ─── 2 ───
 def minInsertions(s):
     n=len(s)
     dp=[[-1]*n for _ in range(n)]
@@ -54,9 +53,6 @@ def minInsertions(s):
 
     # return dfs(0,n-1)
     return n - dfs(0,n-1)
-
-// ─── 6 ───
-2
 ```
 
 ---
