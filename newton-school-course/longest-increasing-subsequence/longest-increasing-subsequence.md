@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `v82qsfoz4q1b`  
-**Submission Time:** 2026-12-07T03:38:49.518Z
+**Submission Time:** 2026-12-07T03:49:46.312Z
 
 ## Problem Statement
 
@@ -42,7 +42,6 @@ def lengthOfLIS(nums):
             if nums[i]>nums[j]:
                 dp[i]=max(dp[i],dp[j]+1)
     return max(dp)
-# Write your code here
 ```
 
 ---
