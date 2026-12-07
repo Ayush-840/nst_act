@@ -1,8 +1,3 @@
-// ─── 7 ───
-3
-
-
-// ─── 8 ───
 def longestCommonSubsequence(text1, text2):
     m=len(text1)
     n=len(text2)

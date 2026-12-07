@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `tzldhn615za2`  
-**Submission Time:** 2026-12-07T03:33:40.847Z
+**Submission Time:** 2026-12-07T03:49:51.801Z
 
 ## Problem Statement
 
@@ -38,11 +38,6 @@ The longest common subsequence of text1 and text2 is "ace" with a length of 3.
 ## Solution
 
 ```py
-// ─── 7 ───
-3
-
-
-// ─── 8 ───
 def longestCommonSubsequence(text1, text2):
     m=len(text1)
     n=len(text2)
