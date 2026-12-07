@@ -1,4 +1,3 @@
-// ─── 2 ───
 def longestPalindromeSubseq(s):
     n=len(s)
     dp=[[-1]*n for _ in range(n)]
@@ -16,7 +15,3 @@ def longestPalindromeSubseq(s):
         return dp[i][j]
     
     return dfs(0,n-1)
-
-// ─── 6 ───
-7
-xbcrcdb
