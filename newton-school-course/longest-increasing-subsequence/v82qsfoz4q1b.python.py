@@ -1,4 +1,3 @@
-// ─── 5 ───
 def lengthOfLIS(nums):
     n=len(nums)
     dp=[1]*n
@@ -7,6 +6,3 @@ def lengthOfLIS(nums):
             if nums[i]>nums[j]:
                 dp[i]=max(dp[i],1+dp[j])
     return max(dp)
-
-// ─── 7 ───
-6
