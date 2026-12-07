@@ -2,8 +2,8 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `g8pcc693x96r`  
-**Submission Time:** 2026-12-07T06:25:46.743Z
+**Problem Slug:** `o637ih38it3s`  
+**Submission Time:** 2026-12-07T07:06:41.471Z
 
 ## Problem Statement
 
@@ -70,17 +70,19 @@ Output:
 
 ```py
 def frogJump(heights):
-    n=len(heights)
-    if n<=1:
+    n = len(heights)
+    if n <= 1:
         return 0
-    dp=[-1]*(n+1)
-    dp[0]=0
-    dp[1]=abs(heights[1]-heights[0])
-    for i in range(2,n):
-        one=dp[i-1] + abs(heights[i]-heights[i-1])
-        tow = dp[i-2] + abs(heights[i]-heights[i-2])
-        dp[i]=min(one,tow)
-    return dp[n-1]
+
+    dp = [0] * n
+    dp[0] = 0
+    dp[1] = abs(heights[1] - heights[0])
+    for i in range(2, n):
+        one = dp[i - 1] + abs(heights[i] - heights[i - 1])
+        two = dp[i - 2] + abs(heights[i] - heights[i - 2])
+        dp[i] = min(one, two)
+
+    return dp[n - 1]
 ```
 
 ---
