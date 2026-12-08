@@ -2,36 +2,37 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `95lml0560c4z`  
-**Submission Time:** 2026-12-08T19:39:11.403Z
+**Problem Slug:** `yy0w8vggr2a4`  
+**Submission Time:** 2026-12-08T19:41:14.760Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/95lml0560c4z)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/yy0w8vggr2a4)
 ## Solution
 
 ```js
+const { application } = require('express');
+dotenv.config();
+let count=0;
+const app = http.createServer((req, res) => {
+    // Write your logic here
+    if(req.method==="GET" && req.url=="/visit"){
+        count+=1
+        res.writeHead(200,{"content-type":"application/json"});
+        res.end(JSON.stringify({count}))
+    }
+    else{res.writeHead(404,{"content-type":"application/json"})
+    res.end(JSON.stringify({message:"Not Found"}))}
+});
+const PORT = process.env.PORT;
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
+});
+module.exports = app;
+const dotenv = require('dotenv');
 const http = require('http');
-const server = http.createServer((req, res) => {
-  // Your code here
-});
-server.listen(3000, () => {
-  console.log('Server listening on port 3000');
-});
-  if(req.method==="GET" && req.url==="/"){
-    res.writeHead(200,{"content-type":"text/plain"})
-  }else if(req.method==="GET" && req.url.startsWith("/item/")){
-    res.end("Home page")
-    const id = url.split("/")[2]
-  }else{
-    res.writeHead(200,{"content-type":"text/plain"})
-    res.end(`Fetching item with id ${id}`)
-    res.writeHead(404,{"content-type":"text/plain"})
-  }
-    res.end("404 Not Found")
-module.exports = { server };
 ```
 
 ---
