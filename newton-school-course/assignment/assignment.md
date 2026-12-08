@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pz8tko41uo1n`  
-**Submission Time:** 2026-12-08T16:26:06.140Z
+**Submission Time:** 2026-12-08T16:27:21.066Z
 
 ## Problem Statement
 
@@ -21,11 +21,14 @@ const reader = fs.createReadStream(
 reader.on('data', (chunk) => {
     console.log('Got data');
 });
+reader.on('errror',()=>{
 // TODO: Add an event listener to handle
 // stream errors gracefully.
 // Instead of crashing, print:
 // "Error: File could not be found!"
 // DO NOT MODIFY ABOVE CODE
+    console.log( "Error: File could not be found!"")
+})
 // DO NOT MODIFY BELOW THIS LINE
 module.exports = { reader };
 ```
