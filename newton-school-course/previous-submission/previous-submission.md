@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `95lml0560c4z`  
-**Submission Time:** 2026-12-08T19:39:16.590Z
+**Submission Time:** 2026-12-08T19:39:37.945Z
 
 ## Problem Statement
 
@@ -13,8 +13,25 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/95lml0
 ## Solution
 
 ```js
-/node_modules
-package-lock.json
+const http = require('http');
+const server = http.createServer((req, res) => {
+  // Your code here
+});
+server.listen(3000, () => {
+  console.log('Server listening on port 3000');
+});
+  if(req.method==="GET" && req.url==="/"){
+    res.writeHead(200,{"content-type":"text/plain"})
+  }else if(req.method==="GET" && req.url.startsWith("/item/")){
+    res.end("Home page")
+    const id = req.url.split("/")[2]
+  }else{
+    res.writeHead(200,{"content-type":"text/plain"})
+    res.end(`Fetching item with id ${id}`)
+    res.writeHead(404,{"content-type":"text/plain"})
+  }
+    res.end("404 Not Found")
+module.exports = { server };
 ```
 
 ---
