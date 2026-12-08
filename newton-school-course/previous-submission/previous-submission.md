@@ -2,24 +2,46 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `3rfsdjdfsbtt`  
-**Submission Time:** 2026-12-08T11:27:04.273Z
+**Problem Slug:** `c7lhifgi6q0e`  
+**Submission Time:** 2026-12-08T11:28:46.224Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/3rfsdjdfsbtt)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/c7lhifgi6q0e)
 ## Solution
 
 ```js
-//create the file and add the required content.
-const fs=require("fs")
-const content="Welcome to the FS Module!"
-fs.writeFileSync("src/welcome.txt",content);
-console.log(content)
-// const fileData = fs.readFileSync("src/welcome.txt", "utf8");
-// console.log(fileData)
+OS: "Operating Systems"
+        };
+        return subjects[code]
+    }
+};
+module.exports={subject}
+// const subject = {
+//     name: "AP",
+//     getDuration() {
+//         return "6 Months";
+//     },
+//     fullForm(code) {
+//         const subjects = {
+//             AP: "Advanced Programming",
+//             DSA: "Data Structures and Algorithms",
+//             DBMS: "Database Management System",
+//             OS: "Operating Systems"
+//         };
+//         return subjects[code];
+//     }
+// };
+// module.exports = { subject };
+            DBMS: "Database Management System",
+            DSA: "Data Structures and Algorithms",
+            AP: "Advanced Programming",
+        const subjects = {
+    fullForm(code) {
+    },
+        return "6 Months";
 ```
 
 ---
