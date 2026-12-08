@@ -2,26 +2,29 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `xhgxjcz06y4e`  
-**Submission Time:** 2026-12-08T11:56:37.641Z
+**Problem Slug:** `t9npmv0uemq7`  
+**Submission Time:** 2026-12-08T12:03:27.247Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/xhgxjcz06y4e)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/t9npmv0uemq7)
 ## Solution
 
 ```js
-let PI=3.14
-function max(num1,num2){
-    if(num1>num2){
-        return num1
-    }else{
-        return num2
-    }
+// Write your code here...
+let count = 0;
+function increment(count){
+    return count++
 }
-module.exports={PI,max}
+function decrement(count){
+    return count--
+}
+function getCount(count){
+    return count
+}
+module.exports={increment,decrement,getCount}
 ```
 
 ---
