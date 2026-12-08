@@ -12,3 +12,4 @@ const subject = {
         };
     }
 };
+module.exports(subject)
