@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `m4jj9o4pzlkf`  
-**Submission Time:** 2026-12-08T16:38:16.202Z
+**Submission Time:** 2026-12-08T16:38:22.377Z
 
 ## Problem Statement
 
@@ -13,18 +13,11 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/m4jj9o
 ## Solution
 
 ```js
-const server = http.createServer((req, res) => {
-  // Your code here
-  res.writeHead(200,{
-    "content-type":"text/plain"
-  });
-  res.end(`Hello World`);
+// Your code here
 });
-server.listen(3000, () => {
-  console.log('Server is running on port 3000');
-});
+//write your code to listen to port 3000
 module.exports = server;
-const { text } = require('stream/consumers');
+const server = http.createServer((req, res) => {
 const http = require('http');
 ```
 
