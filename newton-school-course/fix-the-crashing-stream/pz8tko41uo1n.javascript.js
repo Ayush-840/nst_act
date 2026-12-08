@@ -12,7 +12,7 @@ reader.on('errror',()=>{
 // Instead of crashing, print:
 // "Error: File could not be found!"
 // DO NOT MODIFY ABOVE CODE
-    console.log( "Error: File could not be found!")
+    console.log("Error: File could not be found!")
 })
 // DO NOT MODIFY BELOW THIS LINE
 module.exports = { reader };

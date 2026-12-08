@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pz8tko41uo1n`  
-**Submission Time:** 2026-12-08T16:27:21.521Z
+**Submission Time:** 2026-12-08T16:27:44.109Z
 
 ## Problem Statement
 
@@ -34,7 +34,7 @@ reader.on('errror',()=>{
 // Instead of crashing, print:
 // "Error: File could not be found!"
 // DO NOT MODIFY ABOVE CODE
-    console.log( "Error: File could not be found!")
+    console.log("Error: File could not be found!")
 })
 // DO NOT MODIFY BELOW THIS LINE
 module.exports = { reader };
