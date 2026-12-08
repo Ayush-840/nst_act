@@ -2,31 +2,42 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `rlpi4v08zu9u`  
-**Submission Time:** 2026-12-08T16:52:17.237Z
+**Problem Slug:** `0zbh8fo2c9ss`  
+**Submission Time:** 2026-12-08T16:56:04.103Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/rlpi4v08zu9u)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/0zbh8fo2c9ss)
 ## Solution
 
 ```js
+import http from 'http';
+import fs from 'fs';
+import path from 'path';
+import { fileURLToPath } from 'url';
+const __filename = fileURLToPath(import.meta.url);
+const __dirname = path.dirname(__filename);
+const PORT = 3000;
+const FILE_PATH = path.join(__dirname, 'orders.txt');
 const server = http.createServer((req, res) => {
-  // Your routing logic here
+  fs.readFile(FILE_PATH, 'utf8', (err, data) => {
+    if (err) {
+      res.writeHead(500, { 'Content-Type': 'application/json' });
+      res.end(JSON.stringify({ error: 'Failed to read orders file' }));
+      return;
+    }
+    const totalOrders = data
+      .split(/\r?\n/)
+      .filter((line) => line.trim() !== '').length;
+    res.writeHead(200, { 'Content-Type': 'application/json' });
+    res.end(JSON.stringify({ totalOrders }));
+  });
 });
-server.listen(3000, () => {
-  console.log('Server running on port 3000');
+server.listen(PORT, () => {
+  console.log(`Server listening on port ${PORT}`);
 });
-  if(req.url==='/about'){
-    res.writeHead(200,{"content-type":"text/plain"})
-  }else{
-    res.end("About Us Page")
-    res.writeHead(404,{"content-type":"text/plain"})
-  }
-module.exports = server;
-    res.end("Not Found")
 ```
 
 ---
