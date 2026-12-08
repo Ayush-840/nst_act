@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `0600qrbj0oo6`  
-**Submission Time:** 2026-12-08T11:52:32.117Z
+**Submission Time:** 2026-12-08T11:54:10.358Z
 
 ## Problem Statement
 
@@ -31,10 +31,9 @@ Welcome, Aman!
 ## Solution
 
 ```js
-function greet(name){
-    return `Welcome, ${name}!`
-}
-module.exports={greet}
+//create greet.js and export the function, import here and use
+const {greet} = require('./greet')
+console.log(greet("Aman"))
 ```
 
 ---
