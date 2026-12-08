@@ -1,12 +1,11 @@
 const http = require('http');
 const fs = require('fs');
 const server = http.createServer((req, res) => {
-  // Your code here
 });
 server.listen(3000, () => {
   console.log('Server is listening on port 3000');
   if (req.method === "GET" && req.url === "/read"){
-  } else{
+  }else{
         res.statusCode = 404;
         res.end("Not Found");
     }
@@ -17,4 +16,5 @@ server.listen(3000, () => {
       }
         res.statusCode=200
         res.end(data)
+  // Your code here
 module.exports = server;
