@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `3rfsdjdfsbtt`  
-**Submission Time:** 2026-12-08T11:26:17.260Z
+**Submission Time:** 2026-12-08T11:27:04.273Z
 
 ## Problem Statement
 
@@ -16,10 +16,10 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/3rfsdj
 //create the file and add the required content.
 const fs=require("fs")
 const content="Welcome to the FS Module!"
-// fs.writeFileSync("src/welcome.txt",content);
-// console.log(content)
-const fileData = fs.readFileSync("src/welcome.txt", "utf8");
-console.log(fileData)
+fs.writeFileSync("src/welcome.txt",content);
+console.log(content)
+// const fileData = fs.readFileSync("src/welcome.txt", "utf8");
+// console.log(fileData)
 ```
 
 ---
