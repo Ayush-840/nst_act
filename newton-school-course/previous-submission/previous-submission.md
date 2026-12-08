@@ -2,18 +2,46 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `5f4972daolmo`  
-**Submission Time:** 2026-12-08T18:26:19.462Z
+**Problem Slug:** `6cz51v1km7ls`  
+**Submission Time:** 2026-12-08T18:35:41.682Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/5f4972daolmo)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/6cz51v1km7ls)
 ## Solution
 
 ```js
-PORT=3000
+file = "team.html";
+    }
+    else if (req.url === "/careers") {
+        file = "careers.html";
+    }
+    else {
+        file = "error.html";
+        res.statusCode = 404;
+    }
+    res.setHeader("Content-Type", "text/html");
+    fs.readFile("src/project/" + file, "utf8", (err, data) => {
+        if (err) {
+            res.statusCode = 500;
+            res.end("Internal Server Error");
+            return;
+        }
+        res.end(data);
+    });
+});
+const PORT = process.env.PORT || 8080;
+app.listen(PORT, () => {
+    console.log(`Server running at http://localhost:${PORT}`);
+});
+module.exports = app;
+    else if (req.url === "/team") {
+    }
+        file = "services.html";
+    if (req.url === "/") {
+    let file = "";
 ```
 
 ---
