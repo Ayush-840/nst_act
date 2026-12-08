@@ -2,37 +2,26 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `e5ji8p937coz`  
-**Submission Time:** 2026-12-08T16:35:01.571Z
+**Problem Slug:** `m4jj9o4pzlkf`  
+**Submission Time:** 2026-12-08T16:39:49.894Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/e5ji8p937coz)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/m4jj9o4pzlkf)
 ## Solution
 
 ```js
-};
-    chatRoom: typeof chatRoom !== 'undefined' ? chatRoom : null
-module.exports = {
-// DO NOT MODIFY BELOW THIS LINE
-// TODO 4: Trigger the 'message' event once
-//         "Analytics: Incrementing message count."
-//         It should log:
-// TODO 3: Register second listener for 'message' event
-//         "Console Logger: New message received!"
-//         It should log:
-chatRoom.emit('message')
-// TODO 2: Register first listener for 'message' event
+// Your code here
+});
+//write your code to listen to port 3000
+const server = http.createServer((req, res) => {
+const http = require('http');
+server.listen(3000,()=>{
+  console.log("port")
 })
-chatRoom.on('message',()=>{
-   console.log("Analytics: Incrementing message count.")
-})
-chatRoom.on('message',()=>{
-    console.log("Console Logger: New message received!")
-//         named chatRoom
-const chatRoom = new EventEmitter()
+module.exports = server;
 ```
 
 ---
