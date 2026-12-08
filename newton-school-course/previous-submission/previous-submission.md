@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `ofioy1w8a0mb`  
-**Submission Time:** 2026-12-08T16:10:31.349Z
+**Submission Time:** 2026-12-08T16:10:38.489Z
 
 ## Problem Statement
 
@@ -16,11 +16,6 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/ofioy1
 const EventEmitter = require('events');
 // TODO 1: Create an EventEmitter instance named deliveryTracker
 deliveryTracker.emit('delivered')
-// TODO 2: Setup a listener for the 'delivered' event
-//         When fired, print:
-//         "Food has arrived! Enjoy your meal."
-// TODO 3: Emit the 'delivered' event
-// DO NOT MODIFY BELOW THIS LINE
 module.exports = { 
     deliveryTracker: typeof deliveryTracker !== 'undefined' 
         ? deliveryTracker 
