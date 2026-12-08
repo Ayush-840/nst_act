@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `c2lms9ue1ao2`  
-**Submission Time:** 2026-12-08T19:02:26.201Z
+**Submission Time:** 2026-12-08T19:02:30.994Z
 
 ## Problem Statement
 
@@ -13,27 +13,25 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/c2lms9
 ## Solution
 
 ```js
-const dotenv = require("dotenv");
 const app = http.createServer((req, res) => {
     // Write your routing logic here
+    if(req.url==="/login"){
+        res.writeHead(200,{"content-Type":"text/plain"});
+        res.end("Please Login");
+    }else if(req.url==="/dashboard"){
+        res.writeHead(200,{"content-Type":"text/plain"});
+        res.end("Welcome to your Dashboard");
+    }else{
+        res.writeHead(404,{"content-Type":"text/plain"});
+        res.end("Page Not Found");
+    }
 });
 dotenv.config();
 const PORT = process.env.PORT;
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
-    if(req.url==="/login"){
-        res.writeHead(200,{"content-type":"text/plain"})
-    }else if(req.url==="/dashboard"){
-        res.end("Please Login")
-        res.writeHead(200,{"content-type":"text/plain"})
-    }else{
-        res.end("Welcome to your Dashboard")
-        res.writeHead(400,{"content-type":"text/plain"})
-    }
-        res.end("Page Not Found")
 module.exports = app;
-const http = require("http");
 ```
 
 ---
