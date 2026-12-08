@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6cz51v1km7ls`  
-**Submission Time:** 2026-12-08T18:35:17.220Z
+**Submission Time:** 2026-12-08T18:35:41.419Z
 
 ## Problem Statement
 
@@ -64,21 +64,26 @@ file = "team.html";
         file = "error.html";
         res.statusCode = 404;
     }
-//     res.setHeader("Content-Type", "text/html");
-//     fs.readFile("src/project/" + file, "utf8", (err, data) => {
-//         if (err) {
-//             res.statusCode = 500;
-//             res.end("Internal Server Error");
-//             return;
-//         }
-//         res.end(data);
-//     });
-// });
+    res.setHeader("Content-Type", "text/html");
+    fs.readFile("src/project/" + file, "utf8", (err, data) => {
+        if (err) {
+            res.statusCode = 500;
+            res.end("Internal Server Error");
+            return;
+        }
+        res.end(data);
+    });
+});
 const PORT = process.env.PORT || 8080;
 app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
 });
 module.exports = app;
+    else if (req.url === "/team") {
+    }
+        file = "services.html";
+    if (req.url === "/") {
+    let file = "";
 ```
 
 ---
