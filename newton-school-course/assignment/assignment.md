@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `el48bfii4207`  
-**Submission Time:** 2026-12-08T19:10:47.789Z
+**Submission Time:** 2026-12-08T19:17:24.421Z
 
 ## Problem Statement
 
@@ -16,16 +16,22 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/el48bf
 const http = require('http');
 const fs = require('fs');
 const server = http.createServer((req, res) => {
-  // Your code here
 });
 server.listen(3000, () => {
   console.log('Server is listening on port 3000');
   if (req.method === "GET" && req.url === "/read"){
-  } else{
+  }else{
         res.statusCode = 404;
         res.end("Not Found");
     }
 });
+    fs.readFile("message.txt","utf8",(err,data)=>{
+      if(data){
+    })
+      }
+        res.statusCode=200
+        res.end(data)
+  // Your code here
 module.exports = server;
 ```
 
