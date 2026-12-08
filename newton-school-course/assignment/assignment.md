@@ -2,35 +2,35 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `pz8tko41uo1n`  
-**Submission Time:** 2026-12-08T16:27:21.066Z
+**Problem Slug:** `e5ji8p937coz`  
+**Submission Time:** 2026-12-08T16:31:34.392Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/pz8tko41uo1n)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/e5ji8p937coz)
 ## Solution
 
 ```js
-const fs = require('fs');
-const path = require('path');
-const reader = fs.createReadStream(
-    path.join(__dirname, 'missing_users.csv')
-);
-reader.on('data', (chunk) => {
-    console.log('Got data');
-});
-reader.on('errror',()=>{
-// TODO: Add an event listener to handle
-// stream errors gracefully.
-// Instead of crashing, print:
-// "Error: File could not be found!"
-// DO NOT MODIFY ABOVE CODE
-    console.log( "Error: File could not be found!"")
+// TODO 2: Register first listener for 'message' event
+//         It should log:
+//         "Console Logger: New message received!"
+chatRoom.on("message",()=>{
+    console.log("Console Logger: New message received!")
 })
+chatRoom.on("message",()=>{
+    console.log("Analytics: Incrementing message count.")
+})
+// TODO 3: Register second listener for 'message' event
+//         It should log:
+//         "Analytics: Incrementing message count."
+chatRoom.emit("message")
+// TODO 4: Trigger the 'message' event once
 // DO NOT MODIFY BELOW THIS LINE
-module.exports = { reader };
+module.exports = {
+    chatRoom: typeof chatRoom !== 'undefined' ? chatRoom : null
+};
 ```
 
 ---
