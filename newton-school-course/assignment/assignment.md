@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `d6j8jlq7sz9g`  
-**Submission Time:** 2026-12-08T17:41:41.527Z
+**Submission Time:** 2026-12-08T17:41:52.600Z
 
 ## Problem Statement
 
@@ -13,6 +13,9 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/d6j8jl
 ## Solution
 
 ```js
+const http = require('http');
+const dotenv = require('dotenv');
+dotenv.config();
 const app = http.createServer((req, res) => {
     if (req.method === 'POST' && req.url === '/feedback') {
         let bodyChunks = '';
@@ -37,9 +40,6 @@ app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
 module.exports = app;
-dotenv.config();
-const dotenv = require('dotenv');
-const http = require('http');
 ```
 
 ---

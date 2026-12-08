@@ -1,3 +1,6 @@
+const http = require('http');
+const dotenv = require('dotenv');
+dotenv.config();
 const app = http.createServer((req, res) => {
     if (req.method === 'POST' && req.url === '/feedback') {
         let bodyChunks = '';
@@ -22,6 +25,3 @@ app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
 module.exports = app;
-dotenv.config();
-const dotenv = require('dotenv');
-const http = require('http');
