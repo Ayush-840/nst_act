@@ -2,37 +2,36 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `el48bfii4207`  
-**Submission Time:** 2026-12-08T19:16:14.886Z
+**Problem Slug:** `95lml0560c4z`  
+**Submission Time:** 2026-12-08T19:39:12.363Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/el48bfii4207)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/95lml0560c4z)
 ## Solution
 
 ```js
 const http = require('http');
-const fs = require('fs');
 const server = http.createServer((req, res) => {
   // Your code here
 });
 server.listen(3000, () => {
-  console.log('Server is listening on port 3000');
-  if (req.method === "GET" && req.url === "/read"){
-  }else{
-        res.statusCode = 404;
-        res.end("Not Found");
-    }
+  console.log('Server listening on port 3000');
 });
-    fs.readFile("message.txt","utf8",(err,data)=>{
-      if(data){
-    })
-      }
-        res.statusCode=200
-        res.end(data)
-module.exports = server;
+  if(req.method==="GET" && req.url==="/"){
+    res.writeHead(200,{"content-type":"text/plain"})
+  }else if(req.method==="GET" && req.url.startsWith("/item/")){
+    res.end("Home page")
+    const id = url.split("/")[2]
+  }else{
+    res.writeHead(200,{"content-type":"text/plain"})
+    res.end(`Fetching item with id ${id}`)
+    res.writeHead(404,{"content-type":"text/plain"})
+  }
+    res.end("404 Not Found")
+module.exports = { server };
 ```
 
 ---
