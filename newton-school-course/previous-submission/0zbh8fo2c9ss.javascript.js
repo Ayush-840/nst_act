@@ -13,7 +13,7 @@ server.listen(3000,()=>{
 })
     const filepath=path.join(__dirname,"orders.txt")
 const server = http.createServer((req,res)=>{
-    fs.readFile(filepath,(err,data)=>{
+    fs.readFile(filepath,"utf8",(err,data)=>{
      const totalOrders = data.trim().split("\n").length;
     })
 })
