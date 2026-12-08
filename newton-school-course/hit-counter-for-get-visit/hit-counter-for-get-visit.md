@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `yy0w8vggr2a4`  
-**Submission Time:** 2026-12-08T19:46:31.944Z
+**Submission Time:** 2026-12-08T19:48:18.035Z
 
 ## Problem Statement
 
@@ -50,7 +50,7 @@ const count=0
     }else{
         res.writeHead(404,{"content-type":"application/json "})
     }
-        res.end("Not Found message")
+        res.end(JSON.stringify({message:"Not Found"}))}
 module.exports = app;
 ```
 

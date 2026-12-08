@@ -14,5 +14,5 @@ const count=0
     }else{
         res.writeHead(404,{"content-type":"application/json "})
     }
-        res.end("Not Found message")
+        res.end(JSON.stringify({message:"Not Found"}))}
 module.exports = app;
