@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `t9npmv0uemq7`  
-**Submission Time:** 2026-12-08T12:08:50.667Z
+**Submission Time:** 2026-12-08T12:10:32.862Z
 
 ## Problem Statement
 
@@ -34,7 +34,7 @@ const counter = (()=>{
         count=count+1
         count = count-1
 ()
-module.exports={counter}
+module.exports=counter
 ```
 
 ---
