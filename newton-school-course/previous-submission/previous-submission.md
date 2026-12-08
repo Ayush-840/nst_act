@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6cz51v1km7ls`  
-**Submission Time:** 2026-12-08T18:35:41.682Z
+**Submission Time:** 2026-12-08T18:35:48.846Z
 
 ## Problem Statement
 
@@ -32,15 +32,15 @@ file = "team.html";
         res.end(data);
     });
 });
+    else if (req.url === "/team") {
+    }
+        file = "services.html";
+    if (req.url === "/") {
 const PORT = process.env.PORT || 8080;
 app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
 });
 module.exports = app;
-    else if (req.url === "/team") {
-    }
-        file = "services.html";
-    if (req.url === "/") {
     let file = "";
 ```
 
