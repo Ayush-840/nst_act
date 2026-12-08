@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `c7lhifgi6q0e`  
-**Submission Time:** 2026-12-08T11:28:45.623Z
+**Submission Time:** 2026-12-08T11:30:57.735Z
 
 ## Problem Statement
 
@@ -39,35 +39,20 @@ Data Structures and Algorithms
 ## Solution
 
 ```js
-OS: "Operating Systems"
+const subject = {
+    name: "AP",
+    getDuration() {
+        return "6 Months";
+    },
+    fullForm(code) {
+        const subjects= {
+            AP: "Advanced Programming",
+            DSA: "Data Structures and Algorithms",
+            DBMS: "Database Management System",
+            OS: "Operating Systems"
         };
-        return subjects[code]
     }
 };
-module.exports={subject}
-// const subject = {
-//     name: "AP",
-//     getDuration() {
-//         return "6 Months";
-//     },
-//     fullForm(code) {
-//         const subjects = {
-//             AP: "Advanced Programming",
-//             DSA: "Data Structures and Algorithms",
-//             DBMS: "Database Management System",
-//             OS: "Operating Systems"
-//         };
-//         return subjects[code];
-//     }
-// };
-// module.exports = { subject };
-            DBMS: "Database Management System",
-            DSA: "Data Structures and Algorithms",
-            AP: "Advanced Programming",
-        const subjects = {
-    fullForm(code) {
-    },
-        return "6 Months";
 ```
 
 ---
