@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pz8tko41uo1n`  
-**Submission Time:** 2026-12-08T16:27:44.109Z
+**Submission Time:** 2026-12-08T16:28:08.540Z
 
 ## Problem Statement
 
@@ -28,7 +28,7 @@ const reader = fs.createReadStream(
 reader.on('data', (chunk) => {
     console.log('Got data');
 });
-reader.on('errror',()=>{
+reader.on('errror',(err)=>{
 // TODO: Add an event listener to handle
 // stream errors gracefully.
 // Instead of crashing, print:

@@ -6,7 +6,7 @@ const reader = fs.createReadStream(
 reader.on('data', (chunk) => {
     console.log('Got data');
 });
-reader.on('errror',()=>{
+reader.on('errror',(err)=>{
 // TODO: Add an event listener to handle
 // stream errors gracefully.
 // Instead of crashing, print:
