@@ -2,28 +2,31 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `nbxmbj4qzgbh`  
-**Submission Time:** 2026-12-08T16:12:32.671Z
+**Problem Slug:** `8ii4se5qkvxa`  
+**Submission Time:** 2026-12-08T16:13:23.001Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/nbxmbj4qzgbh)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/8ii4se5qkvxa)
 ## Solution
 
 ```js
-const EventEmitter = require('events');
-// BUG: The emit and listener are in the wrong order.
-// Fix the code so that "Ka-ching! An item was sold."
-// is printed to the console.
-const store = new EventEmitter();
-store.on('sale', () => {
-// DO NOT MODIFY BELOW THIS LINE
-module.exports = { store };
-    console.log("Ka-ching! An item was sold.");
+const fs = require('fs');
+const path = require('path');
+const filePath = path.join(__dirname, 'secret.txt');
+const reader = fs.createReadStream(filePath, 'utf-8');
+reader.on('data', (chunk) => {
+    console.log(chunk);
 });
-store.emit('sale');
+// TODO 1: Create a read stream for secret.txt
+//         using fs.createReadStream()
+//         Pass 'utf-8' as the second argument
+// TODO 2: Listen for the 'data' event
+//         and print the chunk to the console
+// DO NOT MODIFY BELOW THIS LINE
+module.exports = { reader: typeof reader !== 'undefined' ? reader : null };
 ```
 
 ---
