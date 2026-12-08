@@ -9,7 +9,7 @@ server.listen(3000, () => {
     res.writeHead(200,{"content-type":"text/plain"})
   }else if(req.method==="GET" && req.url.startsWith("/item/")){
     res.end("Home page")
-    const id = url.split("/")[2]
+    const id = req.url.split("/")[2]
   }else{
     res.writeHead(200,{"content-type":"text/plain"})
     res.end(`Fetching item with id ${id}`)
