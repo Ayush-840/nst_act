@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `rlpi4v08zu9u`  
-**Submission Time:** 2026-12-08T16:47:58.992Z
+**Submission Time:** 2026-12-08T16:48:03.937Z
 
 ## Problem Statement
 
@@ -13,7 +13,6 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/rlpi4v
 ## Solution
 
 ```js
-const http = require('http');
 const server = http.createServer((req, res) => {
   // Your routing logic here
 });
