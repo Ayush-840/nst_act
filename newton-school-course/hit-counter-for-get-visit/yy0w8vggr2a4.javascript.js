@@ -8,7 +8,7 @@ app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
 const http = require('http');
-const count=0
+let count=0
     if(req.method==="GET" && req.url==="/visit"){
         count = count+1
     }else{
@@ -16,5 +16,5 @@ const count=0
     }
         res.end("Not Found message")
         res.writeHead(200,{"content-type":"application/json"})
-        res.end(JSON.stringify({count}))
+        res.end()
 module.exports = app;
