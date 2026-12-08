@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `t9npmv0uemq7`  
-**Submission Time:** 2026-12-08T12:06:37.301Z
+**Submission Time:** 2026-12-08T12:08:50.667Z
 
 ## Problem Statement
 
@@ -15,7 +15,7 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/t9npmv
 ```js
 return count
     }
-    function getCount(count){
+    function getCount(){
         return count
     }
     return {
@@ -23,16 +23,17 @@ return count
     decrement,
     getCount,
   };
-}
-    function decrement(count){
+})
+    function decrement(){
     }
         return count
-    function increment(count){
+    function increment(){
     let count = 0;
-const counter = ()=>{
+const counter = (()=>{
 // Write your code here...
         count=count+1
-        count = cou
+        count = count-1
+()
 module.exports={counter}
 ```
 
