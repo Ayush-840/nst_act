@@ -17,6 +17,6 @@ const http = require("http");
     }
 module.exports = app;
         res.writeHead(200,{"content-type":"text/plain"})
-        res.writeHead(200,{"content-type":"text/plain"})
+        res.writeHead(201,{"content-type":"text/plain"})
         res.writeHead(404,{"content-type":"text/plain"})
         console.log("Creating user..." )

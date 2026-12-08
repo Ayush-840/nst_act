@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `5f4972daolmo`  
-**Submission Time:** 2026-12-08T18:20:27.822Z
+**Submission Time:** 2026-12-08T18:22:53.104Z
 
 ## Problem Statement
 
@@ -41,7 +41,7 @@ const http = require("http");
     }
 module.exports = app;
         res.writeHead(200,{"content-type":"text/plain"})
-        res.writeHead(200,{"content-type":"text/plain"})
+        res.writeHead(201,{"content-type":"text/plain"})
         res.writeHead(404,{"content-type":"text/plain"})
         console.log("Creating user..." )
 ```
