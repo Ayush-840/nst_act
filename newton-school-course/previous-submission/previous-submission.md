@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `5f4972daolmo`  
-**Submission Time:** 2026-12-08T18:14:45.637Z
+**Submission Time:** 2026-12-08T18:26:19.462Z
 
 ## Problem Statement
 
@@ -13,24 +13,7 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/5f4972
 ## Solution
 
 ```js
-const dotenv = require("dotenv");
-dotenv.config();
-const app = http.createServer((req, res) => {
-    // Write your route handling logic here
-});
-const PORT = process.env.PORT;
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-});
-const http = require("http");
-    if(req.method==="GET"){
-        console.log("Fetching users...")
-    }if(req.method==="POST"){
-        console.log("Creating user...")
-    }else{
-        console.log("Not Found")
-    }
-module.exports = app;
+PORT=3000
 ```
 
 ---
