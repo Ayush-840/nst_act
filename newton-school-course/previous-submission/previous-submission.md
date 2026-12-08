@@ -2,39 +2,34 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `t9npmv0uemq7`  
-**Submission Time:** 2026-12-08T12:10:32.862Z
+**Problem Slug:** `ofioy1w8a0mb`  
+**Submission Time:** 2026-12-08T16:10:31.349Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/t9npmv0uemq7)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/ofioy1w8a0mb)
 ## Solution
 
 ```js
-return count
-    }
-    function getCount(){
-        return count
-    }
-    return {
-    increment,
-    decrement,
-    getCount,
-  };
+const EventEmitter = require('events');
+// TODO 1: Create an EventEmitter instance named deliveryTracker
+deliveryTracker.emit('delivered')
+// TODO 2: Setup a listener for the 'delivered' event
+//         When fired, print:
+//         "Food has arrived! Enjoy your meal."
+// TODO 3: Emit the 'delivered' event
+// DO NOT MODIFY BELOW THIS LINE
+module.exports = { 
+    deliveryTracker: typeof deliveryTracker !== 'undefined' 
+        ? deliveryTracker 
+        : null 
+const deliveryTracker = new EventEmitter()
+deliveryTracker.on("delivered",()=>{
+    console.log("Food has arrived! Enjoy your meal.")
 })
-    function decrement(){
-    }
-        return count
-    function increment(){
-    let count = 0;
-const counter = (()=>{
-// Write your code here...
-        count=count+1
-        count = count-1
-()
-module.exports=counter
+};
 ```
 
 ---
