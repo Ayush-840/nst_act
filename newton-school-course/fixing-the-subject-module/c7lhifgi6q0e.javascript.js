@@ -10,7 +10,7 @@ const subject = {
             DBMS: "Database Management System",
             OS: "Operating Systems"
         };
-        return subjects[AP,DSA]
+        return subjects[c]
     }
 };
 module.exports={subject}
