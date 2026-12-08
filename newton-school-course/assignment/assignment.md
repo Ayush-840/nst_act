@@ -2,22 +2,26 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `dr4v3z8wcsm5`  
-**Submission Time:** 2026-12-08T17:11:10.565Z
+**Problem Slug:** `b9jbflhgaekl`  
+**Submission Time:** 2026-12-08T17:12:24.546Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/dr4v3z8wcsm5)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/b9jbflhgaekl)
 ## Solution
 
 ```js
 const http = require('http');
 const app = http.createServer((req, res) => {
-    // FIX THIS LINE BELOW
-    res.writeHead(200, { 'Content-Type': 'text/html' });
-    res.end('<h1>Welcome</h1>');
+    const user = {
+        name: 'John'
+    };
+    res.writeHead(200,{'Content-Type': 'application/json'})
+    // BUG: Fix the lines below so the server
+    // returns a proper JSON response
+    res.end(JSON.stringify(user));
 });
 // DO NOT MODIFY BELOW THIS LINE
 if (require.main === module) {
