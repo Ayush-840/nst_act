@@ -2,38 +2,46 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `c2lms9ue1ao2`  
-**Submission Time:** 2026-12-08T19:02:24.679Z
+**Problem Slug:** `el48bfii4207`  
+**Submission Time:** 2026-12-08T19:05:02.424Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/c2lms9ue1ao2)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/el48bfii4207)
 ## Solution
 
 ```js
-const dotenv = require("dotenv");
-const app = http.createServer((req, res) => {
-    // Write your routing logic here
+module.exports = server;
 });
-dotenv.config();
-const PORT = process.env.PORT;
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-});
-    if(req.url==="/login"){
-        res.writeHead(200,{"content-type":"text/plain"})
-    }else if(req.url==="/dashboard"){
-        res.end("Please Login")
-        res.writeHead(200,{"content-type":"text/plain"})
-    }else{
-        res.end("Welcome to your Dashboard")
-        res.writeHead(400,{"content-type":"text/plain"})
+    console.log(`Server listening on port ${PORT}`);
+server.listen(PORT, () => {
     }
-        res.end("Page Not Found")
-module.exports = app;
-const http = require("http");
+});
+        res.writeHead(404, { 'Content-Type': 'text/plain' });
+        res.end('Not Found');
+    } else {
+        });
+            res.writeHead(200, { 'Content-Type': 'text/plain' });
+            res.end(data);
+                return;
+            }
+            if (err) {
+                res.writeHead(500, { 'Content-Type': 'text/plain' });
+                res.end('Internal Server Error');
+    if (method === 'GET' && pathname === '/read') {
+        // Async read operation using fs.readFile
+        fs.readFile(FILE_PATH, 'utf-8', (err, data) => {
+    const pathname = parsedUrl.pathname;
+    const method = req.method;
+const server = http.createServer((req, res) => {
+    const parsedUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
+const PORT = 3000;
+const FILE_PATH = path.join(__dirname, 'message.txt');
+const fs = require('node:fs');
+const path = require('node:path');
+const http = require('node:http');
 ```
 
 ---
