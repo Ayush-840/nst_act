@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `nbxmbj4qzgbh`  
-**Submission Time:** 2026-12-08T16:12:01.703Z
+**Submission Time:** 2026-12-08T16:12:32.671Z
 
 ## Problem Statement
 
@@ -14,12 +14,16 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/nbxmbj
 
 ```js
 const EventEmitter = require('events');
+// BUG: The emit and listener are in the wrong order.
+// Fix the code so that "Ka-ching! An item was sold."
+// is printed to the console.
 const store = new EventEmitter();
 store.on('sale', () => {
+// DO NOT MODIFY BELOW THIS LINE
+module.exports = { store };
     console.log("Ka-ching! An item was sold.");
 });
 store.emit('sale');
-module.exports = { store };
 ```
 
 ---
