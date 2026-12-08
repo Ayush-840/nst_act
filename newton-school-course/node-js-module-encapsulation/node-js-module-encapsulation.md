@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `t9npmv0uemq7`  
-**Submission Time:** 2026-12-08T12:06:16.783Z
+**Submission Time:** 2026-12-08T12:07:42.305Z
 
 ## Problem Statement
 
@@ -40,9 +40,9 @@ counter.getCount(); // still 1
 ## Solution
 
 ```js
-return count--
+return count
     }
-    function getCount(count){
+    function getCount(c){
         return count
     }
     return {
@@ -51,13 +51,16 @@ return count--
     getCount,
   };
 }
-module.exports={counter}
-    function decrement(count){
+    function decrement(){
     }
-        return count++
-    function increment(count){
+        return count
+    function increment(){
     let count = 0;
 const counter = ()=>{
+// Write your code here...
+        count=count+1
+        count = count-1
+module.exports={counter}
 ```
 
 ---

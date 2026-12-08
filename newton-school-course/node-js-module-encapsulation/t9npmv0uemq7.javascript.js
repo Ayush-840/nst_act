@@ -1,6 +1,6 @@
-return count--
+return count
     }
-    function getCount(count){
+    function getCount(c){
         return count
     }
     return {
@@ -9,10 +9,13 @@ return count--
     getCount,
   };
 }
-module.exports={counter}
-    function decrement(count){
+    function decrement(){
     }
-        return count++
-    function increment(count){
+        return count
+    function increment(){
     let count = 0;
 const counter = ()=>{
+// Write your code here...
+        count=count+1
+        count = count-1
+module.exports={counter}
