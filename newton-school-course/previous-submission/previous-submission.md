@@ -2,20 +2,19 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `0600qrbj0oo6`  
-**Submission Time:** 2026-12-08T11:54:29.164Z
+**Problem Slug:** `xhgxjcz06y4e`  
+**Submission Time:** 2026-12-08T11:57:57.168Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/0600qrbj0oo6)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/xhgxjcz06y4e)
 ## Solution
 
 ```js
-//create greet.js and export the function, import here and use
-const {greet} = require('./greet')
-console.log(greet("Aman"))
+/node_modules
+package-lock.json
 ```
 
 ---
