@@ -2,34 +2,35 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `b9jbflhgaekl`  
-**Submission Time:** 2026-12-08T17:25:59.449Z
+**Problem Slug:** `5f4972daolmo`  
+**Submission Time:** 2026-12-08T18:14:45.637Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/b9jbflhgaekl)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/5f4972daolmo)
 ## Solution
 
 ```js
-const http = require('http');
+const dotenv = require("dotenv");
+dotenv.config();
 const app = http.createServer((req, res) => {
-    const user = {
-        name: 'John'
-    };
-    // BUG: Fix the lines below so the server
-    // returns a proper JSON response
-    res.end(JSON.stringify(user));
+    // Write your route handling logic here
 });
-// DO NOT MODIFY BELOW THIS LINE
-if (require.main === module) {
-    app.listen(3000, () => {
-        console.log('Server running on http://localhost:3000');
-    });
-}
-module.exports = { app };
-    res.writeHead(200,{"content-type":"application/json"})
+const PORT = process.env.PORT;
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
+});
+const http = require("http");
+    if(req.method==="GET"){
+        console.log("Fetching users...")
+    }if(req.method==="POST"){
+        console.log("Creating user...")
+    }else{
+        console.log("Not Found")
+    }
+module.exports = app;
 ```
 
 ---
