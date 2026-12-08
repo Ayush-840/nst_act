@@ -2,33 +2,37 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `c2lms9ue1ao2`  
-**Submission Time:** 2026-12-08T19:03:03.541Z
+**Problem Slug:** `el48bfii4207`  
+**Submission Time:** 2026-12-08T19:16:14.886Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/c2lms9ue1ao2)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/el48bfii4207)
 ## Solution
 
 ```js
-res.writeHead(200,{"content-Type":"text/plain"});
-        res.end("Please Login");
-    }else if(req.url==="/dashboard"){
-        res.writeHead(200,{"content-Type":"text/plain"});
-        res.end("Welcome to your Dashboard");
-    }else{
-        res.writeHead(404,{"content-Type":"text/plain"});
-        res.end("Page Not Found");
+const http = require('http');
+const fs = require('fs');
+const server = http.createServer((req, res) => {
+  // Your code here
+});
+server.listen(3000, () => {
+  console.log('Server is listening on port 3000');
+  if (req.method === "GET" && req.url === "/read"){
+  }else{
+        res.statusCode = 404;
+        res.end("Not Found");
     }
 });
-dotenv.config();
-const PORT = process.env.PORT;
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-});
-module.exports = app;
+    fs.readFile("message.txt","utf8",(err,data)=>{
+      if(data){
+    })
+      }
+        res.statusCode=200
+        res.end(data)
+module.exports = server;
 ```
 
 ---
