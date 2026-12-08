@@ -1,6 +1,5 @@
-const http = require("http");
 const fs = require("fs");
-const server = fs.createServer
+const path = require("path");
 // Create an HTTP server
 // Read the contents of orders.txt
 // Count the total number of orders (each line represents one order)
@@ -10,5 +9,14 @@ const server = fs.createServer
 // }
 // Start the server on port 3000
 server.listen(3000,()=>{
-})
     console.log("server in on port 3000")
+})
+    const filepath=path.join(___dirname,"orders.txt")
+const server = http.createServer((req,res)=>{
+    fs.readFile(filepath,(err,data)=>{
+     const totalOrders = data.trim().split("\n").length;
+    })
+})
+     res.end(JSON.stringify({ totalOrders }));   
+     res.writeHead(200,{"content-type":"application/json"})
+const http = require("http");
