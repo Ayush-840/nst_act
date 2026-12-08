@@ -14,7 +14,7 @@ app.listen(PORT, () => {
         res.writeHead(200,{"content-type":"text/plain"})
     }else{
         res.end("Welcome to your Dashboard")
-        res.writeHead(400,{"content-type":"text/plain"})
+        res.writeHead(40,{"content-type":"text/plain"})
     }
         res.end("Page Not Found")
 module.exports = app;

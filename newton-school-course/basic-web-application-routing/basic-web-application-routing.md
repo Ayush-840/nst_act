@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `c2lms9ue1ao2`  
-**Submission Time:** 2026-12-08T19:02:24.966Z
+**Submission Time:** 2026-12-08T19:02:44.697Z
 
 ## Problem Statement
 
@@ -34,7 +34,7 @@ app.listen(PORT, () => {
         res.writeHead(200,{"content-type":"text/plain"})
     }else{
         res.end("Welcome to your Dashboard")
-        res.writeHead(400,{"content-type":"text/plain"})
+        res.writeHead(40,{"content-type":"text/plain"})
     }
         res.end("Page Not Found")
 module.exports = app;
