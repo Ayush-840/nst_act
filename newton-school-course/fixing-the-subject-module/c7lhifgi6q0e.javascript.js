@@ -27,6 +27,3 @@ module.exports={subject}
     fullForm(code) {
     },
         return "6 Months";
-    getDuration() {
-    name: "AP",
-const subject = {
