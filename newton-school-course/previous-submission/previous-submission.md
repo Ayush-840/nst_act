@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `yy0w8vggr2a4`  
-**Submission Time:** 2026-12-08T19:52:04.076Z
+**Submission Time:** 2026-12-08T19:54:41.248Z
 
 ## Problem Statement
 
@@ -29,9 +29,9 @@ let count=0
     }else{
         res.writeHead(404,{"content-type":"application/json "})
     }
-        res.end("Not Found message")
+        res.end(JSON.stringify({message:"Not Found"}))
         res.writeHead(200,{"content-type":"application/json"})
-        res.end({count})
+        res.end(JSON.stringify({ count: count }));
 module.exports = app;
 ```
 
