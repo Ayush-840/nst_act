@@ -1,7 +1,4 @@
-const app = http.createServer((req, res) => {
-    // Write your routing logic here
-    if(req.url==="/login"){
-        res.writeHead(200,{"content-Type":"text/plain"});
+res.writeHead(200,{"content-Type":"text/plain"});
         res.end("Please Login");
     }else if(req.url==="/dashboard"){
         res.writeHead(200,{"content-Type":"text/plain"});

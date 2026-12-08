@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `c2lms9ue1ao2`  
-**Submission Time:** 2026-12-08T19:02:30.994Z
+**Submission Time:** 2026-12-08T19:03:03.541Z
 
 ## Problem Statement
 
@@ -13,10 +13,7 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/c2lms9
 ## Solution
 
 ```js
-const app = http.createServer((req, res) => {
-    // Write your routing logic here
-    if(req.url==="/login"){
-        res.writeHead(200,{"content-Type":"text/plain"});
+res.writeHead(200,{"content-Type":"text/plain"});
         res.end("Please Login");
     }else if(req.url==="/dashboard"){
         res.writeHead(200,{"content-Type":"text/plain"});
