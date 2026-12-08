@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `c2lms9ue1ao2`  
-**Submission Time:** 2026-12-08T18:58:35.488Z
+**Submission Time:** 2026-12-08T19:02:24.679Z
 
 ## Problem Statement
 
@@ -22,9 +22,18 @@ const PORT = process.env.PORT;
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
-const http = require("http");
-    if(req.url==="")
+    if(req.url==="/login"){
+        res.writeHead(200,{"content-type":"text/plain"})
+    }else if(req.url==="/dashboard"){
+        res.end("Please Login")
+        res.writeHead(200,{"content-type":"text/plain"})
+    }else{
+        res.end("Welcome to your Dashboard")
+        res.writeHead(400,{"content-type":"text/plain"})
+    }
+        res.end("Page Not Found")
 module.exports = app;
+const http = require("http");
 ```
 
 ---
