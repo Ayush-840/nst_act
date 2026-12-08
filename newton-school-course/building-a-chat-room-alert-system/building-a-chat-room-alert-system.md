@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `e5ji8p937coz`  
-**Submission Time:** 2026-12-08T16:34:26.403Z
+**Submission Time:** 2026-12-08T16:34:54.030Z
 
 ## Problem Statement
 
@@ -39,7 +39,7 @@ const EventEmitter = require('events');
     console.log("Console Logger: New message received!")
 })
 chatRoom.on('message',()=>{
-   console.log("Console Logger: New message received!")
+   console.log("Analytics: Incrementing message count.")
 })
     chatRoom: typeof chatRoom !== 'undefined' ? chatRoom : null
 chatRoom.emit('message')

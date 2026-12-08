@@ -15,7 +15,7 @@ const EventEmitter = require('events');
     console.log("Console Logger: New message received!")
 })
 chatRoom.on('message',()=>{
-   console.log("Console Logger: New message received!")
+   console.log("Analytics: Incrementing message count.")
 })
     chatRoom: typeof chatRoom !== 'undefined' ? chatRoom : null
 chatRoom.emit('message')
