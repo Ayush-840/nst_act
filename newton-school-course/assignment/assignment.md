@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `c2lms9ue1ao2`  
-**Submission Time:** 2026-12-08T18:58:00.454Z
+**Submission Time:** 2026-12-08T18:58:35.488Z
 
 ## Problem Statement
 
@@ -16,24 +16,15 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/c2lms9
 const dotenv = require("dotenv");
 const app = http.createServer((req, res) => {
     // Write your routing logic here
-    if(req.url==="/login"){
-        res.writeHead(200,{"content-Type":"text/plain"});
-        res.end("Please Login");
-    }else if(req.url==="/dashboard"){
-        res.writeHead(200,{"content-Type":"text/plain"});
-        res.end("Welcome to your Dashboard");
-    }else{
-        res.writeHead(404,{"content-Type":"text/plain"});
-        res.end("Page Not Found");
-    }
 });
 dotenv.config();
 const PORT = process.env.PORT;
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
-module.exports = app;
 const http = require("http");
+    if(req.url==="")
+module.exports = app;
 ```
 
 ---
