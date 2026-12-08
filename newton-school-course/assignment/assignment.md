@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6cz51v1km7ls`  
-**Submission Time:** 2026-12-08T18:27:52.059Z
+**Submission Time:** 2026-12-08T18:34:46.846Z
 
 ## Problem Statement
 
@@ -13,17 +13,35 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/6cz51v
 ## Solution
 
 ```js
-const http = require("http");
-const dotenv = require("dotenv");
-dotenv.config();
+}
+    else if (req.url === "/team") {
+        file = "team.html";
+    }
+    else if (req.url === "/careers") {
+        file = "careers.html";
+    }
+    else {
+        file = "error.html";
+        res.statusCode = 404;
+    }
+    res.setHeader("Content-Type", "text/html");
+    fs.readFile("src/project/" + file, "utf8", (err, data) => {
+        if (err) {
+            res.statusCode = 500;
+            res.end("Internal Server Error");
+            return;
+        }
+        res.end(data);
+    });
+});
+        file = "services.html";
+    if (req.url === "/") {
+    let file = "";
 const app = http.createServer((req, res) => {
-    // Write your route handling logic here
-});
-const PORT = process.env.PORT;
-app.listen(PORT, () => {
-    console.log(`Server running at http://localhost:${PORT}`);
-});
-module.exports = app;
+dotenv.config();
+const fs = require("fs");
+const dotenv = require("dotenv");
+const http = require("http");
 ```
 
 ---
