@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `rlpi4v08zu9u`  
-**Submission Time:** 2026-12-08T16:47:58.419Z
+**Submission Time:** 2026-12-08T16:49:29.839Z
 
 ## Problem Statement
 
@@ -24,7 +24,6 @@ Use Node.js&#39;s built-in http module only.
 ## Solution
 
 ```js
-const http = require('http');
 const server = http.createServer((req, res) => {
   // Your routing logic here
 });
@@ -32,13 +31,14 @@ server.listen(3000, () => {
   console.log('Server running on port 3000');
 });
   if(req.url==='/about'){
-    res.writeHead(200,{"content-type":"taxt/plain"})
+    res.writeHead(200,{"content-type":"text/plain"})
   }else{
     res.end("About Us Page")
     res.writeHead(400,{"content-type":"text/plain"})
   }
 module.exports = server;
     res.end("Not Found")
+const http = require('http');
 ```
 
 ---
