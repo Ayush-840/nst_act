@@ -2,39 +2,22 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `d6j8jlq7sz9g`  
-**Submission Time:** 2026-12-08T17:41:52.600Z
+**Problem Slug:** `5f4972daolmo`  
+**Submission Time:** 2026-12-08T18:03:49.836Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/d6j8jlq7sz9g)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/5f4972daolmo)
 ## Solution
 
 ```js
-const http = require('http');
-const dotenv = require('dotenv');
+const dotenv = require("dotenv");
 dotenv.config();
 const app = http.createServer((req, res) => {
-    if (req.method === 'POST' && req.url === '/feedback') {
-        let bodyChunks = '';
-        // Apply an event listener to collect the incoming data chunks
-        req.on('____', (chunk) => {
-            // Your code here
-        });
-        // Apply an event listener for when the data transmission is complete
-        req.on('____', () => {
-            // Your code here: 
-            // - Parse it as JSON
-            // - Log the object to the console
-            res.writeHead(201, { 'Content-Type': 'application/json' });
-            res.end(JSON.stringify({ status: "Success" }));
-        });
-    } 
-    else {
-    }
-})
+    // Write your route handling logic here
+});
 const PORT = process.env.PORT;
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
