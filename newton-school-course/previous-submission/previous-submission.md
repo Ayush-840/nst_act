@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `c7lhifgi6q0e`  
-**Submission Time:** 2026-12-08T11:28:46.224Z
+**Submission Time:** 2026-12-08T11:28:57.880Z
 
 ## Problem Statement
 
@@ -42,6 +42,9 @@ module.exports={subject}
     fullForm(code) {
     },
         return "6 Months";
+    getDuration() {
+    name: "AP",
+const subject = {
 ```
 
 ---
