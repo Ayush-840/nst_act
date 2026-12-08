@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `c7lhifgi6q0e`  
-**Submission Time:** 2026-12-08T11:35:16.093Z
+**Submission Time:** 2026-12-08T11:35:16.921Z
 
 ## Problem Statement
 
@@ -51,7 +51,7 @@ const subject = {
             DBMS: "Database Management System",
             OS: "Operating Systems"
         };
-        return subjects[c]
+        return subjects[code]
     }
 };
 module.exports={subject}
