@@ -2,29 +2,24 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `ofioy1w8a0mb`  
-**Submission Time:** 2026-12-08T16:05:40.828Z
+**Problem Slug:** `nbxmbj4qzgbh`  
+**Submission Time:** 2026-12-08T16:12:01.703Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/ofioy1w8a0mb)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/nbxmbj4qzgbh)
 ## Solution
 
 ```js
 const EventEmitter = require('events');
-// TODO 1: Create an EventEmitter instance named deliveryTracker
-// TODO 2: Setup a listener for the 'delivered' event
-//         When fired, print:
-//         "Food has arrived! Enjoy your meal."
-// TODO 3: Emit the 'delivered' event
-// DO NOT MODIFY BELOW THIS LINE
-module.exports = { 
-    deliveryTracker: typeof deliveryTracker !== 'undefined' 
-        ? deliveryTracker 
-        : null 
-};
+const store = new EventEmitter();
+store.on('sale', () => {
+    console.log("Ka-ching! An item was sold.");
+});
+store.emit('sale');
+module.exports = { store };
 ```
 
 ---
