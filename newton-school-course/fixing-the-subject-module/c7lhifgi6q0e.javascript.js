@@ -12,4 +12,4 @@ const subject = {
         };
     }
 };
-module.exports(subject)
+module.exports={subject}
