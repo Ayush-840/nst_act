@@ -2,14 +2,14 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `5f4972daolmo`  
-**Submission Time:** 2026-12-08T18:14:44.631Z
+**Problem Slug:** `6cz51v1km7ls`  
+**Submission Time:** 2026-12-08T18:27:08.477Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/5f4972daolmo)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/6cz51v1km7ls)
 ## Solution
 
 ```js
@@ -17,20 +17,18 @@ const dotenv = require("dotenv");
 dotenv.config();
 const app = http.createServer((req, res) => {
     // Write your route handling logic here
+    const pages={
+        "/":"   Welcome to Services Page",
+        "/team": "Welcome to Team Page",
+        "/careers": "Welcome to Careers Page"
+    }
 });
 const PORT = process.env.PORT;
 app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
+    console.log(`Server running at http://localhost:${PORT}`);
 });
-const http = require("http");
-    if(req.method==="GET"){
-        console.log("Fetching users...")
-    }if(req.method==="POST"){
-        console.log("Creating user...")
-    }else{
-        console.log("Not Found")
-    }
 module.exports = app;
+const http = require("http");
 ```
 
 ---
