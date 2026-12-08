@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `5f4972daolmo`  
-**Submission Time:** 2026-12-08T18:14:44.449Z
+**Submission Time:** 2026-12-08T18:16:23.779Z
 
 ## Problem Statement
 
@@ -32,9 +32,9 @@ app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
 const http = require("http");
-    if(req.method==="GET"){
+    if(req.method==="GET" && req.url==="/users"){
         console.log("Fetching users...")
-    }if(req.method==="POST"){
+    }if(req.method==="POST" && req.url==="/users"){
         console.log("Creating user...")
     }else{
         console.log("Not Found")
