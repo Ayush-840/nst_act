@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `0600qrbj0oo6`  
-**Submission Time:** 2026-12-08T11:51:32.622Z
+**Submission Time:** 2026-12-08T11:52:38.624Z
 
 ## Problem Statement
 
@@ -13,9 +13,10 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/0600qr
 ## Solution
 
 ```js
-//create greet.js and export the function, import here and use
-const greet = require('/greet')
-console.log(greet("Aman"))
+function greet(name){
+    return `Welcome, ${name}!`
+}
+module.exports={greet}
 ```
 
 ---
