@@ -2,29 +2,28 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `ofioy1w8a0mb`  
-**Submission Time:** 2026-12-08T16:10:38.489Z
+**Problem Slug:** `nbxmbj4qzgbh`  
+**Submission Time:** 2026-12-08T16:12:34.089Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/ofioy1w8a0mb)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/nbxmbj4qzgbh)
 ## Solution
 
 ```js
 const EventEmitter = require('events');
-// TODO 1: Create an EventEmitter instance named deliveryTracker
-deliveryTracker.emit('delivered')
-module.exports = { 
-    deliveryTracker: typeof deliveryTracker !== 'undefined' 
-        ? deliveryTracker 
-        : null 
-const deliveryTracker = new EventEmitter()
-deliveryTracker.on("delivered",()=>{
-    console.log("Food has arrived! Enjoy your meal.")
-})
-};
+// BUG: The emit and listener are in the wrong order.
+// Fix the code so that "Ka-ching! An item was sold."
+// is printed to the console.
+const store = new EventEmitter();
+store.on('sale', () => {
+// DO NOT MODIFY BELOW THIS LINE
+module.exports = { store };
+    console.log("Ka-ching! An item was sold.");
+});
+store.emit('sale');
 ```
 
 ---
