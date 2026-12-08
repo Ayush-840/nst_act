@@ -2,37 +2,24 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `yy0w8vggr2a4`  
-**Submission Time:** 2026-12-08T19:54:41.248Z
+**Problem Slug:** `wttbrurddayl`  
+**Submission Time:** 2026-12-08T20:43:27.459Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/yy0w8vggr2a4)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/wttbrurddayl)
 ## Solution
 
 ```js
-const dotenv = require('dotenv');
-dotenv.config();
-const app = http.createServer((req, res) => {
-    // Write your logic here
-});
-const PORT = process.env.PORT;
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-});
-const http = require('http');
-let count=0
-    if(req.method==="GET" && req.url==="/visit"){
-        count = count+1
-    }else{
-        res.writeHead(404,{"content-type":"application/json "})
-    }
-        res.end(JSON.stringify({message:"Not Found"}))
-        res.writeHead(200,{"content-type":"application/json"})
-        res.end(JSON.stringify({ count: count }));
-module.exports = app;
+const express = require('express');
+const app = express();
+const port = 3000;
+app.get("/",(req,res)=>{
+    res.send("We are learning Express")
+})
+module.exports = { app };
 ```
 
 ---
