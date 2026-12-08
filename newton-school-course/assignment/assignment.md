@@ -2,41 +2,38 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `6cz51v1km7ls`  
-**Submission Time:** 2026-12-08T18:35:17.518Z
+**Problem Slug:** `c2lms9ue1ao2`  
+**Submission Time:** 2026-12-08T18:58:00.454Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/6cz51v1km7ls)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/c2lms9ue1ao2)
 ## Solution
 
 ```js
-file = "team.html";
+const dotenv = require("dotenv");
+const app = http.createServer((req, res) => {
+    // Write your routing logic here
+    if(req.url==="/login"){
+        res.writeHead(200,{"content-Type":"text/plain"});
+        res.end("Please Login");
+    }else if(req.url==="/dashboard"){
+        res.writeHead(200,{"content-Type":"text/plain"});
+        res.end("Welcome to your Dashboard");
+    }else{
+        res.writeHead(404,{"content-Type":"text/plain"});
+        res.end("Page Not Found");
     }
-    else if (req.url === "/careers") {
-        file = "careers.html";
-    }
-    else {
-        file = "error.html";
-        res.statusCode = 404;
-    }
-//     res.setHeader("Content-Type", "text/html");
-//     fs.readFile("src/project/" + file, "utf8", (err, data) => {
-//         if (err) {
-//             res.statusCode = 500;
-//             res.end("Internal Server Error");
-//             return;
-//         }
-//         res.end(data);
-//     });
-// });
-const PORT = process.env.PORT || 8080;
+});
+dotenv.config();
+const PORT = process.env.PORT;
 app.listen(PORT, () => {
-    console.log(`Server running at http://localhost:${PORT}`);
+    console.log(`Server running on port ${PORT}`);
 });
 module.exports = app;
+const http = require("http");
 ```
 
 ---
