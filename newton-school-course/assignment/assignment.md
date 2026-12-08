@@ -2,37 +2,39 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `el48bfii4207`  
-**Submission Time:** 2026-12-08T19:17:24.421Z
+**Problem Slug:** `95lml0560c4z`  
+**Submission Time:** 2026-12-08T19:33:00.387Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/el48bfii4207)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/95lml0560c4z)
 ## Solution
 
 ```js
-const http = require('http');
-const fs = require('fs');
 const server = http.createServer((req, res) => {
+  // Your code here
+  if(req.method==="GET" && req.url==="/"){
+    res.writeHead(200,{"content-Type":"text/plain"});
+    res.end("Home page");
+  }
+  else if(req.method==="GET" && req.url.startsWith("/item/")){
+    const id= req.url.split("/")[2];
+    res.writeHead(200,{"content-type":"text/plain"})
+    res.end(`Fetching item with id ${id}`)
+  }
+  else
+  {
+    res.writeHead(404,{"content-type":"text/plain"});
+    res.end("404 Not Found");
+  }
 });
 server.listen(3000, () => {
-  console.log('Server is listening on port 3000');
-  if (req.method === "GET" && req.url === "/read"){
-  }else{
-        res.statusCode = 404;
-        res.end("Not Found");
-    }
+  console.log('Server listening on port 3000');
 });
-    fs.readFile("message.txt","utf8",(err,data)=>{
-      if(data){
-    })
-      }
-        res.statusCode=200
-        res.end(data)
-  // Your code here
-module.exports = server;
+module.exports = { server };
+const http = require('http');
 ```
 
 ---
