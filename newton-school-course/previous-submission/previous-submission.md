@@ -2,28 +2,18 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `nbxmbj4qzgbh`  
-**Submission Time:** 2026-12-08T16:12:34.089Z
+**Problem Slug:** `8ii4se5qkvxa`  
+**Submission Time:** 2026-12-08T16:21:18.805Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/nbxmbj4qzgbh)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/8ii4se5qkvxa)
 ## Solution
 
 ```js
-const EventEmitter = require('events');
-// BUG: The emit and listener are in the wrong order.
-// Fix the code so that "Ka-ching! An item was sold."
-// is printed to the console.
-const store = new EventEmitter();
-store.on('sale', () => {
-// DO NOT MODIFY BELOW THIS LINE
-module.exports = { store };
-    console.log("Ka-ching! An item was sold.");
-});
-store.emit('sale');
+Hello from the secret file!
 ```
 
 ---
