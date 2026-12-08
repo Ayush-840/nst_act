@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `5f4972daolmo`  
-**Submission Time:** 2026-12-08T18:18:27.187Z
+**Submission Time:** 2026-12-08T18:19:20.404Z
 
 ## Problem Statement
 
@@ -33,11 +33,11 @@ app.listen(PORT, () => {
 });
 const http = require("http");
     if(req.method==="GET" && req.url==="/users"){
-        console.log("Fetching users...")
+        res.end("Fetching users...")
     }if(req.method==="POST" && req.url==="/users"){
-        console.log("Creating user...")
+        res.end("Creating user...")
     }else{
-        console.log("Not Found")
+        res.end("Not Found")
     }
 module.exports = app;
         res.writeHead(200,{"content-type":"text/plain"})
