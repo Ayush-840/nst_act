@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6cz51v1km7ls`  
-**Submission Time:** 2026-12-08T18:35:41.419Z
+**Submission Time:** 2026-12-08T18:35:42.034Z
 
 ## Problem Statement
 
@@ -78,12 +78,13 @@ const PORT = process.env.PORT || 8080;
 app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
 });
-module.exports = app;
     else if (req.url === "/team") {
     }
         file = "services.html";
     if (req.url === "/") {
     let file = "";
+const app = http.createServer((req, res) => {
+dotenv.config();
 ```
 
 ---
