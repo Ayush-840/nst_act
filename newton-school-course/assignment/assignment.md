@@ -2,34 +2,39 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `b9jbflhgaekl`  
-**Submission Time:** 2026-12-08T17:25:58.101Z
+**Problem Slug:** `d6j8jlq7sz9g`  
+**Submission Time:** 2026-12-08T17:40:16.881Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/b9jbflhgaekl)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/d6j8jlq7sz9g)
 ## Solution
 
 ```js
-const http = require('http');
-const app = http.createServer((req, res) => {
-    const user = {
-        name: 'John'
-    };
-    // BUG: Fix the lines below so the server
-    // returns a proper JSON response
-    res.end(JSON.stringify(user));
+module.exports = app;
 });
-// DO NOT MODIFY BELOW THIS LINE
-if (require.main === module) {
-    app.listen(3000, () => {
-        console.log('Server running on http://localhost:3000');
-    });
-}
-module.exports = { app };
-    res.writeHead(200,{"content-type":"application/json"})
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
+});
+const PORT = process.env.PORT;
+    }
+    else {
+        res.writeHead(404, { 'Content-Type': 'text/plain' });
+        res.end('Not Found');
+    }
+            }
+            res.writeHead(201, { 'Content-Type': 'application/json' });
+            res.end(JSON.stringify({ status: "Success" }));
+        });
+        req.on('end', () => {
+            try {
+                const feedback = JSON.parse(bodyChunks);
+                console.log(feedback);
+            } catch (err) {
+                console.error('Invalid JSON received:', err.message);
+        // Runs when the stream has finished
 ```
 
 ---
