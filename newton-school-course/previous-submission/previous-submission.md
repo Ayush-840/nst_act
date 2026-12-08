@@ -2,39 +2,30 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `0zbh8fo2c9ss`  
-**Submission Time:** 2026-12-08T17:08:38.623Z
+**Problem Slug:** `dr4v3z8wcsm5`  
+**Submission Time:** 2026-12-08T17:11:42.502Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/0zbh8fo2c9ss)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/dr4v3z8wcsm5)
 ## Solution
 
 ```js
-const fs = require("fs");
-const path = require("path");
-// Create an HTTP server
-// Read the contents of orders.txt
-// Count the total number of orders (each line represents one order)
-// Return the result as a JSON response:
-// {
-//   "totalOrders": 5
-// }
-// Start the server on port 3000
-server.listen(3000,()=>{
-    console.log("server in on port 3000")
-})
-    const filepath=path.join(__dirname,"orders.txt")
-const server = http.createServer((req,res)=>{
-    fs.readFile(filepath,"utf8",(err,data)=>{
-     const totalOrders = data.trim().split("\n").length;
-    })
-})
-     res.end(JSON.stringify({ totalOrders }));   
-     res.writeHead(200,{"content-type":"application/json"})
-const http = require("http");
+const http = require('http');
+const app = http.createServer((req, res) => {
+    // FIX THIS LINE BELOW
+    res.writeHead(200, { 'Content-Type': 'text/html' });
+    res.end('<h1>Welcome</h1>');
+});
+// DO NOT MODIFY BELOW THIS LINE
+if (require.main === module) {
+    app.listen(3000, () => {
+        console.log('Server running on http://localhost:3000');
+    });
+}
+module.exports = { app };
 ```
 
 ---
