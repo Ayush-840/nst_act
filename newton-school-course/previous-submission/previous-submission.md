@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `e5ji8p937coz`  
-**Submission Time:** 2026-12-08T16:32:31.752Z
+**Submission Time:** 2026-12-08T16:34:27.535Z
 
 ## Problem Statement
 
@@ -13,23 +13,27 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/e5ji8p
 ## Solution
 
 ```js
-// TODO 2: Register first listener for 'message' event
 //         It should log:
 //         "Console Logger: New message received!"
-chatRoom.on("message",()=>{
-    console.log("Console Logger: New message received!")
-})
-chatRoom.on("message",()=>{
-    console.log("Analytics: Incrementing message count.")
-})
 // TODO 3: Register second listener for 'message' event
 //         It should log:
 //         "Analytics: Incrementing message count."
-chatRoom.emit("message")
 // TODO 4: Trigger the 'message' event once
 // DO NOT MODIFY BELOW THIS LINE
 module.exports = {
+// TODO 2: Register first listener for 'message' event
+chatRoom.on('message',()=>{
+const chatRoom = new EventEmitter()
+//         named chatRoom
+// TODO 1: Create an EventEmitter instance
+const EventEmitter = require('events');
+    console.log("Console Logger: New message received!")
+})
+chatRoom.on('message',()=>{
+   console.log("Console Logger: New message received!")
+})
     chatRoom: typeof chatRoom !== 'undefined' ? chatRoom : null
+chatRoom.emit('message')
 };
 ```
 
