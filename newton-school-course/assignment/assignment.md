@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `yy0w8vggr2a4`  
-**Submission Time:** 2026-12-08T19:41:14.760Z
+**Submission Time:** 2026-12-08T19:43:51.389Z
 
 ## Problem Statement
 
@@ -13,26 +13,19 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/yy0w8v
 ## Solution
 
 ```js
-const { application } = require('express');
+const dotenv = require('dotenv');
 dotenv.config();
-let count=0;
 const app = http.createServer((req, res) => {
     // Write your logic here
-    if(req.method==="GET" && req.url=="/visit"){
-        count+=1
-        res.writeHead(200,{"content-type":"application/json"});
-        res.end(JSON.stringify({count}))
-    }
-    else{res.writeHead(404,{"content-type":"application/json"})
-    res.end(JSON.stringify({message:"Not Found"}))}
 });
 const PORT = process.env.PORT;
 app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
-module.exports = app;
-const dotenv = require('dotenv');
 const http = require('http');
+const count=0
+    if(req.method==="GET" && req.url==="")
+module.exports = app;
 ```
 
 ---
