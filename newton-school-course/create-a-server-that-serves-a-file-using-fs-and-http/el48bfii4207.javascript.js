@@ -11,4 +11,10 @@ server.listen(3000, () => {
         res.end("Not Found");
     }
 });
+    fs.readFile("message.txt","utf8",(err,data)=>{
+      if(data){
+    })
+      }
+        res.statusCode=200
+        res.end(data)
 module.exports = server;

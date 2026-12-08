@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `el48bfii4207`  
-**Submission Time:** 2026-12-08T19:10:47.569Z
+**Submission Time:** 2026-12-08T19:15:47.799Z
 
 ## Problem Statement
 
@@ -70,6 +70,12 @@ server.listen(3000, () => {
         res.end("Not Found");
     }
 });
+    fs.readFile("message.txt","utf8",(err,data)=>{
+      if(data){
+    })
+      }
+        res.statusCode=200
+        res.end(data)
 module.exports = server;
 ```
 
