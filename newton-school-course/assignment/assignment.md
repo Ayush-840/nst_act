@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `d6j8jlq7sz9g`  
-**Submission Time:** 2026-12-08T17:40:16.881Z
+**Submission Time:** 2026-12-08T17:41:41.527Z
 
 ## Problem Statement
 
@@ -13,28 +13,33 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/d6j8jl
 ## Solution
 
 ```js
-module.exports = app;
-});
-app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-});
-const PORT = process.env.PORT;
-    }
-    else {
-        res.writeHead(404, { 'Content-Type': 'text/plain' });
-        res.end('Not Found');
-    }
-            }
+const app = http.createServer((req, res) => {
+    if (req.method === 'POST' && req.url === '/feedback') {
+        let bodyChunks = '';
+        // Apply an event listener to collect the incoming data chunks
+        req.on('____', (chunk) => {
+            // Your code here
+        });
+        // Apply an event listener for when the data transmission is complete
+        req.on('____', () => {
+            // Your code here: 
+            // - Parse it as JSON
+            // - Log the object to the console
             res.writeHead(201, { 'Content-Type': 'application/json' });
             res.end(JSON.stringify({ status: "Success" }));
         });
-        req.on('end', () => {
-            try {
-                const feedback = JSON.parse(bodyChunks);
-                console.log(feedback);
-            } catch (err) {
-                console.error('Invalid JSON received:', err.message);
-        // Runs when the stream has finished
+    } 
+    else {
+    }
+})
+const PORT = process.env.PORT;
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
+});
+module.exports = app;
+dotenv.config();
+const dotenv = require('dotenv');
+const http = require('http');
 ```
 
 ---
