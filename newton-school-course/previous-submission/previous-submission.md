@@ -2,31 +2,32 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `8ii4se5qkvxa`  
-**Submission Time:** 2026-12-08T16:23:29.971Z
+**Problem Slug:** `pz8tko41uo1n`  
+**Submission Time:** 2026-12-08T16:26:07.043Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/8ii4se5qkvxa)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/pz8tko41uo1n)
 ## Solution
 
 ```js
 const fs = require('fs');
 const path = require('path');
-const filePath = path.join(__dirname, 'secret.txt');
-// TODO 1: Create a read stream for secret.txt
-//         using fs.createReadStream()
-//         Pass 'utf-8' as the second argument
-const reader = fs.createReadStream(filePath,'utf-8')
-// TODO 2: Listen for the 'data' event
-//         and print the chunk to the console
-reader.on('data',(chunk)=>{
-    console.log(chunk)
-})
+const reader = fs.createReadStream(
+    path.join(__dirname, 'missing_users.csv')
+);
+reader.on('data', (chunk) => {
+    console.log('Got data');
+});
+// TODO: Add an event listener to handle
+// stream errors gracefully.
+// Instead of crashing, print:
+// "Error: File could not be found!"
+// DO NOT MODIFY ABOVE CODE
 // DO NOT MODIFY BELOW THIS LINE
-module.exports = { reader: typeof reader !== 'undefined' ? reader : null };
+module.exports = { reader };
 ```
 
 ---
