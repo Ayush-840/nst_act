@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `8ii4se5qkvxa`  
-**Submission Time:** 2026-12-08T16:13:23.001Z
+**Submission Time:** 2026-12-08T16:23:29.092Z
 
 ## Problem Statement
 
@@ -16,15 +16,15 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/8ii4se
 const fs = require('fs');
 const path = require('path');
 const filePath = path.join(__dirname, 'secret.txt');
-const reader = fs.createReadStream(filePath, 'utf-8');
-reader.on('data', (chunk) => {
-    console.log(chunk);
-});
 // TODO 1: Create a read stream for secret.txt
 //         using fs.createReadStream()
 //         Pass 'utf-8' as the second argument
+const reader = fs.createReadStream(filePath,'utf-8')
 // TODO 2: Listen for the 'data' event
 //         and print the chunk to the console
+reader.on('data',(chunk)=>{
+    console.log(chunk)
+})
 // DO NOT MODIFY BELOW THIS LINE
 module.exports = { reader: typeof reader !== 'undefined' ? reader : null };
 ```
