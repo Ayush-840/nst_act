@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `el48bfii4207`  
-**Submission Time:** 2026-12-08T19:05:02.424Z
+**Submission Time:** 2026-12-08T19:10:47.789Z
 
 ## Problem Statement
 
@@ -13,35 +13,20 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/el48bf
 ## Solution
 
 ```js
-module.exports = server;
+const http = require('http');
+const fs = require('fs');
+const server = http.createServer((req, res) => {
+  // Your code here
 });
-    console.log(`Server listening on port ${PORT}`);
-server.listen(PORT, () => {
+server.listen(3000, () => {
+  console.log('Server is listening on port 3000');
+  if (req.method === "GET" && req.url === "/read"){
+  } else{
+        res.statusCode = 404;
+        res.end("Not Found");
     }
 });
-        res.writeHead(404, { 'Content-Type': 'text/plain' });
-        res.end('Not Found');
-    } else {
-        });
-            res.writeHead(200, { 'Content-Type': 'text/plain' });
-            res.end(data);
-                return;
-            }
-            if (err) {
-                res.writeHead(500, { 'Content-Type': 'text/plain' });
-                res.end('Internal Server Error');
-    if (method === 'GET' && pathname === '/read') {
-        // Async read operation using fs.readFile
-        fs.readFile(FILE_PATH, 'utf-8', (err, data) => {
-    const pathname = parsedUrl.pathname;
-    const method = req.method;
-const server = http.createServer((req, res) => {
-    const parsedUrl = new URL(req.url, `http://${req.headers.host || 'localhost'}`);
-const PORT = 3000;
-const FILE_PATH = path.join(__dirname, 'message.txt');
-const fs = require('node:fs');
-const path = require('node:path');
-const http = require('node:http');
+module.exports = server;
 ```
 
 ---
