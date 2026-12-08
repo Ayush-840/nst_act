@@ -2,34 +2,26 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `2q37ha5zdvz9`  
-**Submission Time:** 2026-12-08T20:11:37.599Z
+**Problem Slug:** `wttbrurddayl`  
+**Submission Time:** 2026-12-08T20:42:16.339Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/2q37ha5zdvz9)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/wttbrurddayl)
 ## Solution
 
 ```js
-let category = null;
-    if (process.argv[3] === '--category') {
-        category = process.argv[4];
-        result = expenses.filter(function(expense) {
-            return expense.category === category;
-        });
-    }
-    let sum = 0;
-    result.forEach(function(expense) {
-        sum = sum + expense.amount;
-    });
-    if (category !== null) {
-        console.log('Total (' + category + '): ' + sum);
-    } else {
-        console.log('Total: ' + sum);
-    }
-}
+const express = require('express');
+const app = express();
+const port = 3000;
+// write your code here 
+app.get("/",(req,res)=>{
+    res.send("We are learning Express")
+})
+app.listen(3000)
+module.exports = { app };
 ```
 
 ---
