@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `0zbh8fo2c9ss`  
-**Submission Time:** 2026-12-08T17:08:04.545Z
+**Submission Time:** 2026-12-08T17:08:31.504Z
 
 ## Problem Statement
 
@@ -54,7 +54,7 @@ server.listen(3000,()=>{
 })
     const filepath=path.join(__dirname,"orders.txt")
 const server = http.createServer((req,res)=>{
-    fs.readFile(filepath,(err,data)=>{
+    fs.readFile(filepath,"utf8",(err,data)=>{
      const totalOrders = data.trim().split("\n").length;
     })
 })
