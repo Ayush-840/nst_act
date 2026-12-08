@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `b9jbflhgaekl`  
-**Submission Time:** 2026-12-08T17:12:24.546Z
+**Submission Time:** 2026-12-08T17:12:31.219Z
 
 ## Problem Statement
 
@@ -18,10 +18,9 @@ const app = http.createServer((req, res) => {
     const user = {
         name: 'John'
     };
-    res.writeHead(200,{'Content-Type': 'application/json'})
     // BUG: Fix the lines below so the server
     // returns a proper JSON response
-    res.end(JSON.stringify(user));
+    res.end(user);
 });
 // DO NOT MODIFY BELOW THIS LINE
 if (require.main === module) {

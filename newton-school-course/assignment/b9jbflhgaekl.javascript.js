@@ -3,10 +3,9 @@ const app = http.createServer((req, res) => {
     const user = {
         name: 'John'
     };
-    res.writeHead(200,{'Content-Type': 'application/json'})
     // BUG: Fix the lines below so the server
     // returns a proper JSON response
-    res.end(JSON.stringify(user));
+    res.end(user);
 });
 // DO NOT MODIFY BELOW THIS LINE
 if (require.main === module) {
