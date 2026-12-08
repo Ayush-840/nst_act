@@ -1,25 +1,14 @@
-import http from 'http';
-import fs from 'fs';
-import path from 'path';
-import { fileURLToPath } from 'url';
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = path.dirname(__filename);
-const PORT = 3000;
-const FILE_PATH = path.join(__dirname, 'orders.txt');
-const server = http.createServer((req, res) => {
-  fs.readFile(FILE_PATH, 'utf8', (err, data) => {
-    if (err) {
-      res.writeHead(500, { 'Content-Type': 'application/json' });
-      res.end(JSON.stringify({ error: 'Failed to read orders file' }));
-      return;
-    }
-    const totalOrders = data
-      .split(/\r?\n/)
-      .filter((line) => line.trim() !== '').length;
-    res.writeHead(200, { 'Content-Type': 'application/json' });
-    res.end(JSON.stringify({ totalOrders }));
-  });
-});
-server.listen(PORT, () => {
-  console.log(`Server listening on port ${PORT}`);
-});
+const http = require("http");
+const fs = require("fs");
+const server = fs.createServer
+// Create an HTTP server
+// Read the contents of orders.txt
+// Count the total number of orders (each line represents one order)
+// Return the result as a JSON response:
+// {
+//   "totalOrders": 5
+// }
+// Start the server on port 3000
+server.listen(3000,()=>{
+})
+    console.log("server in on port 3000")
