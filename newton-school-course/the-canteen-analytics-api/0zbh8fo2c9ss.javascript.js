@@ -11,7 +11,7 @@ const path = require("path");
 server.listen(3000,()=>{
     console.log("server in on port 3000")
 })
-    const filepath=path.join(___dirname,"orders.txt")
+    const filepath=path.join(__dirname,"orders.txt")
 const server = http.createServer((req,res)=>{
     fs.readFile(filepath,(err,data)=>{
      const totalOrders = data.trim().split("\n").length;

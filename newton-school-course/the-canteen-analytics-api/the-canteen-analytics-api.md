@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `0zbh8fo2c9ss`  
-**Submission Time:** 2026-12-08T17:07:48.767Z
+**Submission Time:** 2026-12-08T17:08:04.545Z
 
 ## Problem Statement
 
@@ -52,7 +52,7 @@ const path = require("path");
 server.listen(3000,()=>{
     console.log("server in on port 3000")
 })
-    const filepath=path.join(___dirname,"orders.txt")
+    const filepath=path.join(__dirname,"orders.txt")
 const server = http.createServer((req,res)=>{
     fs.readFile(filepath,(err,data)=>{
      const totalOrders = data.trim().split("\n").length;
