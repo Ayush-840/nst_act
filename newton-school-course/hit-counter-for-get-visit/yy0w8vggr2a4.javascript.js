@@ -16,5 +16,5 @@ let count=0
     }
         res.end("Not Found message")
         res.writeHead(200,{"content-type":"application/json"})
-        res.end({count})
+        res.end(JSON.stringify({ count: count }));
 module.exports = app;
