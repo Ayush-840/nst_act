@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `b9jbflhgaekl`  
-**Submission Time:** 2026-12-08T17:12:32.613Z
+**Submission Time:** 2026-12-08T17:25:58.349Z
 
 ## Problem Statement
 
@@ -34,7 +34,7 @@ const app = http.createServer((req, res) => {
     };
     // BUG: Fix the lines below so the server
     // returns a proper JSON response
-    res.end(user);
+    res.end(JSON.stringify(user));
 });
 // DO NOT MODIFY BELOW THIS LINE
 if (require.main === module) {
@@ -43,6 +43,7 @@ if (require.main === module) {
     });
 }
 module.exports = { app };
+    res.writeHead(200,{"content-type":"application/json"})
 ```
 
 ---
