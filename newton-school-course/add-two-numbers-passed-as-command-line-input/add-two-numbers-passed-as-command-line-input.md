@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `bi4anpzvsolk`  
-**Submission Time:** 2026-12-08T15:56:19.786Z
+**Submission Time:** 2026-12-08T16:04:57.529Z
 
 ## Problem Statement
 
@@ -32,11 +32,15 @@ Output:
 ## Solution
 
 ```js
-// Write your code here...
-const str=process.argv[1]
-const num1 = Number(process.argv[2])
-const num2 = Number(process.argv[3])
-console.log(num1+num2)
+// ─── 5 ───
+ // Write your code here...
+const num1=process.argv[2]
+const num2=process.argv[3]
+const summ=Number(num1)+Number(num2)
+console.log(summ)
+
+// ─── 11 ───
+30
 ```
 
 ---
