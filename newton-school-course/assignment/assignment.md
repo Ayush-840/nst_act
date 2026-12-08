@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6cz51v1km7ls`  
-**Submission Time:** 2026-12-08T18:27:08.477Z
+**Submission Time:** 2026-12-08T18:27:52.059Z
 
 ## Problem Statement
 
@@ -13,22 +13,17 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/6cz51v
 ## Solution
 
 ```js
+const http = require("http");
 const dotenv = require("dotenv");
 dotenv.config();
 const app = http.createServer((req, res) => {
     // Write your route handling logic here
-    const pages={
-        "/":"   Welcome to Services Page",
-        "/team": "Welcome to Team Page",
-        "/careers": "Welcome to Careers Page"
-    }
 });
 const PORT = process.env.PORT;
 app.listen(PORT, () => {
     console.log(`Server running at http://localhost:${PORT}`);
 });
 module.exports = app;
-const http = require("http");
 ```
 
 ---
