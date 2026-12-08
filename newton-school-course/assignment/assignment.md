@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `rlpi4v08zu9u`  
-**Submission Time:** 2026-12-08T16:45:59.642Z
+**Submission Time:** 2026-12-08T16:46:05.937Z
 
 ## Problem Statement
 
@@ -13,24 +13,14 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/rlpi4v
 ## Solution
 
 ```js
-res.writeHead(200,{
-      "content-Type":"text/plain"
-    });
-    res.end("About Us Page");
-  }
-  else{
-    res.writeHead(404,{"content-Type":"text/plain"});
-    res.end("Not Found");
-  }
+const http = require('http');
+const server = http.createServer((req, res) => {
+  // Your routing logic here
 });
 server.listen(3000, () => {
   console.log('Server running on port 3000');
 });
 module.exports = server;
-  if(req.url==="/about"){
-  // Your routing logic here
-const server = http.createServer((req, res) => {
-const http = require('http');
 ```
 
 ---
