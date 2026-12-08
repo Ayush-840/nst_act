@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `xhgxjcz06y4e`  
-**Submission Time:** 2026-12-08T11:57:57.168Z
+**Submission Time:** 2026-12-08T11:58:44.276Z
 
 ## Problem Statement
 
@@ -13,8 +13,15 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/xhgxjc
 ## Solution
 
 ```js
-/node_modules
-package-lock.json
+const PI=3.14
+function max(num1,num2){
+    if (num1 > num2){
+        return num1
+    }else{
+        return num2
+    }
+}
+module.exports={PI,max}
 ```
 
 ---
