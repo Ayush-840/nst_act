@@ -1,17 +1,30 @@
-let category = null;
-    if (process.argv[3] === '--category') {
-        category = process.argv[4];
-        result = expenses.filter(function(expense) {
-            return expense.category === category;
-        });
-    }
-    let sum = 0;
-    result.forEach(function(expense) {
-        sum = sum + expense.amount;
-    });
-    if (category !== null) {
-        console.log('Total (' + category + '): ' + sum);
-    } else {
-        console.log('Total: ' + sum);
-    }
 }
+    }
+        });
+            );
+                expense.description
+                expense.amount + ' | ' +
+                expense.category + ' | ' +
+            console.log(
+        result.forEach(function(expense) {
+    } else {
+        console.log('No expenses found');
+    if (result.length === 0) {
+    }
+        });
+            return expense.category === category;
+        result = expenses.filter(function(expense) {
+        const category = process.argv[4];
+    if (process.argv[3] === '--category') {
+    let result = expenses;
+else if (command === 'list') {
+// LIST COMMAND
+}
+    console.log('Expense added');
+    saveExpenses(expenses);
+    expenses.push(newExpense);
+    };
+        category: category
+        amount: amount,
+        description: description,
+    const newExpense = {
