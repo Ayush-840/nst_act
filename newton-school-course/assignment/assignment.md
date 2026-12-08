@@ -2,39 +2,30 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `e5ji8p937coz`  
-**Submission Time:** 2026-12-08T16:34:26.391Z
+**Problem Slug:** `m4jj9o4pzlkf`  
+**Submission Time:** 2026-12-08T16:38:16.202Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/e5ji8p937coz)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/m4jj9o4pzlkf)
 ## Solution
 
 ```js
-//         It should log:
-//         "Console Logger: New message received!"
-// TODO 3: Register second listener for 'message' event
-//         It should log:
-//         "Analytics: Incrementing message count."
-// TODO 4: Trigger the 'message' event once
-// DO NOT MODIFY BELOW THIS LINE
-module.exports = {
-// TODO 2: Register first listener for 'message' event
-chatRoom.on('message',()=>{
-const chatRoom = new EventEmitter()
-//         named chatRoom
-// TODO 1: Create an EventEmitter instance
-const EventEmitter = require('events');
-    console.log("Console Logger: New message received!")
-})
-chatRoom.on('message',()=>{
-   console.log("Console Logger: New message received!")
-})
-    chatRoom: typeof chatRoom !== 'undefined' ? chatRoom : null
-chatRoom.emit('message')
-};
+const server = http.createServer((req, res) => {
+  // Your code here
+  res.writeHead(200,{
+    "content-type":"text/plain"
+  });
+  res.end(`Hello World`);
+});
+server.listen(3000, () => {
+  console.log('Server is running on port 3000');
+});
+module.exports = server;
+const { text } = require('stream/consumers');
+const http = require('http');
 ```
 
 ---
