@@ -19,4 +19,4 @@ const counter = (()=>{
         count=count+1
         count = count-1
 ()
-module.exports={counter}
+module.exports=counter
