@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `rlpi4v08zu9u`  
-**Submission Time:** 2026-12-08T16:50:31.808Z
+**Submission Time:** 2026-12-08T16:51:52.057Z
 
 ## Problem Statement
 
@@ -34,7 +34,7 @@ server.listen(3000, () => {
     res.writeHead(200,{"content-type":"text/plain"})
   }else{
     res.end("About Us Page")
-    res.writeHead(400,{"content-type":"text"})
+    res.writeHead(400,{"content-type":"text/plain"})
   }
 module.exports = server;
     res.end("Not Found")

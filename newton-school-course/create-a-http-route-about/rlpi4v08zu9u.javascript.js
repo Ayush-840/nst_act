@@ -8,7 +8,7 @@ server.listen(3000, () => {
     res.writeHead(200,{"content-type":"text/plain"})
   }else{
     res.end("About Us Page")
-    res.writeHead(400,{"content-type":"text"})
+    res.writeHead(400,{"content-type":"text/plain"})
   }
 module.exports = server;
     res.end("Not Found")
