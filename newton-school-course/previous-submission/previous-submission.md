@@ -2,31 +2,39 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `rlpi4v08zu9u`  
-**Submission Time:** 2026-12-08T16:52:35.215Z
+**Problem Slug:** `0zbh8fo2c9ss`  
+**Submission Time:** 2026-12-08T17:07:57.390Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/rlpi4v08zu9u)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/0zbh8fo2c9ss)
 ## Solution
 
 ```js
-const server = http.createServer((req, res) => {
-  // Your routing logic here
-});
-server.listen(3000, () => {
-  console.log('Server running on port 3000');
-});
-  if(req.url==='/about'){
-    res.writeHead(200,{"content-type":"text/plain"})
-  }else{
-    res.end("About Us Page")
-    res.writeHead(404,{"content-type":"text/plain"})
-  }
-module.exports = server;
-    res.end("Not Found")
+const fs = require("fs");
+const path = require("path");
+// Create an HTTP server
+// Read the contents of orders.txt
+// Count the total number of orders (each line represents one order)
+// Return the result as a JSON response:
+// {
+//   "totalOrders": 5
+// }
+// Start the server on port 3000
+server.listen(3000,()=>{
+    console.log("server in on port 3000")
+})
+    const filepath=path.join(__dirname,"orders.txt")
+const server = http.createServer((req,res)=>{
+    fs.readFile(filepath,(err,data)=>{
+     const totalOrders = data.trim().split("\n").length;
+    })
+})
+     res.end(JSON.stringify({ totalOrders }));   
+     res.writeHead(200,{"content-type":"application/json"})
+const http = require("http");
 ```
 
 ---
