@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `m4jj9o4pzlkf`  
-**Submission Time:** 2026-12-08T16:39:49.894Z
+**Submission Time:** 2026-12-08T16:44:26.365Z
 
 ## Problem Statement
 
@@ -21,6 +21,8 @@ const http = require('http');
 server.listen(3000,()=>{
   console.log("port")
 })
+  res.writeHead(200,{"content-type":'text/plain'})
+  res.end('Hello World')
 module.exports = server;
 ```
 
