@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `5f4972daolmo`  
-**Submission Time:** 2026-12-08T18:16:23.779Z
+**Submission Time:** 2026-12-08T18:18:27.187Z
 
 ## Problem Statement
 
@@ -40,6 +40,9 @@ const http = require("http");
         console.log("Not Found")
     }
 module.exports = app;
+        res.writeHead(200,{"content-type":"text/plain"})
+        res.writeHead(200,{"content-type":"text/plain"})
+        res.writeHead(404,{"content-type":"text/plain"})
 ```
 
 ---

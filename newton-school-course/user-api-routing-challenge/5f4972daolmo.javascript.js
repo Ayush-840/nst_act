@@ -16,3 +16,6 @@ const http = require("http");
         console.log("Not Found")
     }
 module.exports = app;
+        res.writeHead(200,{"content-type":"text/plain"})
+        res.writeHead(200,{"content-type":"text/plain"})
+        res.writeHead(404,{"content-type":"text/plain"})
