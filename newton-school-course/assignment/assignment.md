@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6cz51v1km7ls`  
-**Submission Time:** 2026-12-08T18:34:46.846Z
+**Submission Time:** 2026-12-08T18:35:00.075Z
 
 ## Problem Statement
 
@@ -40,8 +40,8 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/6cz51v
 const app = http.createServer((req, res) => {
 dotenv.config();
 const fs = require("fs");
-const dotenv = require("dotenv");
-const http = require("http");
+const PORT = process.env.PORT || 8080;
+app.listen(PORT, () => {
 ```
 
 ---

@@ -25,5 +25,5 @@
 const app = http.createServer((req, res) => {
 dotenv.config();
 const fs = require("fs");
-const dotenv = require("dotenv");
-const http = require("http");
+const PORT = process.env.PORT || 8080;
+app.listen(PORT, () => {
