@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `3rfsdjdfsbtt`  
-**Submission Time:** 2026-12-08T11:26:16.186Z
+**Submission Time:** 2026-12-08T11:26:57.567Z
 
 ## Problem Statement
 
@@ -64,10 +64,10 @@ Welcome to the FS Module!
 //create the file and add the required content.
 const fs=require("fs")
 const content="Welcome to the FS Module!"
-// fs.writeFileSync("src/welcome.txt",content);
-// console.log(content)
-const fileData = fs.readFileSync("src/welcome.txt", "utf8");
-console.log(fileData)
+fs.writeFileSync("src/welcome.txt",content);
+console.log(content)
+// const fileData = fs.readFileSync("src/welcome.txt", "utf8");
+// console.log(fileData)
 ```
 
 ---
