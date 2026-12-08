@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `yy0w8vggr2a4`  
-**Submission Time:** 2026-12-08T19:48:23.174Z
+**Submission Time:** 2026-12-08T19:52:04.076Z
 
 ## Problem Statement
 
@@ -23,13 +23,15 @@ app.listen(PORT, () => {
     console.log(`Server running on port ${PORT}`);
 });
 const http = require('http');
-const count=0
+let count=0
     if(req.method==="GET" && req.url==="/visit"){
         count = count+1
     }else{
         res.writeHead(404,{"content-type":"application/json "})
     }
-        res.end(JSON.stringify({message:"Not Found"}))}
+        res.end("Not Found message")
+        res.writeHead(200,{"content-type":"application/json"})
+        res.end({count})
 module.exports = app;
 ```
 
