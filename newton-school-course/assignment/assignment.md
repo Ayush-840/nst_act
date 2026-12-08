@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `wttbrurddayl`  
-**Submission Time:** 2026-12-08T20:42:16.339Z
+**Submission Time:** 2026-12-08T20:43:26.109Z
 
 ## Problem Statement
 
@@ -16,11 +16,9 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/wttbru
 const express = require('express');
 const app = express();
 const port = 3000;
-// write your code here 
 app.get("/",(req,res)=>{
     res.send("We are learning Express")
 })
-app.listen(3000)
 module.exports = { app };
 ```
 
