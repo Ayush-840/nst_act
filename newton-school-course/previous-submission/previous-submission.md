@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `c7lhifgi6q0e`  
-**Submission Time:** 2026-12-08T11:31:01.390Z
+**Submission Time:** 2026-12-08T11:31:40.888Z
 
 ## Problem Statement
 
@@ -27,6 +27,7 @@ const subject = {
         };
     }
 };
+module.exports(subject)
 ```
 
 ---
