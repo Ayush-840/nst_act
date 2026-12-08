@@ -2,40 +2,26 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `0j0whrnd4vmz`  
-**Submission Time:** 2026-11-24T19:10:47.714Z
+**Problem Slug:** `xhgxjcz06y4e`  
+**Submission Time:** 2026-12-08T11:56:37.641Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/0j0whrnd4vmz)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/xhgxjcz06y4e)
 ## Solution
 
 ```js
-const express = require('express');
-const dotenv = require('dotenv');
-const { PrismaClient } = require('@prisma/client');
-// Load environment variables
-dotenv.config();
-// Creating App
-const app = express();
-// Creating Prisma instance
-const prisma = new PrismaClient();
-// Middleware to parse JSON requests
-app.use(express.json());
-// Define routes
-app.get('/', (req, res) => {
-  res.status(200).send("Hello World!!");
-});
-// Set the port from environment variable or default to 3000
-const port = process.env.PORT || 3000;
-// Start the server
-app.listen(port, () => {
-  console.log(`Server is running on port ${port}`);
-});
-// Export app and prisma instances
-module.exports = { app, prisma };
+let PI=3.14
+function max(num1,num2){
+    if(num1>num2){
+        return num1
+    }else{
+        return num2
+    }
+}
+module.exports={PI,max}
 ```
 
 ---
