@@ -2,32 +2,20 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `c7lhifgi6q0e`  
-**Submission Time:** 2026-12-08T11:31:40.888Z
+**Problem Slug:** `0600qrbj0oo6`  
+**Submission Time:** 2026-12-08T11:48:52.368Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/c7lhifgi6q0e)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/0600qrbj0oo6)
 ## Solution
 
 ```js
-const subject = {
-    name: "AP",
-    getDuration() {
-        return "6 Months";
-    },
-    fullForm(code) {
-        const subjects= {
-            AP: "Advanced Programming",
-            DSA: "Data Structures and Algorithms",
-            DBMS: "Database Management System",
-            OS: "Operating Systems"
-        };
-    }
-};
-module.exports(subject)
+function greet(name){
+    return Welcome, ${name}!
+}
 ```
 
 ---
