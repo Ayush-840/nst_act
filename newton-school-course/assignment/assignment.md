@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pz8tko41uo1n`  
-**Submission Time:** 2026-12-08T16:25:30.271Z
+**Submission Time:** 2026-12-08T16:26:06.140Z
 
 ## Problem Statement
 
@@ -13,7 +13,6 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/pz8tko
 ## Solution
 
 ```js
-const { error } = require('console');
 const fs = require('fs');
 const path = require('path');
 const reader = fs.createReadStream(
@@ -21,9 +20,6 @@ const reader = fs.createReadStream(
 );
 reader.on('data', (chunk) => {
     console.log('Got data');
-});
-reader.on('error', (err) => {
-    console.log('Error: File could not be found!');
 });
 // TODO: Add an event listener to handle
 // stream errors gracefully.
