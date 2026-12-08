@@ -2,46 +2,24 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `oq1kbk4oi9h2`  
-**Submission Time:** 2026-11-24T19:07:59.111Z
+**Problem Slug:** `3rfsdjdfsbtt`  
+**Submission Time:** 2026-12-08T11:26:17.260Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/oq1kbk4oi9h2)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/3rfsdjdfsbtt)
 ## Solution
 
 ```js
-return res.status(401).json({
-        error: "Unauthorized",
-        message: "Invalid username or password.",
-      });
-    }
-    // 4. Attach authenticated user and pass control to route handler
-    req.user = user;
-    return next();
-  } catch (err) {
-    return next(err);
-  }
-};
-// Protected GET /analytics route
-app.get("/analytics", authenticateUser, async (req, res) => {
-  return res.status(200).json({
-    message: "Analytics data retrieved successfully",
-    user: {
-      id: req.user.id,
-      username: req.user.username,
-    },
-  });
-});
-const PORT = process.env.PORT || 3000;
-if (require.main === module) {
-  app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-  });
-}
-module.exports = app;
+//create the file and add the required content.
+const fs=require("fs")
+const content="Welcome to the FS Module!"
+// fs.writeFileSync("src/welcome.txt",content);
+// console.log(content)
+const fileData = fs.readFileSync("src/welcome.txt", "utf8");
+console.log(fileData)
 ```
 
 ---
