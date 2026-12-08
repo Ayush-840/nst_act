@@ -2,36 +2,35 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `95lml0560c4z`  
-**Submission Time:** 2026-12-08T19:39:37.945Z
+**Problem Slug:** `yy0w8vggr2a4`  
+**Submission Time:** 2026-12-08T19:46:33.234Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/95lml0560c4z)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/yy0w8vggr2a4)
 ## Solution
 
 ```js
+const dotenv = require('dotenv');
+dotenv.config();
+const app = http.createServer((req, res) => {
+    // Write your logic here
+});
+const PORT = process.env.PORT;
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
+});
 const http = require('http');
-const server = http.createServer((req, res) => {
-  // Your code here
-});
-server.listen(3000, () => {
-  console.log('Server listening on port 3000');
-});
-  if(req.method==="GET" && req.url==="/"){
-    res.writeHead(200,{"content-type":"text/plain"})
-  }else if(req.method==="GET" && req.url.startsWith("/item/")){
-    res.end("Home page")
-    const id = req.url.split("/")[2]
-  }else{
-    res.writeHead(200,{"content-type":"text/plain"})
-    res.end(`Fetching item with id ${id}`)
-    res.writeHead(404,{"content-type":"text/plain"})
-  }
-    res.end("404 Not Found")
-module.exports = { server };
+const count=0
+    if(req.method==="GET" && req.url==="/visit"){
+        count = count+1
+    }else{
+        res.writeHead(404,{"content-type":"application/json "})
+    }
+        res.end("Not Found message")
+module.exports = app;
 ```
 
 ---
