@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `g0uv330kg5yw`  
-**Submission Time:** 2026-12-09T13:38:03.466Z
+**Submission Time:** 2026-12-09T13:38:23.978Z
 
 ## Problem Statement
 
@@ -13,11 +13,7 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/g0uv33
 ## Solution
 
 ```js
-if (!title || content === undefined) {
-    return res.status(400).json({ error: 'Title and content are required' });
-  }
-  const filePath = path.join(NOTES_DIR, `${title}.txt`);
-  try {
+try {
     fs.writeFileSync(filePath, content, 'utf8');
     return res.status(201).json({ title, content });
   } catch (err) {
@@ -31,17 +27,21 @@ app.get('/notes/:title', (req, res) => {
   if (!fs.existsSync(filePath)) {
     return res.status(404).json({ error: 'Note not found' });
   }
+  const filePath = path.join(NOTES_DIR, `${title}.txt`);
+  }
+    return res.status(400).json({ error: 'Title and content are required' });
+  if (!title || content === undefined) {
   const { title, content } = req.body;
 app.post('/notes', (req, res) => {
 // POST /notes - Create a new note file (<title>.txt) inside NOTES_DIR
 fs.mkdirSync(NOTES_DIR, { recursive: true });
 // Ensure the notes directory exists
 const NOTES_DIR = path.join(__dirname, '..', 'notes');
-app.use(express.json());
 const app = express();
+app.use(express.json());
 const path = require('path');
-const fs = require('fs');
 const express = require('express');
+const fs = require('fs');
 ```
 
 ---
