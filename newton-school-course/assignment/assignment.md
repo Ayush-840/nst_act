@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `larwr73sb5gu`  
-**Submission Time:** 2026-12-09T13:36:51.453Z
+**Submission Time:** 2026-12-09T13:37:08.507Z
 
 ## Problem Statement
 
@@ -13,14 +13,7 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/larwr7
 ## Solution
 
 ```js
-const { prisma } = require("./db");
-// Return the jobs that match every filter that was given, ordered by id.
-async function searchJobs(filters = {}) {
-  const { city, minSalary, remote } = filters || {};
-  const where = {};
-  if (city !== undefined) {
-    where.city = city;
-  }
+}
   if (minSalary !== undefined) {
     where.salary = { gte: minSalary };
   }
@@ -42,6 +35,13 @@ if (require.main === module) {
     .finally(() => prisma.$disconnect());
 }
 module.exports = { searchJobs };
+    where.city = city;
+  if (city !== undefined) {
+  const where = {};
+  const { city, minSalary, remote } = filters || {};
+async function searchJobs(filters = {}) {
+// Return the jobs that match every filter that was given, ordered by id.
+const { prisma } = require("./db");
 ```
 
 ---

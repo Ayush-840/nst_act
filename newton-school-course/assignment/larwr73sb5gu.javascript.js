@@ -1,11 +1,4 @@
-const { prisma } = require("./db");
-// Return the jobs that match every filter that was given, ordered by id.
-async function searchJobs(filters = {}) {
-  const { city, minSalary, remote } = filters || {};
-  const where = {};
-  if (city !== undefined) {
-    where.city = city;
-  }
+}
   if (minSalary !== undefined) {
     where.salary = { gte: minSalary };
   }
@@ -27,3 +20,10 @@ if (require.main === module) {
     .finally(() => prisma.$disconnect());
 }
 module.exports = { searchJobs };
+    where.city = city;
+  if (city !== undefined) {
+  const where = {};
+  const { city, minSalary, remote } = filters || {};
+async function searchJobs(filters = {}) {
+// Return the jobs that match every filter that was given, ordered by id.
+const { prisma } = require("./db");
