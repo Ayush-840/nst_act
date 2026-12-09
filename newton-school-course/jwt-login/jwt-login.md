@@ -1,0 +1,237 @@
+# JWT Login
+
+## Course Context
+**Course:** Newton School Course  
+**Problem Slug:** `uz7fvbxfi1ix`  
+**Submission Time:** 2026-12-09T13:38:44.479Z
+
+## Problem Statement
+
+You are building the authentication layer of a REST API. Users are stored in the User table with their id, name, email and password. Passwords are never stored in plain text: the password column holds a bcrypt hash.
+
+Implement JWT-based authentication in src/index.js with two routes:
+
+ * POST /login: verifies a user&#39;s email and password (by comparing the given password against the stored bcrypt hash) and returns a signed JWT.
+
+ * GET /me: a protected route that reads the token from the Authorization header and returns the logged-in user&#39;s profile.
+
+Token requirements
+
+ * Sign and verify tokens using the JWT_SECRET constant already defined in src/index.js.
+
+ * The token payload must contain exactly these two fields:
+ 
+ * userId: the user&#39;s id from the User table, as a number (not a string)
+
+ * email: the user&#39;s email from the User table.
+
+ 
+ 
+
+ * The token must expire in 1 hour.
+
+Seeded Users
+
+The database is already seeded with the following users (their passwords are stored as bcrypt hashes). Log in with the plain-text passwords below to test your implementation:
+
+ 
+ 
+ Name
+ Email
+ Password
+ 
+ 
+ 
+ 
+ Asha Verma
+ asha@example.com
+ asha@123
+ 
+ 
+ Ravi Kumar
+ ravi@example.com
+ ravi@123
+ 
+ 
+
+API Specification
+
+1. POST /login
+
+Request Body
+
+{
+ "email": "string",
+ "password": "string"
+}
+
+ 
+ 
+ Condition
+ Status
+ Response Body
+ 
+ 
+ 
+ 
+ email or password is missing
+ 400
+ { "error": "Email and password are required" }
+ 
+ 
+ No user has this email, or the password is wrong
+ 401
+ { "error": "Invalid credentials" }
+ 
+ 
+ Credentials are correct
+ 200
+ { "token": "&lt;jwt&gt;", "user": { "id", "name", "email" } }
+ 
+ 
+
+2. GET /me (Protected)
+
+Request Header
+
+Authorization: Bearer &lt;token&gt;
+
+ 
+ 
+ Condition
+ Status
+ Response Body
+ 
+ 
+ 
+ 
+ Authorization header is missing, does not use the Bearer scheme, or the token is empty
+ 401
+ { "error": "Authorization token missing" }
+ 
+ 
+ Token is malformed, tampered with, signed with a different secret, unsigned, or expired
+ 401
+ { "error": "Invalid or expired token" }
+ 
+ 
+ Token is valid but the user no longer exists
+ 404
+ { "error": "User not found" }
+ 
+ 
+ Token is valid
+ 200
+ { "id", "name", "email" }
+ 
+ 
+
+Example 1
+
+Input:
+POST /login
+{ "email": "asha@example.com", "password": "asha@123" }
+
+Output: 200
+{
+ "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9...",
+ "user": { "id": 1, "name": "Asha Verma", "email": "asha@example.com" }
+}
+
+Explanation: The credentials match the seeded user, so a token is issued.
+
+Example 2
+
+Input:
+POST /login
+{ "email": "asha@example.com", "password": "wrong-password" }
+
+Output: 401
+{ "error": "Invalid credentials" }
+
+Example 3
+
+Input:
+POST /login
+{ "email": "ravi@example.com" }
+
+Output: 400
+{ "error": "Email and password are required" }
+
+Example 4
+
+Input:
+GET /me
+Authorization: Bearer &lt;token from Example 1&gt;
+
+Output: 200
+{ "id": 1, "name": "Asha Verma", "email": "asha@example.com" }
+
+Example 5
+
+Input:
+GET /me
+(no Authorization header)
+
+Output: 401
+{ "error": "Authorization token missing" }
+
+Example 6
+
+Input:
+GET /me
+Authorization: Bearer &lt;an expired token&gt;
+
+Output: 401
+{ "error": "Invalid or expired token" }
+
+Constraints
+
+ * Write all your code in src/index.js.
+
+ * Response bodies and error messages must match the specification exactly.
+
+ * Verify passwords with bcrypt. Comparing the request password directly with the stored value will not work.
+
+ * Never return the password field (or its hash) in any response.
+
+ * Do not modify schema.prisma or the migrations folder.
+
+ * src/index.js must keep exporting both the app and the Prisma client (module.exports = { app, prisma }).
+
+## Solution
+
+```js
+try {
+    fs.writeFileSync(filePath, content, 'utf8');
+    return res.status(201).json({ title, content });
+  } catch (err) {
+    return res.status(500).json({ error: 'Failed to save note' });
+  }
+});
+// GET /notes/:title - Read <title>.txt from NOTES_DIR
+app.get('/notes/:title', (req, res) => {
+  const { title } = req.params;
+  const filePath = path.join(NOTES_DIR, `${title}.txt`);
+  if (!fs.existsSync(filePath)) {
+    return res.status(404).json({ error: 'Note not found' });
+  }
+  const filePath = path.join(NOTES_DIR, `${title}.txt`);
+  }
+    return res.status(400).json({ error: 'Title and content are required' });
+  if (!title || content === undefined) {
+  const { title, content } = req.body;
+app.post('/notes', (req, res) => {
+// POST /notes - Create a new note file (<title>.txt) inside NOTES_DIR
+fs.mkdirSync(NOTES_DIR, { recursive: true });
+// Ensure the notes directory exists
+const NOTES_DIR = path.join(__dirname, '..', 'notes');
+const app = express();
+app.use(express.json());
+const path = require('path');
+const express = require('express');
+const fs = require('fs');
+```
+
+---
+*Auto-generated by [UniSync Chrome Extension](https://github.com).*
