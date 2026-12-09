@@ -2,49 +2,35 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `ftruzyco2i09`  
-**Submission Time:** 2026-12-09T05:17:52.968Z
+**Problem Slug:** `icsrk6hrnd9r`  
+**Submission Time:** 2026-12-09T07:16:08.308Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/ftruzyco2i09)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/icsrk6hrnd9r)
 ## Solution
 
 ```js
-// const bookingDatabase = require("../database/bookingDatabase");
-const createBooking = require("../controllers/bookingController")
-// TODO:
-// // 1. Change this function to accept guestName, roomType, and isWeekend.
-// // 2. Calculate the total price inside this service.
-// // 3. Call the database only after the total price is calculated.
-// function createBooking(guestName, roomType, totalPrice) {
-//   return bookingDatabase.saveBooking({
-//     guestName,
-//     roomType,
-//     totalPrice
-//   });
-// }
-// module.exports = {
-//   createBooking
-// };
-const bookingDatabase = require("../database/bookingDatabase");
-function createBooking(guestName, roomType, isWeekend) {
-  const basePrice = 120;
-  let totalPrice = basePrice;
-  if (isWeekend === true) {
-    totalPrice = totalPrice + 50;
-  }
-  return bookingDatabase.saveBooking({
-    guestName,
-    roomType,
-    totalPrice
-  });
-}
-module.exports = {
-  createBooking
-};
+const express = require('express');const app = express();
+app.use(express.json());
+const VALID_USERNAME = 'newton';
+const VALID_PASSWORD = 'school123';
+app.post('/login', (req, res) => {
+    const { username, password } = req.body;
+    if (username === VALID_USERNAME && password === VALID_PASSWORD) {
+        return res.status(200).json({
+            token: 'abc123'
+        });
+    }
+    return res.status(401).json({
+        error: 'Invalid credentials'
+    });
+});
+const port = process.env.PORT || 3000;
+app.listen(port, () => { console.log(`Server running at http://localhost:${port}`); });
+module.exports = app;
 ```
 
 ---
