@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `larwr73sb5gu`  
-**Submission Time:** 2026-12-09T13:36:19.392Z
+**Submission Time:** 2026-12-09T13:36:47.469Z
 
 ## Problem Statement
 
@@ -15,8 +15,25 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/larwr7
 ```js
 const { prisma } = require("./db");
 // Return the jobs that match every filter that was given, ordered by id.
-async function searchJobs(filters = {
-}) {}
+async function searchJobs(filters = {}) {
+  const { city, minSalary, remote } = filters || {};
+  const where = {};
+  if (city !== undefined) {
+    where.city = city;
+  }
+  if (minSalary !== undefined) {
+    where.salary = { gte: minSalary };
+  }
+  if (remote !== undefined) {
+    where.remote = remote;
+  }
+  return prisma.job.findMany({
+    where,
+    orderBy: {
+      id: "asc",
+    },
+  });
+}
 if (require.main === module) {
   // Change the filters here to try your code on the seeded data: npm start
   searchJobs({ city: "Pune", minSalary: 50000 })
@@ -24,7 +41,7 @@ if (require.main === module) {
     .catch((err) => console.error(err))
     .finally(() => prisma.$disconnect());
 }
-module.exports = { searchJobs }
+module.exports = { searchJobs };
 ```
 
 ---
