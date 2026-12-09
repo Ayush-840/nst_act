@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `090avp4n63rz`  
-**Submission Time:** 2026-10-19T04:08:34.211Z
+**Submission Time:** 2026-12-09T03:41:19.677Z
 
 ## Problem Statement
 
@@ -14,14 +14,18 @@ Your task: Identify why req.body is undefined inside the handler, then rewrite i
 ## Solution
 
 ```js
-// TODO: Fix this middleware so the app doesn't freeze.
-// It should log a message AND pass control to the next handler.
-function loggingMiddleware(req, res, next) {
-  console.log("A request hit the server!");
-  // Something is missing here, the app freezes without it.
-}
-  next()
-module.exports = loggingMiddleware;
+const express = require('express');
+const app = express();
+// TODO: Re-arrange the above in the correct order as per your understanding so that
+//       req.body is fully parsed before the /submit handler runs.
+//       Do NOT add, remove or rename any other code.
+const PORT = 3000;
+const server = app.listen(PORT);
+});
+  res.json(req.body); // req.body undefined/empty here
+app.post('/submit', (req, res) => {
+app.use(express.json()); 
+module.exports = server;
 ```
 
 ---
