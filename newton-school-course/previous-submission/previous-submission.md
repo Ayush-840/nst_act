@@ -2,23 +2,41 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `2b3t4peym0bn`  
-**Submission Time:** 2026-12-09T03:59:12.851Z
+**Problem Slug:** `51yy7u8kem9c`  
+**Submission Time:** 2026-12-09T04:08:19.349Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/2b3t4peym0bn)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/51yy7u8kem9c)
 ## Solution
 
 ```js
-const express = require('express');
-const app = express();
-// TODO: Register the built-in JSON parsing middleware here
-app.use(express.json());
-app.post('/data', (req, res) => {
-  res.json({ received: req.body });
+// TODO: Build an errors array
+const errors = [];
+  // TODO: Validate username (string, length > 3)
+if (typeof username !== "string" || username.length <= 3) {
+  // TODO: Validate email (contains '@')
+if (typeof email !== "string" || !email.includes("@")) {
+  // TODO: Validate password (length >= 6)
+if (typeof password !== "string" || password.length < 6) {
+  // TODO: If errors exist, return 400 with { errors }
+if (errors.length > 0) {
+  // TODO: Otherwise return 201 with { message: 'User created successfully' }
+});
+  // TODO: Destructure username, email, and password from req.body
+  const { username, email, password } = req.body;
+    errors.push("Username must be a string with more than 3 characters");
+}
+    errors.push("Email must contain the @ symbol");
+}
+    errors.push("Password must be at least 6 characters long");
+}
+    return res.status(400).json({ errors });
+}
+return res.status(201).json({
+    message: "User created successfully"
 });
 module.exports = app;
 ```
