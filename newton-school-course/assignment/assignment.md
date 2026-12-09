@@ -2,29 +2,25 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `090avp4n63rz`  
-**Submission Time:** 2026-12-09T03:41:19.489Z
+**Problem Slug:** `2b3t4peym0bn`  
+**Submission Time:** 2026-12-09T03:58:53.651Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/090avp4n63rz)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/2b3t4peym0bn)
 ## Solution
 
 ```js
 const express = require('express');
 const app = express();
-// TODO: Re-arrange the above in the correct order as per your understanding so that
-//       req.body is fully parsed before the /submit handler runs.
-//       Do NOT add, remove or rename any other code.
-const PORT = 3000;
-const server = app.listen(PORT);
+// TODO: Register the built-in JSON parsing middleware here
+app.use(express.json());
+app.post('/data', (req, res) => {
+  res.json({ received: req.body });
 });
-  res.json(req.body); // req.body undefined/empty here
-app.post('/submit', (req, res) => {
-app.use(express.json()); 
-module.exports = server;
+module.exports = app;
 ```
 
 ---
