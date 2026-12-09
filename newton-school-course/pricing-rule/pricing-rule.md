@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `ftruzyco2i09`  
-**Submission Time:** 2026-12-09T05:12:10.126Z
+**Submission Time:** 2026-12-09T05:17:00.485Z
 
 ## Problem Statement
 
@@ -13,22 +13,25 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/ftruzy
 ## Solution
 
 ```js
-const bookingService = require("../services/bookingService");
-function createBooking(req, res) {
-  const { guestName, roomType, isWeekend } = req.body;
-  // TODO: Pricing does not belong in the controller.
-  // Move the complete price calculation into the service layer.
+//     roomType,
+//     totalPrice
+//   });
+// }
+// module.exports = {
+//   createBooking
+// };
+const bookingDatabase = require("../database/bookingDatabase");
+function createBooking(guestName, roomType, isWeekend) {
   const basePrice = 120;
-  const weekendSurcharge = 50;
-  const totalPrice = isWeekend
-    ? basePrice + weekendSurcharge
-    : basePrice;
-  const booking = bookingService.createBooking(
+  let totalPrice = basePrice;
+  if (isWeekend === true) {
+    totalPrice = totalPrice + 50;
+  }
+  return bookingDatabase.saveBooking({
     guestName,
     roomType,
     totalPrice
-  );
-  return res.json(booking);
+  });
 }
 module.exports = {
   createBooking
