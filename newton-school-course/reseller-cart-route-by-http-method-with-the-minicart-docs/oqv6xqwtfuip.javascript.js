@@ -11,7 +11,6 @@ function handle(req, res) {
         cart.send(res, cart.list(), 200);
         return;
     }
-
     // 2. DELETE /cart/<sku>
     if (method === "DELETE" && url.startsWith("/cart/")) {
         const sku = url.split("/")[2].toUpperCase();

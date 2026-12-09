@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `oqv6xqwtfuip`  
-**Submission Time:** 2026-12-08T17:18:44.414Z
+**Submission Time:** 2026-12-09T04:18:55.074Z
 
 ## Problem Statement
 
@@ -104,7 +104,6 @@ function handle(req, res) {
         cart.send(res, cart.list(), 200);
         return;
     }
-
     // 2. DELETE /cart/<sku>
     if (method === "DELETE" && url.startsWith("/cart/")) {
         const sku = url.split("/")[2].toUpperCase();
