@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `ftruzyco2i09`  
-**Submission Time:** 2026-12-09T05:17:01.426Z
+**Submission Time:** 2026-12-09T05:17:52.968Z
 
 ## Problem Statement
 
@@ -13,6 +13,15 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/ftruzy
 ## Solution
 
 ```js
+// const bookingDatabase = require("../database/bookingDatabase");
+const createBooking = require("../controllers/bookingController")
+// TODO:
+// // 1. Change this function to accept guestName, roomType, and isWeekend.
+// // 2. Calculate the total price inside this service.
+// // 3. Call the database only after the total price is calculated.
+// function createBooking(guestName, roomType, totalPrice) {
+//   return bookingDatabase.saveBooking({
+//     guestName,
 //     roomType,
 //     totalPrice
 //   });
