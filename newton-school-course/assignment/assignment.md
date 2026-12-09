@@ -2,42 +2,30 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `qwweat1zn9gt`  
-**Submission Time:** 2026-12-09T04:42:35.169Z
+**Problem Slug:** `yzltv9pl5f2m`  
+**Submission Time:** 2026-12-09T04:45:23.810Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/qwweat1zn9gt)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/yzltv9pl5f2m)
 ## Solution
 
 ```js
-const express = require('express');const app = express();
-app.use(express.json());
-// Write your code below:
-const validateUser = (req, res, next) => {
-    const{name,email}=req.body ||{}
-    if (
-        !name || typeof name !== "string" || name.trim() === "" ||
-        !email || typeof email !== "string" || email.trim() === ""
-    ) {
-        return res.status(400).json({
-            error: "name and email are required"
-        });
-    }
-    next();
-};
-app.use(validateUser)
-app.post('/users', (req, res) => {
-});
-const port = process.env.PORT || 3000;
-    const { name } = req.body;
-    return res.status(201).json({
-        created: name
-    });
-app.listen(port, () => { console.log(`Server running at http://localhost:${port}`); });
-module.exports = app;
+const path = require("path");
+let filepath = path.join(__dirname, "secret", "message.txt");
+function readMessage() {
+  try {
+    const data = fs.readFileSync(filepath, "utf8");
+    console.log(data);
+    return data;
+  } catch (err) {
+    console.log(err);
+  }
+}
+module.exports = readMessage;
+const fs = require("node:fs");
 ```
 
 ---
