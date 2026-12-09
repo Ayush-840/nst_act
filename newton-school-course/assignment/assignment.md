@@ -2,25 +2,29 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `tntnmyyoaa91`  
-**Submission Time:** 2026-12-09T03:33:58.140Z
+**Problem Slug:** `090avp4n63rz`  
+**Submission Time:** 2026-12-09T03:40:48.564Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/tntnmyyoaa91)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/090avp4n63rz)
 ## Solution
 
 ```js
-const validateName = (req, res, next) => {
-    const name = req.query
-    if(!name || name.trim()===""){
-        return res.status(400).json({error: "Name query parameter is required and must be a non-empty string."})
-    }
-    next()
-};
-module.exports = { validateName };
+const express = require('express');
+const app = express();
+app.use(express.json()); 
+app.post('/submit', (req, res) => {
+  res.json(req.body); // req.body undefined/empty here
+});
+// TODO: Re-arrange the above in the correct order as per your understanding so that
+//       req.body is fully parsed before the /submit handler runs.
+//       Do NOT add, remove or rename any other code.
+const PORT = 3000;
+const server = app.listen(PORT);
+module.exports = server;
 ```
 
 ---
