@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `090avp4n63rz`  
-**Submission Time:** 2026-12-09T03:40:48.564Z
+**Submission Time:** 2026-12-09T03:40:57.387Z
 
 ## Problem Statement
 
@@ -15,10 +15,10 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/090avp
 ```js
 const express = require('express');
 const app = express();
-app.use(express.json()); 
 app.post('/submit', (req, res) => {
   res.json(req.body); // req.body undefined/empty here
 });
+app.use(express.json()); 
 // TODO: Re-arrange the above in the correct order as per your understanding so that
 //       req.body is fully parsed before the /submit handler runs.
 //       Do NOT add, remove or rename any other code.
