@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `tntnmyyoaa91`  
-**Submission Time:** 2026-12-09T02:51:43.433Z
+**Submission Time:** 2026-12-09T02:57:23.943Z
 
 ## Problem Statement
 
@@ -13,9 +13,28 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/tntnmy
 ## Solution
 
 ```js
-const validateName = (req, res, next) => {
-};
-module.exports = { validateName };
+// app.get("/greet", (req, res) => {
+// });
+// const port = process.env.PORT;
+// app.listen(port, () => {
+//   console.log(`Server running on http://localhost:${port}`);
+// });
+const express = require("express");
+const app = express();
+const dotenv = require("dotenv");
+dotenv.config();
+const { validateName } = require("./middleware");
+app.get("/greet", validateName, (req, res) => {
+    const { name } = req.query;
+    return res.status(200).json({
+        message: `Hello, ${name}!`
+    });
+});
+const port = process.env.PORT;
+app.listen(port, () => {
+    console.log(`Server running on http://localhost:${port}`);
+});
+module.exports = app;
 ```
 
 ---
