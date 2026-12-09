@@ -2,35 +2,29 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `ktsaf430cwx4`  
-**Submission Time:** 2026-11-24T18:19:25.855Z
+**Problem Slug:** `larwr73sb5gu`  
+**Submission Time:** 2026-12-09T13:36:19.392Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/ktsaf430cwx4)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/larwr73sb5gu)
 ## Solution
 
 ```js
-function getCookie(header, name) {
-  if (typeof header !== 'string' || !header || typeof name !== 'string' || !name) {
-    return null;
-  }
-  const pairs = header.split(';');
-  for (let i = 0; i < pairs.length; i++) {
-    const pair = pairs[i].trim();
-    if (!pair) continue;
-    const separatorIndex = pair.indexOf('=');
-    if (separatorIndex === -1) continue;
-    const cookieName = pair.slice(0, separatorIndex).trim();
-    if (cookieName === name) {
-      return pair.slice(separatorIndex + 1).trim();
-    }
-  }
-  return null;
+const { prisma } = require("./db");
+// Return the jobs that match every filter that was given, ordered by id.
+async function searchJobs(filters = {
+}) {}
+if (require.main === module) {
+  // Change the filters here to try your code on the seeded data: npm start
+  searchJobs({ city: "Pune", minSalary: 50000 })
+    .then((jobs) => console.log(jobs))
+    .catch((err) => console.error(err))
+    .finally(() => prisma.$disconnect());
 }
-module.exports = { getCookie };
+module.exports = { searchJobs }
 ```
 
 ---
