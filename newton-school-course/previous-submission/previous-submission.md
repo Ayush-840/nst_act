@@ -2,26 +2,43 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `n9mw98b7m6fy`  
-**Submission Time:** 2026-12-09T04:51:00.857Z
+**Problem Slug:** `g0uv330kg5yw`  
+**Submission Time:** 2026-12-09T13:37:59.426Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/n9mw98b7m6fy)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/g0uv330kg5yw)
 ## Solution
 
 ```js
-const path=require("path")
-let filepath=path.join(__dirname,"abc.txt")
-function main() {
-    const data=fs.readFileSync(filepath,"utf8")
-}
-// Do not change the below line
-const fs=require("fs")
-    return(data)
-module.exports = main;
+if (!title || content === undefined) {
+    return res.status(400).json({ error: 'Title and content are required' });
+  }
+  const filePath = path.join(NOTES_DIR, `${title}.txt`);
+  try {
+    fs.writeFileSync(filePath, content, 'utf8');
+    return res.status(201).json({ title, content });
+  } catch (err) {
+    return res.status(500).json({ error: 'Failed to save note' });
+  }
+});
+// GET /notes/:title - Read <title>.txt from NOTES_DIR
+app.get('/notes/:title', (req, res) => {
+  const { title } = req.params;
+  const filePath = path.join(NOTES_DIR, `${title}.txt`);
+  if (!fs.existsSync(filePath)) {
+    return res.status(404).json({ error: 'Note not found' });
+  }
+  try {
+    const content = fs.readFileSync(filePath, 'utf8');
+    return res.status(200).json({ title, content });
+  } catch (err) {
+    return res.status(500).json({ error: 'Failed to read note' });
+  }
+});
+module.exports = { app, NOTES_DIR };
 ```
 
 ---
