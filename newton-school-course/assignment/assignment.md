@@ -2,23 +2,36 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `2b3t4peym0bn`  
-**Submission Time:** 2026-12-09T03:59:08.357Z
+**Problem Slug:** `51yy7u8kem9c`  
+**Submission Time:** 2026-12-09T04:05:07.994Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/2b3t4peym0bn)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/51yy7u8kem9c)
 ## Solution
 
 ```js
 const express = require('express');
 const app = express();
-// TODO: Register the built-in JSON parsing middleware here
-app.use(express.json)
-app.post('/data', (req, res) => {
-  res.json({ received: req.body });
+app.use(express.json());
+app.post('/users', (req, res) => {
+  const { username, email, password } = req.body || {};
+  const errors = [];
+  if (typeof username === 'string' && username.length > 3) {} else {
+    errors.push('Username must be a string with more than 3 characters');
+  }
+  if (typeof email === 'string' && email.includes('@')) {} else {
+    errors.push('Email must contain the @ symbol');
+  }
+  if (typeof password === 'string' && password.length >= 6) {} else {
+    errors.push('Password must be at least 6 characters long');
+  }
+  if (errors.length > 0) {
+    return res.status(400).json({ errors });
+  }
+  return res.status(201).json({ message: 'User created successfully' });
 });
 module.exports = app;
 ```
