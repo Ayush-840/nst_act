@@ -2,46 +2,37 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `larwr73sb5gu`  
-**Submission Time:** 2026-12-09T13:36:47.469Z
+**Problem Slug:** `g0uv330kg5yw`  
+**Submission Time:** 2026-12-09T13:37:58.266Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/larwr73sb5gu)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/g0uv330kg5yw)
 ## Solution
 
 ```js
-const { prisma } = require("./db");
-// Return the jobs that match every filter that was given, ordered by id.
-async function searchJobs(filters = {}) {
-  const { city, minSalary, remote } = filters || {};
-  const where = {};
-  if (city !== undefined) {
-    where.city = city;
-  }
-  if (minSalary !== undefined) {
-    where.salary = { gte: minSalary };
-  }
-  if (remote !== undefined) {
-    where.remote = remote;
-  }
-  return prisma.job.findMany({
-    where,
-    orderBy: {
-      id: "asc",
-    },
-  });
-}
+const path = require("path");
+const app = express();
+app.use(express.json());
+let filepath = path.join(__dirname,"../notes")
+// TODO: store absolute path to notes folder in above variable
+let NOTES_DIR = "";
+NOTES_DIR = filepath
+// TODO: create your routes here
+app.post("/notes",(req,res)=>{
+res.status(201).json({title,content})
+})
+app.get("/notes/:title",(req,res)=>{
+  res.status(200).json({title,content})
+})
+// res.status(404).json({"error":"Note not found"})
 if (require.main === module) {
-  // Change the filters here to try your code on the seeded data: npm start
-  searchJobs({ city: "Pune", minSalary: 50000 })
-    .then((jobs) => console.log(jobs))
-    .catch((err) => console.error(err))
-    .finally(() => prisma.$disconnect());
+  const PORT = process.env.PORT || 3000;
+  app.listen(PORT, () => console.log(`Server running on http://localhost:${PORT}`));
 }
-module.exports = { searchJobs };
+module.exports = { app, NOTES_DIR };
 ```
 
 ---
