@@ -16,8 +16,6 @@ app.get('/notes/:title', (req, res) => {
   if (!fs.existsSync(filePath)) {
     return res.status(404).json({ error: 'Note not found' });
   }
-  try {
-    const content = fs.readFileSync(filePath, 'utf8');
   const { title, content } = req.body;
 app.post('/notes', (req, res) => {
 // POST /notes - Create a new note file (<title>.txt) inside NOTES_DIR
@@ -27,3 +25,5 @@ const NOTES_DIR = path.join(__dirname, '..', 'notes');
 app.use(express.json());
 const app = express();
 const path = require('path');
+const fs = require('fs');
+const express = require('express');
