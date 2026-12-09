@@ -1,24 +1,8 @@
-app.use(express.json());
-const app = express();
-const express = require("express");
-app.post("/echo", (req, res) => {
-  res.json({ received: req.body });
-});
-const PORT = process.env.PORT;
-app.listen(PORT, () => {
-  console.log(`Server running on http://localhost:${PORT}`);
-});
-// const dotenv = require("dotenv");
-// dotenv.config();
-// const express = require("express");
-// const app = express();
-// app.use(express.json());
-// app.post("/echo", (req, res) => {
-//   res.json({ received: req.body });
-// });
-// const PORT = process.env.PORT;
-// app.listen(PORT, () => {
-//   console.log(`Server running on http://localhost:${PORT}`);
-// });
-dotenv.config();
-const dotenv = require("dotenv");
+// TODO: Fix this middleware so the app doesn't freeze.
+// It should log a message AND pass control to the next handler.
+function loggingMiddleware(req, res, next) {
+  console.log("A request hit the server!");
+  next()
+  // Something is missing here, the app freezes without it.
+}
+module.exports = loggingMiddleware;
