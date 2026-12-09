@@ -2,26 +2,40 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `n9mw98b7m6fy`  
-**Submission Time:** 2026-12-09T04:51:00.456Z
+**Problem Slug:** `ftruzyco2i09`  
+**Submission Time:** 2026-12-09T05:17:01.426Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/n9mw98b7m6fy)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/ftruzyco2i09)
 ## Solution
 
 ```js
-const path=require("path")
-let filepath=path.join(__dirname,"abc.txt")
-function main() {
-    const data=fs.readFileSync(filepath,"utf8")
+//     roomType,
+//     totalPrice
+//   });
+// }
+// module.exports = {
+//   createBooking
+// };
+const bookingDatabase = require("../database/bookingDatabase");
+function createBooking(guestName, roomType, isWeekend) {
+  const basePrice = 120;
+  let totalPrice = basePrice;
+  if (isWeekend === true) {
+    totalPrice = totalPrice + 50;
+  }
+  return bookingDatabase.saveBooking({
+    guestName,
+    roomType,
+    totalPrice
+  });
 }
-// Do not change the below line
-const fs=require("fs")
-    return(data)
-module.exports = main;
+module.exports = {
+  createBooking
+};
 ```
 
 ---
