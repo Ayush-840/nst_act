@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2b3t4peym0bn`  
-**Submission Time:** 2026-12-09T03:59:08.151Z
+**Submission Time:** 2026-12-09T03:59:08.735Z
 
 ## Problem Statement
 
@@ -19,7 +19,7 @@ Constraint: Use only Express&#39;s built-in method, no third-party packages like
 const express = require('express');
 const app = express();
 // TODO: Register the built-in JSON parsing middleware here
-app.use(express.json)
+app.use(express.json())
 app.post('/data', (req, res) => {
   res.json({ received: req.body });
 });
