@@ -2,35 +2,41 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `gevdnx3ty73e`  
-**Submission Time:** 2026-12-09T04:34:49.340Z
+**Problem Slug:** `qwweat1zn9gt`  
+**Submission Time:** 2026-12-09T04:42:35.169Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/gevdnx3ty73e)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/qwweat1zn9gt)
 ## Solution
 
 ```js
 const express = require('express');const app = express();
-const apiRouter = express.Router();
+app.use(express.json());
 // Write your code below:
-const apiKeyCheck = (req, res, next) => {
+const validateUser = (req, res, next) => {
+    const{name,email}=req.body ||{}
+    if (
+        !name || typeof name !== "string" || name.trim() === "" ||
+        !email || typeof email !== "string" || email.trim() === ""
+    ) {
+        return res.status(400).json({
+            error: "name and email are required"
+        });
+    }
+    next();
 };
-apiRouter.get('/status', (req, res) => {
+app.use(validateUser)
+app.post('/users', (req, res) => {
 });
-app.use('/api', apiRouter);
 const port = process.env.PORT || 3000;
+    const { name } = req.body;
+    return res.status(201).json({
+        created: name
+    });
 app.listen(port, () => { console.log(`Server running at http://localhost:${port}`); });
-    const apiKey = req.headers["x-api-key"]
-    if(apiKey==="router-secret"){
-        next()
-    }res.status(401).json({"error": "Unauthorized"})
-app.get('/health',(req,res)=>{
-    res.status(200).json({"health": "good"})
-})
-    res.status(200).json({"status": "ok"})
 module.exports = app;
 ```
 
