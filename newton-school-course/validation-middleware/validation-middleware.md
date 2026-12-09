@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `tntnmyyoaa91`  
-**Submission Time:** 2026-12-09T03:33:32.650Z
+**Submission Time:** 2026-12-09T03:34:45.170Z
 
 ## Problem Statement
 
@@ -85,16 +85,16 @@ Expected Responses
 ## Solution
 
 ```js
+const dotenv = require("dotenv");
+dotenv.config();
+const { validateName } = require("./middleware");
 app.get("/greet",validateName, (req, res) => {
+  const {name} = req.query
+  res.status(200).json({message: `Hello, ${name}!`})
 });
 const port = process.env.PORT;
 app.listen(port, () => {
   console.log(`Server running on http://localhost:${port}`);
-const dotenv = require("dotenv");
-dotenv.config();
-const { validateName } = require("./middleware");
-  const name = req.query
-  res.status(200).json({message: `Hello, ${name}!`})
 });
 ```
 
