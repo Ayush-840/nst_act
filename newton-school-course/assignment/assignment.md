@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `yzltv9pl5f2m`  
-**Submission Time:** 2026-12-09T04:45:30.126Z
+**Submission Time:** 2026-12-09T04:46:41.390Z
 
 ## Problem Statement
 
@@ -13,18 +13,11 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/yzltv9
 ## Solution
 
 ```js
-const fs = require("node:fs");
-const path = require("path");
-let filepath = path.join(__dirname, "secret", "message.txt");
-function readMessage() {
-  try {
-    const data = fs.readFileSync(filepath, "utf8");
-    console.log(data);
-    return data;
-  } catch (err) {
-    console.log(err);
-  }
+const fs = require('fs')
 }
+function readMessage() {
+const path = require('path')
+const filepath = path.join(__dirname,"")
 module.exports = readMessage;
 ```
 
