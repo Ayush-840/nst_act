@@ -2,27 +2,36 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `br4x9v07dq44`  
-**Submission Time:** 2026-12-09T04:26:35.574Z
+**Problem Slug:** `gevdnx3ty73e`  
+**Submission Time:** 2026-12-09T04:34:49.340Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/br4x9v07dq44)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/gevdnx3ty73e)
 ## Solution
 
 ```js
-// write your code here
-const methodChecker = (req,res,next)=>{
-    if(req.method==="POST"){
-        res.status(200).json({ "message": "Data submitted successfully" })
-    }else{
-        res.status(405).json({ "error": "Method Not Allowed" })
-    }
-    next()
-}
-module.exports = { methodChecker };
+const express = require('express');const app = express();
+const apiRouter = express.Router();
+// Write your code below:
+const apiKeyCheck = (req, res, next) => {
+};
+apiRouter.get('/status', (req, res) => {
+});
+app.use('/api', apiRouter);
+const port = process.env.PORT || 3000;
+app.listen(port, () => { console.log(`Server running at http://localhost:${port}`); });
+    const apiKey = req.headers["x-api-key"]
+    if(apiKey==="router-secret"){
+        next()
+    }res.status(401).json({"error": "Unauthorized"})
+app.get('/health',(req,res)=>{
+    res.status(200).json({"health": "good"})
+})
+    res.status(200).json({"status": "ok"})
+module.exports = app;
 ```
 
 ---
