@@ -2,22 +2,40 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `7oks3ryjvbr4`  
-**Submission Time:** 2026-12-09T02:37:37.160Z
+**Problem Slug:** `wuisfy0pjf1g`  
+**Submission Time:** 2026-12-09T02:49:03.099Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/7oks3ryjvbr4)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/wuisfy0pjf1g)
 ## Solution
 
 ```js
-const fs = require("fs"); // built-in module
-const path = require("path");
-const filePath = path.join(__dirname, "chat.txt");
-fs.writeFile(filePath,"Hello from Node.js!", (err,data) => {
-})
+// Create API here
+app.get("/validatepost", (req, res) => {
+    const { title, content } = req.query;
+    if (!title || !content || title.trim() === "" || content.trim() === "") {
+        return res.status(400).json({
+            error: "Both title and content are required and cannot be empty."
+        });
+    }
+    return res.status(200).json({
+        message: "Validation successful",
+        post: {
+            title: title,
+            content: content
+        }
+    });
+});
+app.listen(port, () => {
+    console.log(`App listening at http://localhost:${port}`);
+});
+module.exports = { app };
+const port = 3000;
+const app = express();
+const express = require('express');
 ```
 
 ---
