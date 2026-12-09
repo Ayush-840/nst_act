@@ -2,25 +2,22 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `wttbrurddayl`  
-**Submission Time:** 2026-12-08T20:44:10.001Z
+**Problem Slug:** `7oks3ryjvbr4`  
+**Submission Time:** 2026-12-09T02:37:37.274Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/wttbrurddayl)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/7oks3ryjvbr4)
 ## Solution
 
 ```js
-const express = require('express');
-const app = express();
-const port = 3000;
-app.get("/",(req,res)=>{
-app.listen(3000)
-    res.send("We are learning Express")
+const fs = require("fs"); // built-in module
+const path = require("path");
+const filePath = path.join(__dirname, "chat.txt");
+fs.writeFile(filePath,"Hello from Node.js!", (err,data) => {
 })
-module.exports = { app };
 ```
 
 ---
