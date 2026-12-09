@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `yzltv9pl5f2m`  
-**Submission Time:** 2026-12-09T04:46:41.390Z
+**Submission Time:** 2026-12-09T04:47:30.180Z
 
 ## Problem Statement
 
@@ -17,7 +17,9 @@ const fs = require('fs')
 }
 function readMessage() {
 const path = require('path')
-const filepath = path.join(__dirname,"")
+const filepath = path.join(__dirname,"secret","message.txt")
+    let data = fs.readFileSync(filepath,'utf-8')
+    console.log(data)
 module.exports = readMessage;
 ```
 
