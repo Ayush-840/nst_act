@@ -1,3 +1,4 @@
+const fs = require("node:fs");
 const path = require("path");
 let filepath = path.join(__dirname, "secret", "message.txt");
 function readMessage() {
@@ -10,4 +11,3 @@ function readMessage() {
   }
 }
 module.exports = readMessage;
-const fs = require("node:fs");

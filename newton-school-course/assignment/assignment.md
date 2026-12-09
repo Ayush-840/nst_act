@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `yzltv9pl5f2m`  
-**Submission Time:** 2026-12-09T04:45:23.810Z
+**Submission Time:** 2026-12-09T04:45:30.126Z
 
 ## Problem Statement
 
@@ -13,6 +13,7 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/yzltv9
 ## Solution
 
 ```js
+const fs = require("node:fs");
 const path = require("path");
 let filepath = path.join(__dirname, "secret", "message.txt");
 function readMessage() {
@@ -25,7 +26,6 @@ function readMessage() {
   }
 }
 module.exports = readMessage;
-const fs = require("node:fs");
 ```
 
 ---
