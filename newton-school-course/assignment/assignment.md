@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2b3t4peym0bn`  
-**Submission Time:** 2026-12-09T03:58:53.651Z
+**Submission Time:** 2026-12-09T03:59:08.357Z
 
 ## Problem Statement
 
@@ -16,7 +16,7 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/2b3t4p
 const express = require('express');
 const app = express();
 // TODO: Register the built-in JSON parsing middleware here
-app.use(express.json());
+app.use(express.json)
 app.post('/data', (req, res) => {
   res.json({ received: req.body });
 });
