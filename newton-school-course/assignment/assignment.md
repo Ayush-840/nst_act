@@ -2,25 +2,26 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `yzltv9pl5f2m`  
-**Submission Time:** 2026-12-09T04:47:30.180Z
+**Problem Slug:** `n9mw98b7m6fy`  
+**Submission Time:** 2026-12-09T04:51:00.456Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/yzltv9pl5f2m)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/n9mw98b7m6fy)
 ## Solution
 
 ```js
-const fs = require('fs')
+const path=require("path")
+let filepath=path.join(__dirname,"abc.txt")
+function main() {
+    const data=fs.readFileSync(filepath,"utf8")
 }
-function readMessage() {
-const path = require('path')
-const filepath = path.join(__dirname,"secret","message.txt")
-    let data = fs.readFileSync(filepath,'utf-8')
-    console.log(data)
-module.exports = readMessage;
+// Do not change the below line
+const fs=require("fs")
+    return(data)
+module.exports = main;
 ```
 
 ---
