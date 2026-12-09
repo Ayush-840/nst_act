@@ -2,38 +2,25 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `gevdnx3ty73e`  
-**Submission Time:** 2026-12-09T04:36:03.219Z
+**Problem Slug:** `yzltv9pl5f2m`  
+**Submission Time:** 2026-12-09T04:47:31.131Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/gevdnx3ty73e)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/yzltv9pl5f2m)
 ## Solution
 
 ```js
-const express = require('express');const app = express();
-const apiRouter = express.Router();
-// Write your code below:
-const apiKeyCheck = (req, res, next) => {
-};
-apiRouter.get('/status', (req, res) => {
-});
-app.use('/api', apiRouter);
-const port = process.env.PORT || 3000;
-app.listen(port, () => { console.log(`Server running at http://localhost:${port}`); });
-    const apiKey = req.headers["x-api-key"]
-    if(apiKey==="router-secret"){
-        next()
-    }else{
-app.get('/health',(req,res)=>{
-    res.status(200).json({"health": "good"})
-})
-    res.status(200).json({"status": "ok"})
-        res.status(401).json({"error": "Unauthorized"})
-    }
-module.exports = app;
+const fs = require('fs')
+}
+function readMessage() {
+const path = require('path')
+const filepath = path.join(__dirname,"secret","message.txt")
+    let data = fs.readFileSync(filepath,'utf-8')
+    console.log(data)
+module.exports = readMessage;
 ```
 
 ---
