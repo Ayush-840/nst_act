@@ -2,40 +2,39 @@
 
 ## Course Context
 **Course:** Newton School Course  
-**Problem Slug:** `wuisfy0pjf1g`  
-**Submission Time:** 2026-12-09T02:49:03.763Z
+**Problem Slug:** `tntnmyyoaa91`  
+**Submission Time:** 2026-12-09T02:57:24.187Z
 
 ## Problem Statement
 
 _No problem statement was captured for this submission._
 
-Original problem: [Link](https://my.newtonschool.co/playground/newton-box/wuisfy0pjf1g)
+Original problem: [Link](https://my.newtonschool.co/playground/newton-box/tntnmyyoaa91)
 ## Solution
 
 ```js
-// Create API here
-app.get("/validatepost", (req, res) => {
-    const { title, content } = req.query;
-    if (!title || !content || title.trim() === "" || content.trim() === "") {
-        return res.status(400).json({
-            error: "Both title and content are required and cannot be empty."
-        });
-    }
+// app.get("/greet", (req, res) => {
+// });
+// const port = process.env.PORT;
+// app.listen(port, () => {
+//   console.log(`Server running on http://localhost:${port}`);
+// });
+const express = require("express");
+const app = express();
+const dotenv = require("dotenv");
+dotenv.config();
+const { validateName } = require("./middleware");
+app.get("/greet", validateName, (req, res) => {
+    const { name } = req.query;
     return res.status(200).json({
-        message: "Validation successful",
-        post: {
-            title: title,
-            content: content
-        }
+        message: `Hello, ${name}!`
     });
 });
+const port = process.env.PORT;
 app.listen(port, () => {
-    console.log(`App listening at http://localhost:${port}`);
+    console.log(`Server running on http://localhost:${port}`);
 });
-module.exports = { app };
-const port = 3000;
-const app = express();
-const express = require('express');
+module.exports = app;
 ```
 
 ---
