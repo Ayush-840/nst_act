@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `2q37ha5zdvz9`  
-**Submission Time:** 2026-12-08T20:30:53.160Z
+**Submission Time:** 2026-12-09T02:02:07.195Z
 
 ## Problem Statement
 
@@ -129,36 +129,36 @@ Total: 0
 ## Solution
 
 ```js
-const fs = require('fs');
-const path = require('path');
-const process = require('process');
-// Data file path
-const file = path.join(__dirname, 'expenses.json');
-// Read expenses from file
-function readExpenses() {
-    if (fs.existsSync(file)) {
-        const data = fs.readFileSync(file, 'utf8');
-        return JSON.parse(data);
-    }
-    return [];
-}
-// Save expenses to file
-function saveExpenses(expenses) {
-    fs.writeFileSync(file, JSON.stringify(expenses, null, 2));
-}
-// Get command-line arguments
-const command = process.argv[2];
-const expenses = readExpenses();
-// ADD COMMAND
-if (command === 'add') {
-    const description = process.argv[3];
-    const amount = Number(process.argv[4]);
-    const category = process.argv[5];
-    const newExpense = {
+category: category
+    };
         description: description,
         amount: amount,
-        category: category
-    };
+    const newExpense = {
+    const category = process.argv[5];
+    const description = process.argv[3];
+    const amount = Number(process.argv[4]);
+if (command === 'add') {
+const expenses = readExpenses();
+// ADD COMMAND
+const command = process.argv[2];
+// Get command-line arguments
+}
+    fs.writeFileSync(file, JSON.stringify(expenses, null, 2));
+function saveExpenses(expenses) {
+// Save expenses to file
+}
+    return [];
+    }
+        return JSON.parse(data);
+        const data = fs.readFileSync(file, 'utf8');
+    if (fs.existsSync(file)) {
+function readExpenses() {
+// Read expenses from file
+const file = path.join(__dirname, 'expenses.json');
+// Data file path
+const process = require('process');
+const path = require('path');
+const fs = require('fs');
 ```
 
 ---
