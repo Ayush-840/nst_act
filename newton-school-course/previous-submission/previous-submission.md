@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `tntnmyyoaa91`  
-**Submission Time:** 2026-12-09T03:27:00.182Z
+**Submission Time:** 2026-12-09T03:34:02.181Z
 
 ## Problem Statement
 
@@ -13,17 +13,12 @@ Original problem: [Link](https://my.newtonschool.co/playground/newton-box/tntnmy
 ## Solution
 
 ```js
-// const validateName = (req, res, next) => {
-// };
-// module.exports = { validateName };
 const validateName = (req, res, next) => {
-    const { name } = req.query;
-    if (!name || name.trim() === "") {
-        return res.status(400).json({
-            error: "Name query parameter is required and must be a non-empty string."
-        });
+    const name = req.query
+    if(!name || name.trim()===""){
+        return res.status(400).json({error: "Name query parameter is required and must be a non-empty string."})
     }
-    next();
+    next()
 };
 module.exports = { validateName };
 ```
