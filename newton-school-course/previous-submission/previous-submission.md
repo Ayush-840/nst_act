@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `g0uv330kg5yw`  
-**Submission Time:** 2026-12-09T13:37:59.426Z
+**Submission Time:** 2026-12-09T13:37:59.466Z
 
 ## Problem Statement
 
@@ -33,12 +33,15 @@ app.get('/notes/:title', (req, res) => {
   }
   try {
     const content = fs.readFileSync(filePath, 'utf8');
-    return res.status(200).json({ title, content });
-  } catch (err) {
-    return res.status(500).json({ error: 'Failed to read note' });
-  }
-});
-module.exports = { app, NOTES_DIR };
+  const { title, content } = req.body;
+app.post('/notes', (req, res) => {
+// POST /notes - Create a new note file (<title>.txt) inside NOTES_DIR
+fs.mkdirSync(NOTES_DIR, { recursive: true });
+// Ensure the notes directory exists
+const NOTES_DIR = path.join(__dirname, '..', 'notes');
+app.use(express.json());
+const app = express();
+const path = require('path');
 ```
 
 ---

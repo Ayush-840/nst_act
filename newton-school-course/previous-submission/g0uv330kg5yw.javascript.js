@@ -18,9 +18,12 @@ app.get('/notes/:title', (req, res) => {
   }
   try {
     const content = fs.readFileSync(filePath, 'utf8');
-    return res.status(200).json({ title, content });
-  } catch (err) {
-    return res.status(500).json({ error: 'Failed to read note' });
-  }
-});
-module.exports = { app, NOTES_DIR };
+  const { title, content } = req.body;
+app.post('/notes', (req, res) => {
+// POST /notes - Create a new note file (<title>.txt) inside NOTES_DIR
+fs.mkdirSync(NOTES_DIR, { recursive: true });
+// Ensure the notes directory exists
+const NOTES_DIR = path.join(__dirname, '..', 'notes');
+app.use(express.json());
+const app = express();
+const path = require('path');
