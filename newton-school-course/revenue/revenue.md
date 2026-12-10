@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `inm20oavtztm`  
-**Submission Time:** 2026-12-10T19:07:49.331Z
+**Submission Time:** 2026-12-10T19:11:40.257Z
 
 ## Problem Statement
 
@@ -33,13 +33,27 @@ Your task is to write an SQL query that calculates:
 ## Solution
 
 ```js
+// ─── 4 ───
+
+
 select
 origin,
 destination,
 sum(revenue) as total_revenue,
 sum(seats_sold) as total_seats_sold
 from Flights
-group by origin , destination;
+group by origin ,destination;
+
+
+// ─── 7 ───
+  origin   | destination | total_revenue | total_seats_sold 
+-----------+-------------+---------------+------------------
+ Paris     | Madrid      |      47500.00 |              515
+ Frankfurt | Rome        |      44000.00 |              475
+ Doha      | Paris       |      55000.00 |              520
+ Dubai     | London      |      66000.00 |              620
+ Singapore | Tokyo       |      63500.00 |              580
+(5 rows)
 ```
 
 ---
