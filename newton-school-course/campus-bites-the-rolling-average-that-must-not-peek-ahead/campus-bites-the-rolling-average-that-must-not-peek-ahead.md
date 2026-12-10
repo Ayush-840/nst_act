@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `fcpvnkr51p4u`  
-**Submission Time:** 2026-12-10T20:24:57.105Z
+**Submission Time:** 2026-12-10T20:25:27.959Z
 
 ## Problem Statement
 
@@ -75,6 +75,7 @@ round(
     )
 ,2) as rolling_avg_revenue
 from outlet_sales
+order by outlet
 
 
 // ─── 8 ───

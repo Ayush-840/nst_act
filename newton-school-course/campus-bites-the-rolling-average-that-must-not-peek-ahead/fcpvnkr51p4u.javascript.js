@@ -11,6 +11,7 @@ round(
     )
 ,2) as rolling_avg_revenue
 from outlet_sales
+order by outlet
 
 
 // ─── 8 ───
