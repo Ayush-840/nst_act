@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `16gqww42pw8f`  
-**Submission Time:** 2026-10-29T06:47:55.801Z
+**Submission Time:** 2026-12-10T20:40:24.301Z
 
 ## Problem Statement
 
@@ -49,7 +49,6 @@ Tasks:
 ## Solution
 
 ```js
-// ─── 4 ───
 -- select * from accounts;
 -- select * from transactions;
 
@@ -61,14 +60,6 @@ where balance > (
     where a.branch=a2.branch
     
 )
-
-
-// ─── 12 ───
- account_holder |  branch   |  balance  
-----------------+-----------+-----------
- Priya Mehta    | Bangalore | 128000.00
- Ravi Kumar     | Mumbai    | 310000.00
-(2 rows)
 ```
 
 ---

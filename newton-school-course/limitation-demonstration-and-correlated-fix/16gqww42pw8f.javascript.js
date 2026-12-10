@@ -1,4 +1,3 @@
-// ─── 4 ───
 -- select * from accounts;
 -- select * from transactions;
 
@@ -10,11 +9,3 @@ where balance > (
     where a.branch=a2.branch
     
 )
-
-
-// ─── 12 ───
- account_holder |  branch   |  balance  
-----------------+-----------+-----------
- Priya Mehta    | Bangalore | 128000.00
- Ravi Kumar     | Mumbai    | 310000.00
-(2 rows)
