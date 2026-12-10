@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `9quifm2z12el`  
-**Submission Time:** 2026-12-10T21:30:47.930Z
+**Submission Time:** 2026-12-10T21:32:59.684Z
 
 ## Problem Statement
 
@@ -163,13 +163,6 @@ Sample Output:
 ## Solution
 
 ```js
--- select
--- upper(EmployeeName),
--- LeaveEndDate - LeaveStartDate +1  as TotalLeaveDays,
--- coalesce(LeaveType,'Not Specified') as LeaveType
--- from EmployeeLeaves
--- order by TotalLeaveDays desc
-
 SELECT
     UPPER(EmployeeName) AS EmployeeName,
     SUM(LeaveEndDate - LeaveStartDate + 1) AS TotalLeaveDays,
@@ -177,6 +170,13 @@ SELECT
 FROM EmployeeLeaves
 GROUP BY EmployeeName, LeaveType
 ORDER BY TotalLeaveDays DESC;
+
+-- -SELECT
+--     UPPER(EmployeeName) AS EmployeeName,
+--     LeaveEndDate - LeaveStartDate + 1 AS TotalLeaveDays,
+--     COALESCE(LeaveType, 'Not Specified') AS LeaveType
+-- FROM EmployeeLeaves
+-- ORDER BY TotalLeaveDays DESC;
 ```
 
 ---
