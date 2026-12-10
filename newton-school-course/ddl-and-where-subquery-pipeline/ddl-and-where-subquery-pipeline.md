@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `cxoewfxi882i`  
-**Submission Time:** 2026-12-10T20:39:52.073Z
+**Submission Time:** 2026-12-10T20:40:04.160Z
 
 ## Problem Statement
 
@@ -63,6 +63,7 @@ opened_date
 from accounts
 where account_id NOT IN(
     select account_id from transactions
+    
 )
 
 
@@ -76,23 +77,6 @@ where account_id NOT IN(
           5 | Karan Patel    | Bangalore | Savings      | Active         |  62000.00 | 2022-09-21
           6 | Divya Nair     | Mumbai    | Current      | Active         |  95000.00 | 2023-07-30
 (6 rows)
-
- txn_id | account_id | txn_amount | txn_type |  txn_date  
---------+------------+------------+----------+------------
-    101 |          1 |    5000.00 | Credit   | 2024-03-01
-    102 |          1 |   12000.00 | Debit    | 2024-03-05
-    103 |          2 |   30000.00 | Credit   | 2024-03-02
-    104 |          3 |   80000.00 | Credit   | 2024-03-03
-    105 |          3 |   15000.00 | Debit    | 2024-03-07
-    106 |          5 |    8000.00 | Debit    | 2024-03-04
-    107 |          5 |   22000.00 | Credit   | 2024-03-06
-    108 |          6 |   45000.00 | Credit   | 2024-03-08
-(8 rows)
-
- account_id | account_holder | branch | account_type | account_status | balance | opened_date 
-------------+----------------+--------+--------------+----------------+---------+-------------
-          4 | Sneha Iyer     | Delhi  | Savings      | Inactive       | 8900.00 | 2024-02-14
-(1 row)
 ```
 
 ---
