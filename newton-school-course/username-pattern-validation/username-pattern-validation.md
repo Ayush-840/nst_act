@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `iwml7dqborj9`  
-**Submission Time:** 2026-12-10T15:00:28.416Z
+**Submission Time:** 2026-12-10T15:06:53.952Z
 
 ## Problem Statement
 
@@ -53,13 +53,9 @@ Tasks:
 ## Solution
 
 ```js
-SELECT username FROM users WHERE username LIKE '______';
-
-SELECT username FROM users WHERE username LIKE '_______';
-
-SELECT username FROM users WHERE username LIKE '%\_%';
-
-SELECT username FROM users WHERE username LIKE 'usr____';
+select username from Users where username like '______';
+select username from Users where username like '_______';
+select username from Users where username like '%_%'
 ```
 
 ---

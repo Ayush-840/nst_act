@@ -1,7 +1,3 @@
-SELECT username FROM users WHERE username LIKE '______';
-
-SELECT username FROM users WHERE username LIKE '_______';
-
-SELECT username FROM users WHERE username LIKE '%\_%';
-
-SELECT username FROM users WHERE username LIKE 'usr____';
+select username from Users where username like '______';
+select username from Users where username like '_______';
+select username from Users where username like '%_%'
