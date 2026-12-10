@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6c98jvymwl47`  
-**Submission Time:** 2026-12-10T15:36:41.731Z
+**Submission Time:** 2026-12-10T15:38:14.144Z
 
 ## Problem Statement
 
@@ -30,19 +30,10 @@ Return username and the registered domain as email_domain &mdash; the last two l
 ## Solution
 
 ```js
-// ─── 4 ───
 select
 username,
 lower(split_part(email,'@',2)) as email_domain
 from users
-
-// ─── 9 ───
- username | email_domain 
-----------+--------------
- alice    | gmail.com
- bob      | yahoo.com
- charlie  | outlook.com
-(3 rows)
 ```
 
 ---
