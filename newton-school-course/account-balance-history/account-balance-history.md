@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `d8priijfmgdo`  
-**Submission Time:** 2026-12-10T20:06:22.307Z
+**Submission Time:** 2026-12-10T20:10:11.128Z
 
 ## Problem Statement
 
@@ -46,7 +46,8 @@ The moving average should include the current row and the previous 2 rows, order
 ## Solution
 
 ```js
-select 
+// ─── 4 ───
+select
 account_id,
 balance_date,
 closing_balance,
@@ -55,6 +56,16 @@ round(avg(closing_balance) over(
     rows between 2 preceding and current row
 ),2)as moving_avg_balance
 from ACCOUNT_BALANCE_HISTORY
+
+// ─── 13 ───
+ account_id | balance_date | closing_balance | moving_avg_balance 
+------------+--------------+-----------------+--------------------
+        101 | 2026-01-01   |           50000 |           50000.00
+        101 | 2026-01-02   |           52000 |           51000.00
+        101 | 2026-01-03   |           51000 |           51000.00
+        101 | 2026-01-04   |           55000 |           52666.67
+        101 | 2026-01-05   |           57000 |           54333.33
+(5 rows)
 ```
 
 ---
