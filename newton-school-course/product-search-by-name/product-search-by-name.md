@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `xt6z56smtoz2`  
-**Submission Time:** 2026-12-10T12:23:11.577Z
+**Submission Time:** 2026-12-10T12:34:57.427Z
 
 ## Problem Statement
 
@@ -56,7 +56,13 @@ product_id | product_name | category | brand | price | stock
 ## Solution
 
 ```js
-ghj
+-- Hint 1: Use LIKE with % wildcards.
+
+-- Hint 2: Match values starting with a word.
+
+-- Hint 3: Match values ending with a word.
+
+-- Hint 4: Combine LIKE with another condition.
 ```
 
 ---
