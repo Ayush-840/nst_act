@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `iwml7dqborj9`  
-**Submission Time:** 2026-12-10T15:06:53.952Z
+**Submission Time:** 2026-12-10T15:13:14.105Z
 
 ## Problem Statement
 
@@ -53,9 +53,32 @@ Tasks:
 ## Solution
 
 ```js
+// ─── 1 ───
 select username from Users where username like '______';
 select username from Users where username like '_______';
-select username from Users where username like '%_%'
+select username from Users where username like '%\_%';
+select username from Users where username like 'usr____'
+
+// ─── 2 ───
+ username 
+----------
+ alice1
+(1 row)
+
+ username 
+----------
+ usr_001
+(1 row)
+
+ username 
+----------
+ usr_001
+(1 row)
+
+ username 
+----------
+ usr_001
+(1 row)
 ```
 
 ---
