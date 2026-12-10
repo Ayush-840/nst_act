@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `xv299etwhr9a`  
-**Submission Time:** 2026-12-10T12:00:37.354Z
+**Submission Time:** 2026-12-10T12:11:04.783Z
 
 ## Problem Statement
 
@@ -29,7 +29,7 @@ Return the \`emp_name\` and \`salary\` of every employee in the \`Tech\` departm
 ## Solution
 
 ```js
-select
+select emp_name,salary from employees where department ='Tech'
 ```
 
 ---
