@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `vikxfek3tukk`  
-**Submission Time:** 2026-12-10T08:11:59.991Z
+**Submission Time:** 2026-12-10T08:27:51.009Z
 
 ## Problem Statement
 
@@ -49,12 +49,6 @@ COMMIT
 
 ```js
 begin;
-update employees set salary=salary+5000;
-savepoint sp1;
-delete from employees where department='Intern';
-rollback to sp1;
-commit;
-select * from employees
 ```
 
 ---
