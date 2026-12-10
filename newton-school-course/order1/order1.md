@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `mtzzf9u109nt`  
-**Submission Time:** 2026-12-10T18:44:02.192Z
+**Submission Time:** 2026-12-10T18:57:19.976Z
 
 ## Problem Statement
 
@@ -50,16 +50,22 @@ Expected Output
 ## Solution
 
 ```js
-select 
+// ─── 1 ───
+select
 cust_id
 from orders
-GROUP BY cust_id
-HAVING COUNT(*)>3;
+group by cust_id
+having count(*) > 3
 
--- SELECT cust_id
--- FROM orders
--- GROUP BY cust_id
--- HAVING COUNT(*) > 3;
+
+
+
+// ─── 2 ───
+ cust_id 
+---------
+       3
+       1
+(2 rows)
 ```
 
 ---
