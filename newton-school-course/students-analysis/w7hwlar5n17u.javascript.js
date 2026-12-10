@@ -1,21 +1,39 @@
-select 
+// ─── 4 ───
+select
 department,
 count(*) as student_count
 from STUDENTS
 group by department
-order by department asc;
+order by department;
 
-SELECT 
-department,COUNT(*) as student_count
-FROM STUDENTS
+select
+department,
+count(*) as student_count
+from STUDENTS
 group by department
-order by student_count DESC
-limit 1;
+order by student_count desc
+limit 1
+
+
+-- select 
+-- department,
+-- count(*) as student_count
+-- from STUDENTS
+-- group by department
+-- order by department asc;
 
 
 
--- SELECT department, COUNT(*) AS student_count
--- FROM STUDENTS
--- GROUP BY department
--- ORDER BY student_count DESC
--- LIMIT 1;
+
+// ─── 8 ───
+    department    | student_count 
+------------------+---------------
+ Computer Science |             3
+ Electronics      |             1
+ Information Tech |             2
+(3 rows)
+
+    department    | student_count 
+------------------+---------------
+ Computer Science |             3
+(1 row)
