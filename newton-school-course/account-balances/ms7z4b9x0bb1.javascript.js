@@ -1,12 +1,13 @@
-select 
-account_id,
-balance_date,
-balance as current_balance,
-lead(balance) over(
-    partition by account_id
-)as next_balance,
-lead(balance) over(
-    partition by account_id
-) - balance as balance_difference
-from ACCOUNT_BALANCES
-order by account_id,balance_date
+select * from ACCOUNT_BALANCES
+
+
+-- select
+-- account_id,
+-- balance_date,
+-- lead(balance) over(
+--     order by account_id
+-- )as next_balance,
+-- balance - lead(balance) over(
+--     order by account_id
+-- ) as balance_difference
+-- from ACCOUNT_BALANCES

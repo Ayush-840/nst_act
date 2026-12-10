@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `ms7z4b9x0bb1`  
-**Submission Time:** 2026-12-10T20:10:26.881Z
+**Submission Time:** 2026-12-10T20:15:13.172Z
 
 ## Problem Statement
 
@@ -48,18 +48,19 @@ account_id | balance_date | current_balance | next_balance | balance_difference
 ## Solution
 
 ```js
-select 
-account_id,
-balance_date,
-balance as current_balance,
-lead(balance) over(
-    partition by account_id
-)as next_balance,
-lead(balance) over(
-    partition by account_id
-) - balance as balance_difference
-from ACCOUNT_BALANCES
-order by account_id,balance_date
+select * from ACCOUNT_BALANCES
+
+
+-- select
+-- account_id,
+-- balance_date,
+-- lead(balance) over(
+--     order by account_id
+-- )as next_balance,
+-- balance - lead(balance) over(
+--     order by account_id
+-- ) as balance_difference
+-- from ACCOUNT_BALANCES
 ```
 
 ---
