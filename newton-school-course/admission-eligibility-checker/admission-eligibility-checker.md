@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `bqrmllzyzoum`  
-**Submission Time:** 2026-12-10T12:15:01.926Z
+**Submission Time:** 2026-12-10T12:22:55.118Z
 
 ## Problem Statement
 
@@ -69,25 +69,54 @@ and gpa &gt; 3.5)
 ## Solution
 
 ```js
--- 1. Merit Scholarship applicants
-SELECT * FROM applicants 
-WHERE gpa >= 3.7 AND entrance_score >= 85;
+// ─── 4 ───
+select 
+* from Applicants
+where gpa >= 3.7 and entrance_score >= 85;
 
--- 2. Standard Admission applicants
-SELECT * FROM applicants 
-WHERE gpa >= 3.0 AND entrance_score >= 70 AND age BETWEEN 17 AND 22;
+select * from Applicants
+where gpa >= 3.0 and entrance_score >= 70 and age BETWEEN 17 AND 22;
 
--- 3. Conditional Admission applicants
-SELECT * FROM applicants 
-WHERE (gpa >= 2.8 OR entrance_score >= 75) AND status = 'Pending';
+select * from Applicants
+where(gpa >= 2.8 or entrance_score >= 75)
+and status = 'Pending';
 
--- 4. Non-pending applicants with GPA > 3.5
-SELECT * FROM applicants 
-WHERE status <> 'Pending' AND gpa > 3.5;
+select * from Applicants
+where gpa > 3.5 and status != 'Pending';
 
--- 5. CS or Engineering applicants with GPA >= 3.0
-SELECT * FROM applicants 
-WHERE preferred_major IN ('Computer Science', 'Engineering') AND gpa >= 3.0;
+select * from Applicants
+where (preferred_major = 'Computer Science' or preferred_major = 'Engineering') and gpa >= 3.0
+
+// ─── 8 ───
+ applicant_id |   full_name   | age | gpa  | entrance_score | preferred_major  | status  
+--------------+---------------+-----+------+----------------+------------------+---------
+            1 | Aditya Sharma |  18 | 3.80 |             88 | Computer Science | Pending
+            3 | Deepika Nair  |  17 | 3.75 |             91 | Engineering      | Pending
+(2 rows)
+
+ applicant_id |   full_name   | age | gpa  | entrance_score | preferred_major  | status  
+--------------+---------------+-----+------+----------------+------------------+---------
+            1 | Aditya Sharma |  18 | 3.80 |             88 | Computer Science | Pending
+            2 | Bhavna Patel  |  20 | 3.20 |             74 | Mathematics      | Pending
+            3 | Deepika Nair  |  17 | 3.75 |             91 | Engineering      | Pending
+(3 rows)
+
+ applicant_id |   full_name   | age | gpa  | entrance_score | preferred_major  | status  
+--------------+---------------+-----+------+----------------+------------------+---------
+            1 | Aditya Sharma |  18 | 3.80 |             88 | Computer Science | Pending
+            2 | Bhavna Patel  |  20 | 3.20 |             74 | Mathematics      | Pending
+            3 | Deepika Nair  |  17 | 3.75 |             91 | Engineering      | Pending
+(3 rows)
+
+ applicant_id | full_name | age | gpa | entrance_score | preferred_major | status 
+--------------+-----------+-----+-----+----------------+-----------------+--------
+(0 rows)
+
+ applicant_id |   full_name   | age | gpa  | entrance_score | preferred_major  | status  
+--------------+---------------+-----+------+----------------+------------------+---------
+            1 | Aditya Sharma |  18 | 3.80 |             88 | Computer Science | Pending
+            3 | Deepika Nair  |  17 | 3.75 |             91 | Engineering      | Pending
+(2 rows)
 ```
 
 ---
