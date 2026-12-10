@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `99d1fzenqvzl`  
-**Submission Time:** 2026-12-10T18:57:53.373Z
+**Submission Time:** 2026-12-10T19:07:25.868Z
 
 ## Problem Statement
 
@@ -74,26 +74,48 @@ Write SQL queries to:
 ## Solution
 
 ```js
+// ─── 4 ───
 select
 customer_name,
 annual_spending,
-case 
-   WHEN annual_spending < 20000 then 'Silver'
-   WHEN annual_spending BETWEEN 20000 and 50000 then 'Gold'
-   else 'Platinum'
+case
+    when annual_spending < 20000 then 'Silver'
+    when annual_spending between 20000 and 50000 then 'Gold'
+    else 'Platinum'
+
 end as membership_tier
 from CUSTOMER_SPENDING;
 
 select
-case 
-   WHEN annual_spending < 20000 then 'Silver'
-   WHEN annual_spending BETWEEN 20000 and 50000 then 'Gold'
-   else 'Platinum'
+case
+    when annual_spending < 20000 then 'Silver'
+    when annual_spending between 20000 and 50000 then 'Gold'
+    else 'Platinum'
+
 end as membership_tier,
-count(customer_name) as customer_count
+count(customer_id) as customer_count
 from CUSTOMER_SPENDING
 group by membership_tier
 order by customer_count desc
+
+
+// ─── 11 ───
+ customer_name | annual_spending | membership_tier 
+---------------+-----------------+-----------------
+ Aarav         |           12000 | Silver
+ Diya          |           45000 | Gold
+ Vivaan        |           18000 | Silver
+ Ananya        |           75000 | Platinum
+ Ishaan        |           30000 | Gold
+ Rohan         |           85000 | Platinum
+(6 rows)
+
+ membership_tier | customer_count 
+-----------------+----------------
+ Silver          |              2
+ Platinum        |              2
+ Gold            |              2
+(3 rows)
 ```
 
 ---
