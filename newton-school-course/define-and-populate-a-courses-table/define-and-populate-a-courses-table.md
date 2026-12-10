@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `qds6d3xo3vc4`  
-**Submission Time:** 2026-12-10T11:16:18.109Z
+**Submission Time:** 2026-12-10T11:17:53.154Z
 
 ## Problem Statement
 
@@ -38,7 +38,6 @@ INSERT 0 3
 ## Solution
 
 ```js
-// ─── 1 ───
 create table courses(
     course_id INTEGER PRIMARY KEY,
     course_name TEXT,
@@ -59,16 +58,6 @@ select * from courses
 -- (3,'Algorithms',4);
 
 -- select * from courses
-
-// ─── 8 ───
-CREATE TABLE
-INSERT 0 3
- course_id |    course_name    | credits 
------------+-------------------+---------
-         1 | Databases         |       4
-         2 | Operating Systems |       3
-         3 | Algorithms        |       4
-(3 rows)
 ```
 
 ---
