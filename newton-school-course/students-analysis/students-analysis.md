@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `w7hwlar5n17u`  
-**Submission Time:** 2026-12-10T18:11:22.451Z
+**Submission Time:** 2026-12-10T18:13:02.135Z
 
 ## Problem Statement
 
@@ -44,7 +44,6 @@ Write SQL queries to:
 ## Solution
 
 ```js
-// ─── 4 ───
 select
 department,
 count(*) as student_count
@@ -67,22 +66,6 @@ limit 1
 -- from STUDENTS
 -- group by department
 -- order by department asc;
-
-
-
-
-// ─── 8 ───
-    department    | student_count 
-------------------+---------------
- Computer Science |             3
- Electronics      |             1
- Information Tech |             2
-(3 rows)
-
-    department    | student_count 
-------------------+---------------
- Computer Science |             3
-(1 row)
 ```
 
 ---
