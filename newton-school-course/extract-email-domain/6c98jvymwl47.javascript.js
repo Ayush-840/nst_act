@@ -1,9 +1,8 @@
 // ─── 4 ───
-SELECT
-    username,
-    LOWER(SPLIT_PART(email, '@', 2)) AS email_domain
-FROM users
-ORDER BY user_id;
+select
+username,
+lower(split_part(email,'@',2)) as email_domain
+from users
 
 // ─── 9 ───
  username | email_domain 
