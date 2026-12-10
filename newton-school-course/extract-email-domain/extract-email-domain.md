@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6c98jvymwl47`  
-**Submission Time:** 2026-12-10T15:28:35.436Z
+**Submission Time:** 2026-12-10T15:34:26.291Z
 
 ## Problem Statement
 
@@ -30,10 +30,20 @@ Return username and the registered domain as email_domain &mdash; the last two l
 ## Solution
 
 ```js
-select username,
-lower(substring(email from position('@' in email)+1)) as email_domain
-from users
-order by user_id;
+// ─── 4 ───
+SELECT
+    username,
+    LOWER(SPLIT_PART(email, '@', 2)) AS email_domain
+FROM users
+ORDER BY user_id;
+
+// ─── 9 ───
+ username | email_domain 
+----------+--------------
+ alice    | gmail.com
+ bob      | yahoo.com
+ charlie  | outlook.com
+(3 rows)
 ```
 
 ---
