@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `ms7z4b9x0bb1`  
-**Submission Time:** 2026-12-10T20:17:13.562Z
+**Submission Time:** 2026-12-10T20:17:41.786Z
 
 ## Problem Statement
 
@@ -57,10 +57,10 @@ account_id,
 balance_date,
 balance as current_balance,
 lead(balance) over(
-    order by account_id
+    partition by account_id
 )as next_balance,
 lead(balance) over(
-    order by account_id
+    partition by account_id
 )- balance as balance_difference
 from ACCOUNT_BALANCES
 
