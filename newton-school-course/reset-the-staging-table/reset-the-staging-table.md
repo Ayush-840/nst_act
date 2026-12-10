@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `jf0xk3avybfn`  
-**Submission Time:** 2026-12-10T11:01:24.353Z
+**Submission Time:** 2026-12-10T11:02:23.528Z
 
 ## Problem Statement
 
@@ -27,9 +27,17 @@ TRUNCATE TABLE
 ## Solution
 
 ```js
-truncate  table staging_orders;
-select order_id,customer,amount
-from staging_orders
+// ─── 2 ───
+TRUNCATE TABLE
+ order_id | customer | amount 
+----------+----------+--------
+(0 rows)
+
+
+
+// ─── 4 ───
+truncate table staging_orders ;
+select * from staging_orders
 ```
 
 ---
