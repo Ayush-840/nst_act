@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `cka5r54np11k`  
-**Submission Time:** 2026-10-06T05:55:33.138Z
+**Submission Time:** 2026-12-10T11:03:47.271Z
 
 ## Problem Statement
 
@@ -31,11 +31,20 @@ DELETE 2
 ## Solution
 
 ```js
-delete from products
-where stock=0;
+// ─── 2 ───
+DELETE 2
+ product_id | product_name | stock 
+------------+--------------+-------
+          1 | Notebook     |    12
+          3 | Marker       |     5
+(2 rows)
 
-select product_id, product_name, stock 
-from products
+
+
+// ─── 4 ───
+DELETE from products 
+where stock = 0;
+select * from products
 ```
 
 ---
