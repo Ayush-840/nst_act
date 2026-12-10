@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `9quifm2z12el`  
-**Submission Time:** 2026-12-10T21:32:59.684Z
+**Submission Time:** 2026-12-10T21:34:38.182Z
 
 ## Problem Statement
 
@@ -170,13 +170,6 @@ SELECT
 FROM EmployeeLeaves
 GROUP BY EmployeeName, LeaveType
 ORDER BY TotalLeaveDays DESC;
-
--- -SELECT
---     UPPER(EmployeeName) AS EmployeeName,
---     LeaveEndDate - LeaveStartDate + 1 AS TotalLeaveDays,
---     COALESCE(LeaveType, 'Not Specified') AS LeaveType
--- FROM EmployeeLeaves
--- ORDER BY TotalLeaveDays DESC;
 ```
 
 ---
