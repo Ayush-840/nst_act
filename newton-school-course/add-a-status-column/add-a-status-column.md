@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `eh0rwuw2qe2n`  
-**Submission Time:** 2026-12-10T10:58:35.218Z
+**Submission Time:** 2026-12-10T11:01:17.035Z
 
 ## Problem Statement
 
@@ -53,9 +53,18 @@ ALTER TABLE
 ## Solution
 
 ```js
-alter table employees add column status TEXT default 'active';
+// ─── 4 ───
+alter table employees add column status  TEXT default 'active';
 select emp_id,emp_name,status
 from employees
+
+// ─── 7 ───
+ALTER TABLE
+ emp_id |   emp_name   | status 
+--------+--------------+--------
+      1 | Aarav Sharma | active
+      2 | Priya Nair   | active
+(2 rows)
 ```
 
 ---
