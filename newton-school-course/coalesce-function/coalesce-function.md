@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `fzf6qp9fy5dp`  
-**Submission Time:** 2026-12-10T18:36:26.954Z
+**Submission Time:** 2026-12-10T18:43:53.029Z
 
 ## Problem Statement
 
@@ -42,12 +42,28 @@ Expected Output
 ## Solution
 
 ```js
-select 
+// ─── 4 ───
+select
 category,
 sum(sales_amount) as total_sales,
-sum(COALESCE(discount,0)) as total_discount
+sum(coalesce(discount,0)) as total_discount
 from ProductSales
 group by category;
+
+-- select 
+-- category,
+-- sum(sales_amount) as total_sales,
+-- sum(COALESCE(discount,0)) as total_discount
+-- from ProductSales
+-- group by category;
+
+// ─── 10 ───
+  category   | total_sales | total_discount 
+-------------+-------------+----------------
+ Furniture   |        1350 |             35
+ Electronics |        1540 |             50
+ Apparel     |         290 |             13
+(3 rows)
 ```
 
 ---
