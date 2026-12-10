@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `6qbs2g1twcij`  
-**Submission Time:** 2026-12-10T19:20:32.567Z
+**Submission Time:** 2026-12-10T19:59:38.914Z
 
 ## Problem Statement
 
@@ -41,9 +41,24 @@ Assign a unique row number (rank_number) to each employee based on descending pe
 ## Solution
 
 ```js
-select 
-employee_id,employee_name,performance_score,
-ROW_NUMBER() over(
+// ─── 2 ───
+ employee_id | employee_name | performance_score | rank_number 
+-------------+---------------+-------------------+-------------
+         103 | Vivaan        |                95 |           1
+         101 | Aarav         |                92 |           2
+         105 | Ishaan        |                90 |           3
+         102 | Diya          |                88 |           4
+         104 | Ananya        |                81 |           5
+(5 rows)
+
+
+
+// ─── 4 ───
+select
+employee_id,
+employee_name,
+performance_score,
+row_number() over(
     order by performance_score desc
 ) as rank_number
 from EMPLOYEE_PERFORMANCE
