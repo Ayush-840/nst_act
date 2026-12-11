@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `m5xmfj6rdgmx`  
-**Submission Time:** 2026-12-10T21:09:53.482Z
+**Submission Time:** 2026-12-10T22:12:40.604Z
 
 ## Problem Statement
 
@@ -50,9 +50,6 @@ Tasks:
 ## Solution
 
 ```js
-// ─── 1 ───
-
-
 select 
 account_holder,
 branch,
@@ -72,16 +69,6 @@ EXISTS(
     )
 
 )
-
-
-
-// ─── 7 ───
- account_holder |  branch   |  balance  
-----------------+-----------+-----------
- Amit Sharma    | Mumbai    |  45200.00
- Ravi Kumar     | Mumbai    | 310000.00
- Karan Patel    | Bangalore |  62000.00
-(3 rows)
 ```
 
 ---

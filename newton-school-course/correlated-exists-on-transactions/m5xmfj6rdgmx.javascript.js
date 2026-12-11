@@ -1,6 +1,3 @@
-// ─── 1 ───
-
-
 select 
 account_holder,
 branch,
@@ -20,13 +17,3 @@ EXISTS(
     )
 
 )
-
-
-
-// ─── 7 ───
- account_holder |  branch   |  balance  
-----------------+-----------+-----------
- Amit Sharma    | Mumbai    |  45200.00
- Ravi Kumar     | Mumbai    | 310000.00
- Karan Patel    | Bangalore |  62000.00
-(3 rows)
