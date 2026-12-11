@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `x0gjss5tdfs2`  
-**Submission Time:** 2026-12-11T05:41:40.816Z
+**Submission Time:** 2026-12-11T07:26:52.577Z
 
 ## Problem Statement
 
@@ -95,6 +95,18 @@ round(
 sum(units_sold) over(
     order by sale_date
 )as running_total,
+units_sold - LAG(units_sold, 1) OVER (
+        ORDER BY sale_date
+    ) AS change_vs_prev_day,
+
+round(
+    units_sold - avg(units_sold) over(
+        order by sale_date
+        rows between 2 preceding and current row
+    ),1
+)as variance_vs_moving_avg
+from daily_sales
+order by sale_date asc;
 ```
 
 ---
