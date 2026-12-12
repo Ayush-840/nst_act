@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `f9kijfdu9gmd`  
-**Submission Time:** 2026-12-12T18:07:10.680Z
+**Submission Time:** 2026-12-12T19:01:45.467Z
 
 ## Problem Statement
 
@@ -42,20 +42,16 @@ Explanation
 ## Solution
 
 ```js
-static string GetStatus(int percent)
+// ─── 5 ───
+    static string GetStatus(int percent)
     {
-       if (percent <= 20)
-    {
-        return "Low";
-    }
-    else if (percent >= 80)
-    {
-        return "Full";
-    }
-    else
-    {
-        return "Medium";
-    }
+        if(percent <= 20){
+            return "Low" ;
+        }else if (percent >= 80){
+            return "Full" ;
+        }else{
+            return "Medium" ;
+        }
     }
 
     // ================================================================
@@ -64,6 +60,10 @@ static string GetStatus(int percent)
     // Text values
     // "static string" methods give back text written in double quotes.
     // Example: return "Hello";
+
+
+// ─── 12 ───
+Low
 ```
 
 ---

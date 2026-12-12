@@ -1,17 +1,13 @@
-static string GetStatus(int percent)
+// ─── 5 ───
+    static string GetStatus(int percent)
     {
-       if (percent <= 20)
-    {
-        return "Low";
-    }
-    else if (percent >= 80)
-    {
-        return "Full";
-    }
-    else
-    {
-        return "Medium";
-    }
+        if(percent <= 20){
+            return "Low" ;
+        }else if (percent >= 80){
+            return "Full" ;
+        }else{
+            return "Medium" ;
+        }
     }
 
     // ================================================================
@@ -20,3 +16,7 @@ static string GetStatus(int percent)
     // Text values
     // "static string" methods give back text written in double quotes.
     // Example: return "Hello";
+
+
+// ─── 12 ───
+Low
