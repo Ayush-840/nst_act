@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `i11jv24qc9sv`  
-**Submission Time:** 2026-12-12T20:04:27.822Z
+**Submission Time:** 2026-12-12T20:05:10.547Z
 
 ## Problem Statement
 
@@ -32,7 +32,15 @@ e
 ## Solution
 
 ```js
+// ─── 2 ───
 # Your code here
+s=input()
+k=int(input())
+print(s[k])
+
+// ─── 3 ───
+hello
+1
 ```
 
 ---
