@@ -1,4 +1,3 @@
-// ─── 2 ───
 static int GetPoints(int[] steps)
     {
         int score=0;
@@ -27,6 +26,3 @@ static int GetPoints(int[] steps)
     //
     // Stopping a loop early
     // Inside a loop, "break" stops the loop straight away.
-
-// ─── 7 ───
-97

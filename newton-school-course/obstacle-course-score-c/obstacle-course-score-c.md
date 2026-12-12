@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `xubxx8hgq6ku`  
-**Submission Time:** 2026-12-12T19:46:53.763Z
+**Submission Time:** 2026-12-12T19:47:02.085Z
 
 ## Problem Statement
 
@@ -45,7 +45,6 @@ Three normal steps give -3 and crossing the finish line gives +100, so the total
 ## Solution
 
 ```js
-// ─── 2 ───
 static int GetPoints(int[] steps)
     {
         int score=0;
@@ -74,9 +73,6 @@ static int GetPoints(int[] steps)
     //
     // Stopping a loop early
     // Inside a loop, "break" stops the loop straight away.
-
-// ─── 7 ───
-97
 ```
 
 ---
