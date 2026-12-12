@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `albiasblhsbt`  
-**Submission Time:** 2026-12-12T20:17:42.786Z
+**Submission Time:** 2026-12-12T20:18:36.431Z
 
 ## Problem Statement
 
@@ -26,14 +26,9 @@ Output
 
 ## Solution
 
-```py
-# Your code here
-def lgt(n):
-    if n=="":
-        return 0
-    return 1+lgt(n[1:])
-n=input()
-print(lgt(n))
+```js
+s=input()
+print(len(s))
 ```
 
 ---
