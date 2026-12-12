@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `93rq3w0kepok`  
-**Submission Time:** 2026-12-12T20:05:50.977Z
+**Submission Time:** 2026-12-12T20:10:22.967Z
 
 ## Problem Statement
 
@@ -44,12 +44,16 @@ Output:
 ## Solution
 
 ```py
+// ─── 2 ───
 def sum_of_digits(n):
     if n==0:
         return 0
     return (n%10) + sum_of_digits(n//10)
 
     # write your recursive code here
+
+// ─── 3 ───
+1234
 ```
 
 ---
