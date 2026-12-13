@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `zfbkgfzbgdmy`  
-**Submission Time:** 2026-12-12T20:14:38.620Z
+**Submission Time:** 2026-12-13T15:57:56.630Z
 
 ## Problem Statement
 
@@ -75,7 +75,6 @@ Output:
 ## Solution
 
 ```py
-// ─── 2 ───
 def to_binary(N) -> str:
     #write your recursive code here
     if N==0:
@@ -83,9 +82,6 @@ def to_binary(N) -> str:
     if N==1:
         return "1"
     return to_binary(N//2)+str(N%2)
-
-// ─── 3 ───
-7
 ```
 
 ---
