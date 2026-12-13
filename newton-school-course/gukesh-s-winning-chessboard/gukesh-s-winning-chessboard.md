@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `uq1c4n1aqhqu`  
-**Submission Time:** 2026-12-12T20:09:57.874Z
+**Submission Time:** 2026-12-13T17:09:34.580Z
 
 ## Problem Statement
 
@@ -121,7 +121,6 @@ Output:
 ## Solution
 
 ```py
-// ─── 2 ───
 t = int(input())
 for _ in range(t):
   n = int(input())
@@ -149,11 +148,6 @@ for _ in range(t):
     print(0)
   else:
     print(len(valid), *valid)
-
-// ─── 3 ───
-1
-12
-XOXOXXOXOXXX
 ```
 
 ---

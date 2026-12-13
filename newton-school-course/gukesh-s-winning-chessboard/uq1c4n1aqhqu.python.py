@@ -1,4 +1,3 @@
-// ─── 2 ───
 t = int(input())
 for _ in range(t):
   n = int(input())
@@ -26,8 +25,3 @@ for _ in range(t):
     print(0)
   else:
     print(len(valid), *valid)
-
-// ─── 3 ───
-1
-12
-XOXOXXOXOXXX
