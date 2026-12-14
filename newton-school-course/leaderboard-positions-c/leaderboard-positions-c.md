@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pof9236kezt5`  
-**Submission Time:** 2026-12-13T09:13:08.762Z
+**Submission Time:** 2026-12-14T08:35:00.753Z
 
 ## Problem Statement
 
@@ -43,7 +43,6 @@ Explanation
 ## Solution
 
 ```js
-// ─── 6 ───
 static int[] GetPositions(int[] scores)
 {
     int n = scores.Length;
@@ -70,11 +69,6 @@ static int[] GetPositions(int[] scores)
     // This problem needs C# features that were not covered in the lectures.
     // Look them up in the official C# documentation:
     // https://learn.microsoft.com/dotnet/csharp/
-
-
-// ─── 7 ───
-5
-50 80 50 95 20
 ```
 
 ---
