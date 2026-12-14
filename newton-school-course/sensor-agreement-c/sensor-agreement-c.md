@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `eqmv8b9r3x9v`  
-**Submission Time:** 2026-12-12T19:09:27.051Z
+**Submission Time:** 2026-12-14T09:29:48.269Z
 
 ## Problem Statement
 
@@ -38,8 +38,7 @@ The readings match in frames 1, 3 and 4 (3 = 3, 5 = 5, 2 = 2), so 3 frames match
 ## Solution
 
 ```js
-// ─── 10 ───
-    static int CountMatches(int[] first, int[] second)
+static int CountMatches(int[] first, int[] second)
     {
         int match=0;
         for(int i=0;i< first.Length;i++){
@@ -58,10 +57,6 @@ The readings match in frames 1, 3 and 4 (3 = 3, 5 = 5, 2 = 2), so 3 frames match
     // first[0] is the first item. Positions start at 0.
     // Example: int[] marks = { 4, 9, 2 };
     //          marks.Length is 3, marks[1] is 9
-
-
-// ─── 15 ───
-3
 ```
 
 ---

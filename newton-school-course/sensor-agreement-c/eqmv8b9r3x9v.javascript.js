@@ -1,5 +1,4 @@
-// ─── 10 ───
-    static int CountMatches(int[] first, int[] second)
+static int CountMatches(int[] first, int[] second)
     {
         int match=0;
         for(int i=0;i< first.Length;i++){
@@ -18,7 +17,3 @@
     // first[0] is the first item. Positions start at 0.
     // Example: int[] marks = { 4, 9, 2 };
     //          marks.Length is 3, marks[1] is 9
-
-
-// ─── 15 ───
-3
