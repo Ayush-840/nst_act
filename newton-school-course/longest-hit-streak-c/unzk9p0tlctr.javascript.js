@@ -1,5 +1,4 @@
-// ─── 29 ───
-    static int LongestStreak(int[] shots)
+static int LongestStreak(int[] shots)
     {
         int cntMax=0;
         int ans = 0;
@@ -28,7 +27,3 @@
     // shots[0] is the first item. Positions start at 0.
     // Example: int[] marks = { 4, 9, 2 };
     //          marks.Length is 3, marks[1] is 9
-
-
-// ─── 36 ───
-3

@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `unzk9p0tlctr`  
-**Submission Time:** 2026-12-12T19:36:22.020Z
+**Submission Time:** 2026-12-14T09:29:32.426Z
 
 ## Problem Statement
 
@@ -37,8 +37,7 @@ Shots 4, 5 and 6 are three hits in a row. No longer run of hits exists.
 ## Solution
 
 ```js
-// ─── 29 ───
-    static int LongestStreak(int[] shots)
+static int LongestStreak(int[] shots)
     {
         int cntMax=0;
         int ans = 0;
@@ -67,10 +66,6 @@ Shots 4, 5 and 6 are three hits in a row. No longer run of hits exists.
     // shots[0] is the first item. Positions start at 0.
     // Example: int[] marks = { 4, 9, 2 };
     //          marks.Length is 3, marks[1] is 9
-
-
-// ─── 36 ───
-3
 ```
 
 ---
