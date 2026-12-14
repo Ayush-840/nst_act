@@ -1,4 +1,3 @@
-// ─── 10 ───
 static int MinTeleports(int[] positions, int maxDist)
 {
     int jumps = 0;
@@ -31,7 +30,3 @@ static int MinTeleports(int[] positions, int maxDist)
     // This problem needs C# features that were not covered in the lectures.
     // Look them up in the official C# documentation:
     // https://learn.microsoft.com/dotnet/csharp/
-
-// ─── 11 ───
-5 5
-0 3 5 9 12
