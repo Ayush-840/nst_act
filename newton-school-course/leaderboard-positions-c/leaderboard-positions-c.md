@@ -3,7 +3,7 @@
 ## Course Context
 **Course:** Newton School Course  
 **Problem Slug:** `pof9236kezt5`  
-**Submission Time:** 2026-12-14T08:35:00.753Z
+**Submission Time:** 2026-12-14T12:02:38.525Z
 
 ## Problem Statement
 
@@ -60,9 +60,9 @@ static int[] GetPositions(int[] scores)
         }
         positions[i] = ahead + 1;
     }
-
     return positions;
 }
+   
     // ================================================================
     // CHALLENGE (read only, you do not need to change this)
     // ================================================================

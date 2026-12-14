@@ -15,9 +15,9 @@ static int[] GetPositions(int[] scores)
         }
         positions[i] = ahead + 1;
     }
-
     return positions;
 }
+   
     // ================================================================
     // CHALLENGE (read only, you do not need to change this)
     // ================================================================
